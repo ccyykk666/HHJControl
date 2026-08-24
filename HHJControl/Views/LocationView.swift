@@ -148,7 +148,7 @@ struct LocationView: View {
                         )
                     )
                 }
-                .padding(.horizontal, 14).padding(.top, 8).padding(.bottom, 6)
+                .safeAreaPadding(.horizontal).padding(.top, 8).padding(.bottom, 6)
             }
             .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showDevices) { DeviceView() }
