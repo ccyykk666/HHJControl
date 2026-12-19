@@ -163,12 +163,6 @@ struct AdvancedView: View {
                 }
 
                 Section("设置") {
-                    NavigationLink {
-                        SystemActionsView()
-                    } label: {
-                        Label("系统快捷操作（实验）", systemImage: "switch.2")
-                    }
-
                     Button {
                         if let url = URL(string: "shortcuts://") {
                             openURL(url)

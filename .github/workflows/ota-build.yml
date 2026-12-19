@@ -60,14 +60,6 @@ jobs:
             scripts/CoordinateChecks.swift scripts/StreamChecks.swift -o "$RUNNER_TEMP/coordinate-tests/check"
           TZ=Asia/Shanghai "$RUNNER_TEMP/coordinate-tests/check"
 
-      - name: Test Settings bridge with mock system classes
-        run: |
-          set -euo pipefail
-          xcrun clang -fobjc-arc -framework Foundation -IHHJControl/System \
-            HHJControl/System/SettingsBridge.m scripts/SettingsBridgeChecks.m \
-            -o "$RUNNER_TEMP/check-settings"
-          "$RUNNER_TEMP/check-settings"
-
       - name: Install XcodeGen
         run: brew install xcodegen
 
