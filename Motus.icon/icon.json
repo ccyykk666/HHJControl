@@ -87,7 +87,6 @@
         },
         {
           "name": "Silver curl",
-          "image-name": "Silver-curl.svg",
           "glass": false,
           "fill-specializations": [
             {
@@ -95,28 +94,22 @@
             },
             {
               "appearance": "dark",
-              "value": {
-                "linear-gradient": [
-                  "extended-srgb:0.54510,0.56863,0.62745,1.00000",
-                  "extended-srgb:0.23529,0.25490,0.30980,1.00000"
-                ],
-                "orientation": {
-                  "start": {
-                    "x": 0.35,
-                    "y": 0
-                  },
-                  "stop": {
-                    "x": 0.65,
-                    "y": 1
-                  }
-                }
-              }
+              "value": "automatic"
             },
             {
               "appearance": "tinted",
               "value": {
                 "solid": "extended-srgb:0.45490,0.45490,0.45490,1.00000"
               }
+            }
+          ],
+          "image-name-specializations": [
+            {
+              "value": "Silver-curl.svg"
+            },
+            {
+              "appearance": "dark",
+              "value": "Graphite-curl.svg"
             }
           ]
         }
@@ -248,7 +241,14 @@
                 "solid": "extended-srgb:1.00000,1.00000,1.00000,1.00000"
               }
             }
-          ]
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              20,
+              13
+            ]
+          }
         },
         {
           "name": "White rim",
@@ -272,7 +272,14 @@
                 "solid": "extended-srgb:0.14118,0.14118,0.14118,1.00000"
               }
             }
-          ]
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              20,
+              13
+            ]
+          }
         },
         {
           "name": "Accuracy halo",
@@ -309,7 +316,14 @@
               "appearance": "tinted",
               "value": 0.34
             }
-          ]
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              20,
+              13
+            ]
+          }
         }
       ],
       "lighting": "individual",

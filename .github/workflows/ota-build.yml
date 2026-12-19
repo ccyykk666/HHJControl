@@ -70,7 +70,7 @@ jobs:
               --platform iOS --rendition "$appearance" --width 1024 --height 1024 --scale 1
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: Motus-icon-previews
           path: icon-previews/*.png
