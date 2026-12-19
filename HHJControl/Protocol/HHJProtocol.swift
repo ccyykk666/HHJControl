@@ -45,7 +45,7 @@ enum HHJPacketEncoder {
         let time = timeFormatter.string(from: date) + ".0"
         let day = dateFormatter.string(from: date)
         let latitude = degreeMinutes(selection.wgs84Latitude)
-        let longitude = degreeMinutes(selection.wgs84Longitude)
+        let longitude = degreeMinutes(selection.wgs84Longitude, longitude: true)
         let northSouth = selection.wgs84Latitude >= 0 ? "N" : "S"
         let eastWest = selection.wgs84Longitude >= 0 ? "E" : "W"
         let altitude = String(format: "%.1f", selection.altitude)
@@ -55,33 +55,56 @@ enum HHJPacketEncoder {
         return Data((gga + rmc).utf8)
     }
 
-    static func degreeMinutes(_ value: Double) -> String {
-        let absolute = abs(value)
-        let degrees = Int(absolute)
-        let minutes = (absolute - Double(degrees)) * 60
-        var encoded = String(format: "%02d%09.6f", degrees, minutes)
-        if encoded.hasPrefix("0") { encoded.removeFirst() }
-        return encoded
+    static func degreeMinutes(_ value: Double, longitude: Bool = false) -> String {
+        // Round before splitting so 59.9999999 minutes carries into the next degree.
+        let units = Int((abs(value) * 60_000_000).rounded())
+        let degrees = units / 60_000_000
+        let minutes = units / 1_000_000 % 60
+        return String(format: longitude ? "%03d%02d.%06d" : "%02d%02d.%06d",
+                      degrees, minutes, units % 1_000_000)
     }
 }
 
 enum CoordinateConverter {
-    static func isInChina(_ coordinate: CLLocationCoordinate2D) -> Bool {
-        (72.004...137.8347).contains(coordinate.longitude) && (0.8293...55.8271).contains(coordinate.latitude)
+    // Natural Earth 1:10m land polygons, stored as closed longitude/latitude rings.
+    private static let rings: [[[Double]]] = {
+        guard let url = Bundle.main.url(forResource: "GCJRegion", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let polygons = try? JSONDecoder().decode([[[Double]]].self, from: data) else {
+            assertionFailure("Missing GCJRegion.json")
+            return []
+        }
+        return polygons
+    }()
+
+    static func usesGCJ02(_ coordinate: CLLocationCoordinate2D) -> Bool {
+        let x = coordinate.longitude, y = coordinate.latitude
+        guard (72...138).contains(x), (0...56).contains(y) else { return false }
+        return rings.contains { ring in
+            var inside = false
+            for (a, b) in zip(ring, ring.dropFirst()) where (a[1] > y) != (b[1] > y) {
+                let crossing = a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1])
+                if x < crossing { inside.toggle() }
+            }
+            return inside
+        }
     }
 
     static func wgs84ToGCJ02(_ coordinate: CLLocationCoordinate2D) -> CLLocationCoordinate2D {
-        guard isInChina(coordinate) else { return coordinate }
+        guard usesGCJ02(coordinate) else { return coordinate }
         let delta = transform(latitude: coordinate.latitude, longitude: coordinate.longitude)
         return .init(latitude: coordinate.latitude + delta.latitude, longitude: coordinate.longitude + delta.longitude)
     }
 
     static func gcj02ToWGS84(_ coordinate: CLLocationCoordinate2D) -> CLLocationCoordinate2D {
-        guard isInChina(coordinate) else { return coordinate }
+        guard usesGCJ02(coordinate) else { return coordinate }
 
         var estimate = coordinate
         for _ in 0..<6 {
-            let projected = wgs84ToGCJ02(estimate)
+            // Keep the same transform for the entire inverse, including near coastlines.
+            let delta = transform(latitude: estimate.latitude, longitude: estimate.longitude)
+            let projected = CLLocationCoordinate2D(latitude: estimate.latitude + delta.latitude,
+                                                   longitude: estimate.longitude + delta.longitude)
             let latitudeError = projected.latitude - coordinate.latitude
             let longitudeError = projected.longitude - coordinate.longitude
             estimate.latitude -= latitudeError

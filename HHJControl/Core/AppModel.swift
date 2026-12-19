@@ -139,8 +139,9 @@ final class AppModel: ObservableObject {
     }
 
     func useCurrentLocation(reportFailure: Bool = true) {
+        let initialSelectionID = selection.id
         locationProvider.requestLocation { [weak self] result in
-            guard let self else { return }
+            guard let self, self.selection.id == initialSelectionID else { return }
             switch result {
             case .success(let location):
                 self.selectWGS84(
@@ -156,14 +157,19 @@ final class AppModel: ObservableObject {
 
     func observeMapUserLocation(_ location: CLLocation) {
         guard location.horizontalAccuracy >= 0 else { return }
-        let reference: MapCoordinateReference = CoordinateConverter.isInChina(location.coordinate) ? .gcj02 : .wgs84
+        let reference: MapCoordinateReference = CoordinateConverter.usesGCJ02(location.coordinate) ? .gcj02 : .wgs84
         guard reference != mapCoordinateReference else { return }
 
         mapCoordinateReference = reference
+        // A provider change may require a new display projection, never a new GPS fix.
+        let display = reference.displayCoordinate(forWGS84: selection.wgs84Coordinate)
+        guard display.latitude != selection.mapLatitude || display.longitude != selection.mapLongitude else { return }
         var projected = selection
-        projected.updateMapCoordinate(reference.displayCoordinate(forWGS84: selection.wgs84Coordinate))
+        projected.updateMapCoordinate(display)
         selection = projected
         mapRequestID = UUID()
+        resolveAddress(for: display, wgs84Coordinate: projected.wgs84Coordinate,
+                       updateName: projected.address == "正在获取地址…")
     }
 
     @discardableResult
@@ -215,22 +221,21 @@ final class AppModel: ObservableObject {
                   let self,
                   self.isCurrentReverseGeocodingRequest(requestID, coordinate: coordinate) else { return }
 
-            if !CoordinateConverter.isInChina(wgs84Coordinate) {
+            if !CoordinateConverter.usesGCJ02(wgs84Coordinate) {
                 do {
                     let place = try await self.geoapify.reverse(wgs84Coordinate)
                     guard !Task.isCancelled,
                           self.isCurrentReverseGeocodingRequest(requestID, coordinate: coordinate) else { return }
-                    if updateName { self.selection.address = place.title }
-                    self.administrativeArea = place.administrativeArea.nilIfEmpty
-                        ?? place.subtitle.nilIfEmpty
-                        ?? "区域信息不可用"
+                    if let area = place.administrativeArea.nilIfEmpty ?? place.subtitle.nilIfEmpty {
+                        if updateName { self.selection.address = place.title }
+                        self.administrativeArea = area
+                        return
+                    }
                 } catch {
                     guard !Task.isCancelled,
                           self.isCurrentReverseGeocodingRequest(requestID, coordinate: coordinate) else { return }
-                    if updateName { self.selection.address = "已选择的位置" }
-                    self.administrativeArea = error.localizedDescription
                 }
-                return
+                // Fall through to Apple when the overseas provider has no usable address.
             }
 
             guard let request = MKReverseGeocodingRequest(

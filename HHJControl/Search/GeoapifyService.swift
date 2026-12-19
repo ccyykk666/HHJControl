@@ -32,7 +32,7 @@ struct GeoapifyService: Sendable {
         apiKey = value?.trimmingCharacters(in: .whitespacesAndNewlines).usableBuildSetting
     }
 
-    func search(_ text: String, bias: CLLocationCoordinate2D?) async throws -> [GeoapifyPlace] {
+    func search(_ text: String, bias: CLLocationCoordinate2D?, submitted: Bool) async throws -> [GeoapifyPlace] {
         var items = baseQueryItems()
         items.append(.init(name: "text", value: text))
         items.append(.init(name: "format", value: "json"))
@@ -42,10 +42,9 @@ struct GeoapifyService: Sendable {
             items.append(.init(name: "bias", value: "proximity:\(bias.longitude),\(bias.latitude)"))
         }
 
-        return try await request(path: "/v1/geocode/autocomplete", queryItems: items)
+        let path = submitted ? "/v1/geocode/search" : "/v1/geocode/autocomplete"
+        return try await request(path: path, queryItems: items)
             .filter { $0.countryCode?.lowercased() != "cn" }
-            .prefix(10)
-            .map { $0 }
     }
 
     func reverse(_ coordinate: CLLocationCoordinate2D) async throws -> GeoapifyPlace {
@@ -73,12 +72,12 @@ struct GeoapifyService: Sendable {
         components.queryItems = queryItems
         guard let url = components.url else { throw GeoapifyError.invalidResponse }
 
-        let (data, response) = try await URLSession.shared.data(from: url)
+        let (data, response) = try await URLSession.shared.data(for: URLRequest(url: url, timeoutInterval: 6))
         guard let http = response as? HTTPURLResponse, http.statusCode == 200 else {
             throw GeoapifyError.invalidResponse
         }
         let payload = try JSONDecoder().decode(Response.self, from: data)
-        return payload.results.map(\.place)
+        return payload.results.compactMap(\.place)
     }
 
     private var preferredLanguage: String {
@@ -107,8 +106,8 @@ private extension GeoapifyService {
         let city: String?
         let suburb: String?
         let district: String?
-        let lat: Double
-        let lon: Double
+        let lat: Double?
+        let lon: Double?
 
         enum CodingKeys: String, CodingKey {
             case placeID = "place_id"
@@ -120,16 +119,20 @@ private extension GeoapifyService {
             case state, county, city, suburb, district, lat, lon
         }
 
-        var place: GeoapifyPlace {
+        var place: GeoapifyPlace? {
+            guard let lat, let lon else { return nil }
             let coordinate = CLLocationCoordinate2D(latitude: lat, longitude: lon)
+            guard CLLocationCoordinate2DIsValid(coordinate) else { return nil }
             let area = [country, state, county, city, district, suburb]
                 .compactMap(\.nonempty)
                 .uniqued()
                 .joined(separator: " ")
+            let label = addressLine1?.nonempty ?? name?.nonempty ?? formatted?.nonempty
+            guard let title = label ?? city?.nonempty ?? area.nonempty else { return nil }
             return GeoapifyPlace(
                 id: placeID ?? "\(lat),\(lon)",
                 coordinate: coordinate,
-                title: addressLine1?.nonempty ?? name?.nonempty ?? city?.nonempty ?? "已选择的位置",
+                title: title,
                 subtitle: formatted?.nonempty ?? addressLine2?.nonempty ?? area,
                 administrativeArea: area,
                 countryCode: countryCode

@@ -128,7 +128,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         searchTask = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(600))
             guard !Task.isCancelled, let self else { return }
-            await self.performInternationalSearch(text: text)
+            await self.performInternationalSearch(text: text, submitted: false)
         }
     }
 
@@ -166,18 +166,19 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         searchTask?.cancel()
         searchTask = Task { [weak self] in
             guard let self else { return }
-            await self.performInternationalSearch(text: text)
+            await self.performInternationalSearch(text: text, submitted: true)
         }
     }
 
-    private func performInternationalSearch(text: String) async {
+    private func performInternationalSearch(text: String, submitted: Bool) async {
         errorMessage = nil
         isSearching = true
         do {
-            let bias = CoordinateConverter.isInChina(region.center) ? nil : region.center
-            let places = try await geoapify.search(text, bias: bias)
+            let bias = CoordinateConverter.usesGCJ02(region.center) ? nil : region.center
+            let places = try await geoapify.search(text, bias: bias, submitted: submitted)
             guard !Task.isCancelled, query.trimmingCharacters(in: .whitespacesAndNewlines) == text else { return }
-            results = places.map {
+            var seen = Set<String>()
+            results = places.filter { seen.insert($0.id).inserted }.map {
                 SearchResolvedPlace(
                     id: $0.id,
                     mapItem: nil,
@@ -187,11 +188,37 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
                     administrativeArea: $0.administrativeArea
                 )
             }
-            if results.isEmpty { errorMessage = "未找到相关地点" }
         } catch {
             guard !Task.isCancelled else { return }
             errorMessage = error.localizedDescription
         }
+
+        // Keep autocomplete cheap. A deliberate submit also searches Apple POIs.
+        if submitted || results.isEmpty {
+            let request = MKLocalSearch.Request()
+            request.naturalLanguageQuery = text
+            request.resultTypes = [.address, .pointOfInterest]
+            if !CoordinateConverter.usesGCJ02(region.center) { request.region = region }
+            let search = MKLocalSearch(request: request)
+            activeSearch = search
+            let response = try? await search.start()
+            guard !Task.isCancelled, activeSearch === search else { return }
+            activeSearch = nil
+            for item in response?.mapItems ?? [] {
+                let code = item.addressRepresentations?.region?.identifier ?? item.placemark.isoCountryCode
+                let coordinate = item.location.coordinate
+                guard CLLocationCoordinate2DIsValid(coordinate),
+                      code?.uppercased() != "CN", !CoordinateConverter.usesGCJ02(coordinate) else { continue }
+                let place = resolvedPlace(from: item)
+                let duplicate = results.contains { existing in
+                    let distance = item.location.distance(from: CLLocation(
+                        latitude: existing.coordinate.latitude, longitude: existing.coordinate.longitude))
+                    return distance < 5 || (distance < 80 && existing.title == place.title)
+                }
+                if !duplicate { results.append(place) }
+            }
+        }
+        errorMessage = results.isEmpty ? (errorMessage ?? "未找到相关地点") : nil
         isSearching = false
     }
 

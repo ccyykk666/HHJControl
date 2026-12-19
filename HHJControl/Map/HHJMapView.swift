@@ -20,6 +20,13 @@ struct HHJMapView: UIViewRepresentable {
         let press = UILongPressGestureRecognizer(target: context.coordinator, action: #selector(Coordinator.longPressed(_:)))
         press.minimumPressDuration = 0.45
         map.addGestureRecognizer(press)
+        // Region callbacks also fire for tile/provider changes and recentering.
+        for gesture in [UIPanGestureRecognizer(), UIPinchGestureRecognizer()] as [UIGestureRecognizer] {
+            gesture.cancelsTouchesInView = false
+            gesture.delegate = context.coordinator
+            gesture.addTarget(context.coordinator, action: #selector(Coordinator.moved(_:)))
+            map.addGestureRecognizer(gesture)
+        }
         map.setRegion(.init(center: selection.mapCoordinate, latitudinalMeters: 1_000, longitudinalMeters: 1_000), animated: false)
         context.coordinator.lastRequestID = mapRequestID
         return map
@@ -29,7 +36,7 @@ struct HHJMapView: UIViewRepresentable {
         context.coordinator.parent = self
         if context.coordinator.lastRequestID != mapRequestID {
             context.coordinator.lastRequestID = mapRequestID
-            context.coordinator.programmaticMove = true
+            context.coordinator.cancelSelection()
             if selection.source == .currentLocation {
                 map.setRegion(.init(center: selection.mapCoordinate, latitudinalMeters: 1_000, longitudinalMeters: 1_000), animated: true)
             } else {
@@ -38,10 +45,10 @@ struct HHJMapView: UIViewRepresentable {
         }
     }
 
-    final class Coordinator: NSObject, MKMapViewDelegate {
+    final class Coordinator: NSObject, MKMapViewDelegate, UIGestureRecognizerDelegate {
         var parent: HHJMapView
         var lastRequestID: UUID?
-        var programmaticMove = false
+        private var userMoved = false
         var regionSelectionTask: Task<Void, Never>?
         init(parent: HHJMapView) { self.parent = parent }
 
@@ -54,27 +61,50 @@ struct HHJMapView: UIViewRepresentable {
             parent.onUserLocationUpdate(location)
         }
 
-        func mapView(_ mapView: MKMapView, regionWillChangeAnimated animated: Bool) {
+        func gestureRecognizer(_ gestureRecognizer: UIGestureRecognizer,
+                               shouldRecognizeSimultaneouslyWith otherGestureRecognizer: UIGestureRecognizer) -> Bool {
+            true
+        }
+
+        func cancelSelection() {
+            userMoved = false
             regionSelectionTask?.cancel()
+        }
+
+        @objc func moved(_ gesture: UIGestureRecognizer) {
+            if gesture.state == .began || gesture.state == .changed {
+                regionSelectionTask?.cancel()
+                userMoved = true
+            } else if gesture.state == .ended, let map = gesture.view as? MKMapView {
+                scheduleSelection(map)
+            }
+        }
+
+        func mapView(_ mapView: MKMapView, regionWillChangeAnimated animated: Bool) {
+            if userMoved { regionSelectionTask?.cancel() }
         }
 
         func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) {
             parent.onRegionChange(mapView.region)
+            scheduleSelection(mapView)
+        }
+
+        private func scheduleSelection(_ map: MKMapView) {
+            guard userMoved else { return }
             regionSelectionTask?.cancel()
-            if programmaticMove { programmaticMove = false; return }
-            let coordinate = mapView.centerCoordinate
+            let coordinate = map.centerCoordinate
             regionSelectionTask = Task { @MainActor [weak self] in
                 try? await Task.sleep(for: .milliseconds(1_200))
-                guard !Task.isCancelled else { return }
-                self?.parent.onSelect(coordinate, .map, .zero)
+                guard !Task.isCancelled, let self else { return }
+                self.userMoved = false
+                self.parent.onSelect(coordinate, .map, .zero)
             }
         }
 
         @objc func longPressed(_ recognizer: UILongPressGestureRecognizer) {
             guard recognizer.state == .began, let map = recognizer.view as? MKMapView else { return }
-            regionSelectionTask?.cancel()
             let coordinate = map.convert(recognizer.location(in: map), toCoordinateFrom: map)
-            programmaticMove = true
+            cancelSelection()
             map.setCenter(coordinate, animated: true)
             parent.onSelect(coordinate, .longPress, .milliseconds(800))
         }
