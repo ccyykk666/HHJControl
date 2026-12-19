@@ -23,3 +23,5 @@ App 本身不能通过公开 iOS API 修改系统定位。实际效果依赖兼�
 国外搜索输入时使用 Geoapify 自动补全，按搜索键时使用完整地址搜索并补充 Apple 地图结果。自动补全无结果、反查地址失败时也会尝试 Apple 地图。显示地图时只对适用区域进行 GCJ-02 转换，收藏和发送始终使用 WGS-84。历史记录中如有旧版本已偏移的点，请重新选点保存。
 
 区域判断使用 [Natural Earth 1:10m Admin 0 Countries](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/) 公共领域数据的 CHN 外环（GCJRegion.json，经度在前，保留六位小数），用于近似判断坐标转换范围。海岸和边境附近可能存在误差。
+
+在“国外”输入完整国家名时，本地显示主要城市。CountryCities.json 基于 [Natural Earth 1:10m Populated Places](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/) 公共领域数据，按首都和人口筛选最多 12 个代表地点。泰国保留更多地点，另补芭提雅并调整常用中文名。城市坐标是代表点，不表示行政区边界或精确门牌。

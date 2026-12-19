@@ -1,0 +1,11598 @@
+{
+ "AD": [
+  {
+   "english": "Andorra",
+   "lat": 42.500001,
+   "lon": 1.516486,
+   "name": "安道尔城"
+  }
+ ],
+ "AE": [
+  {
+   "english": "Abu Dhabi",
+   "lat": 24.466684,
+   "lon": 54.366593,
+   "name": "阿布扎比"
+  },
+  {
+   "english": "Dubai",
+   "lat": 25.231942,
+   "lon": 55.278029,
+   "name": "迪拜"
+  },
+  {
+   "english": "Sharjah",
+   "lat": 25.371383,
+   "lon": 55.406478,
+   "name": "沙迦"
+  },
+  {
+   "english": "Al Ayn",
+   "lat": 24.230471,
+   "lon": 55.739998,
+   "name": "艾因"
+  },
+  {
+   "english": "Ras al Khaymah",
+   "lat": 25.791538,
+   "lon": 55.942776,
+   "name": "拉斯海玛"
+  },
+  {
+   "english": "Al Fujayrah",
+   "lat": 25.123439,
+   "lon": 56.337481,
+   "name": "富吉拉"
+  },
+  {
+   "english": "Jabal Ali",
+   "lat": 24.976239,
+   "lon": 55.01074,
+   "name": "杰贝阿里"
+  },
+  {
+   "english": "Umm al Qaywayn",
+   "lat": 25.565273,
+   "lon": 55.553343,
+   "name": "乌姆盖万"
+  }
+ ],
+ "AF": [
+  {
+   "english": "Kabul",
+   "lat": 34.518636,
+   "lon": 69.181314,
+   "name": "喀布尔"
+  },
+  {
+   "english": "Kandahar",
+   "lat": 31.61002,
+   "lon": 65.694946,
+   "name": "坎大哈"
+  },
+  {
+   "english": "Jalalabad",
+   "lat": 34.441527,
+   "lon": 70.436104,
+   "name": "贾拉拉巴德"
+  },
+  {
+   "english": "Herat",
+   "lat": 34.330009,
+   "lon": 62.169993,
+   "name": "赫拉特"
+  },
+  {
+   "english": "Mazar-i-Sharif",
+   "lat": 36.699994,
+   "lon": 67.100028,
+   "name": "马扎里沙里夫"
+  },
+  {
+   "english": "Kondoz",
+   "lat": 36.727951,
+   "lon": 68.87253,
+   "name": "昆都士"
+  },
+  {
+   "english": "Baghlan",
+   "lat": 36.13933,
+   "lon": 68.699259,
+   "name": "巴格蘭"
+  },
+  {
+   "english": "Lashkar Gah",
+   "lat": 31.582998,
+   "lon": 64.36,
+   "name": "拉什卡尔加"
+  },
+  {
+   "english": "Meymaneh",
+   "lat": 35.930222,
+   "lon": 64.770093,
+   "name": "迈马纳"
+  },
+  {
+   "english": "Balkh",
+   "lat": 36.75012,
+   "lon": 66.89973,
+   "name": "巴尔赫"
+  },
+  {
+   "english": "Ghazni",
+   "lat": 33.563312,
+   "lon": 68.417829,
+   "name": "加兹尼"
+  },
+  {
+   "english": "Gardiz",
+   "lat": 33.600054,
+   "lon": 69.214628,
+   "name": "加德兹"
+  }
+ ],
+ "AG": [
+  {
+   "english": "Saint John's",
+   "lat": 17.118037,
+   "lon": -61.850034,
+   "name": "圣约翰"
+  }
+ ],
+ "AL": [
+  {
+   "english": "Tirana",
+   "lat": 41.327541,
+   "lon": 19.818883,
+   "name": "地拉那"
+  },
+  {
+   "english": "Elbasan",
+   "lat": 41.121507,
+   "lon": 20.083828,
+   "name": "爱尔巴桑"
+  },
+  {
+   "english": "Shkodër",
+   "lat": 42.068452,
+   "lon": 19.51885,
+   "name": "斯库台"
+  },
+  {
+   "english": "Durrës",
+   "lat": 41.3178,
+   "lon": 19.448208,
+   "name": "都拉斯"
+  },
+  {
+   "english": "Vlorë",
+   "lat": 40.47736,
+   "lon": 19.498231,
+   "name": "发罗拉"
+  },
+  {
+   "english": "Fier",
+   "lat": 40.730004,
+   "lon": 19.573003,
+   "name": "费里"
+  },
+  {
+   "english": "Korçë",
+   "lat": 40.616676,
+   "lon": 20.766664,
+   "name": "科尔察"
+  },
+  {
+   "english": "Berat",
+   "lat": 40.709997,
+   "lon": 19.972,
+   "name": "培拉特"
+  },
+  {
+   "english": "Lushnjë",
+   "lat": 40.940001,
+   "lon": 19.716004,
+   "name": "卢什涅"
+  },
+  {
+   "english": "Pogradec",
+   "lat": 40.899996,
+   "lon": 20.664001,
+   "name": "波格拉德茨"
+  },
+  {
+   "english": "Gjirokastër",
+   "lat": 40.078998,
+   "lon": 20.149003,
+   "name": "吉诺卡斯特"
+  },
+  {
+   "english": "Krujë",
+   "lat": 41.518998,
+   "lon": 19.797004,
+   "name": "克鲁亚"
+  }
+ ],
+ "AM": [
+  {
+   "english": "Yerevan",
+   "lat": 40.183097,
+   "lon": 44.511606,
+   "name": "埃里温"
+  },
+  {
+   "english": "Gyumri",
+   "lat": 40.789434,
+   "lon": 43.847494,
+   "name": "久姆里"
+  },
+  {
+   "english": "Vanadzor",
+   "lat": 40.812766,
+   "lon": 44.488282,
+   "name": "瓦纳佐尔"
+  },
+  {
+   "english": "Gavarr",
+   "lat": 40.358889,
+   "lon": 45.126667,
+   "name": "加瓦爾"
+  },
+  {
+   "english": "Artashat",
+   "lat": 39.953889,
+   "lon": 44.550556,
+   "name": "阿爾塔沙特"
+  },
+  {
+   "english": "Ashtarak",
+   "lat": 40.301667,
+   "lon": 44.359167,
+   "name": "阿什塔拉克"
+  },
+  {
+   "english": "Ijevan",
+   "lat": 40.875556,
+   "lon": 45.149167,
+   "name": "伊杰万"
+  },
+  {
+   "english": "Yeghegnadzor",
+   "lat": 39.761111,
+   "lon": 45.333333,
+   "name": "葉海格納佐爾"
+  }
+ ],
+ "AO": [
+  {
+   "english": "Luanda",
+   "lat": -8.83634,
+   "lon": 13.232481,
+   "name": "罗安达"
+  },
+  {
+   "english": "Huambo",
+   "lat": -12.74804,
+   "lon": 15.758064,
+   "name": "万博"
+  },
+  {
+   "english": "Lobito",
+   "lat": -12.370009,
+   "lon": 13.54123,
+   "name": "洛比托"
+  },
+  {
+   "english": "Benguela",
+   "lat": -12.578265,
+   "lon": 13.407233,
+   "name": "本格拉"
+  },
+  {
+   "english": "Moçâmedes",
+   "lat": -15.190043,
+   "lon": 12.160022,
+   "name": "纳米贝"
+  },
+  {
+   "english": "Malanje",
+   "lat": -9.54,
+   "lon": 16.340026,
+   "name": "马兰哲"
+  },
+  {
+   "english": "Lubango",
+   "lat": -14.910009,
+   "lon": 13.490019,
+   "name": "盧班戈"
+  },
+  {
+   "english": "Kuito",
+   "lat": -12.380034,
+   "lon": 16.939989,
+   "name": "奎托"
+  },
+  {
+   "english": "Cabinda",
+   "lat": -5.559623,
+   "lon": 12.189995,
+   "name": "卡宾达"
+  },
+  {
+   "english": "Capenda-Camulemba",
+   "lat": -9.419594,
+   "lon": 18.430027,
+   "name": "卡彭達-卡穆倫巴"
+  },
+  {
+   "english": "Soyo",
+   "lat": -6.129614,
+   "lon": 12.369984,
+   "name": "索约"
+  },
+  {
+   "english": "Mbanza-Congo",
+   "lat": -6.269606,
+   "lon": 14.239999,
+   "name": "姆班扎刚果"
+  }
+ ],
+ "AQ": [
+  {
+   "english": "McMurdo Station",
+   "lat": -77.732282,
+   "lon": 166.869416,
+   "name": "麦克默多站"
+  },
+  {
+   "english": "Esperanza Base",
+   "lat": -63.375329,
+   "lon": -57.025902,
+   "name": "埃斯佩兰萨站"
+  },
+  {
+   "english": "Casey Station",
+   "lat": -66.286086,
+   "lon": 110.536214,
+   "name": "凯西站"
+  },
+  {
+   "english": "Amundsen–Scott South Pole Station",
+   "lat": -90,
+   "lon": 176.994452,
+   "name": "阿蒙森-斯科特站"
+  },
+  {
+   "english": "Mirny Station",
+   "lat": -66.57553,
+   "lon": 93.006289,
+   "name": "米爾尼站"
+  },
+  {
+   "english": "Marambio Base",
+   "lat": -64.232889,
+   "lon": -56.650015,
+   "name": "马兰比奥海军准将站"
+  },
+  {
+   "english": "Base Presidente Montalva",
+   "lat": -62.182744,
+   "lon": -58.907652,
+   "name": "爱德华多·弗雷·蒙塔尔瓦总统基地"
+  },
+  {
+   "english": "Rothera Station",
+   "lat": -67.564776,
+   "lon": -68.123541,
+   "name": "罗瑟拉站"
+  },
+  {
+   "english": "Dumont d'Urville Station",
+   "lat": -66.775051,
+   "lon": 139.963684,
+   "name": "迪蒙·迪维尔站"
+  },
+  {
+   "english": "Belgrano II Base",
+   "lat": -77.866321,
+   "lon": -34.616683,
+   "name": "贝尔格拉诺二号站"
+  },
+  {
+   "english": "King Sejong Station",
+   "lat": -62.224853,
+   "lon": -58.771599,
+   "name": "世宗科学基地"
+  },
+  {
+   "english": "Scott Base",
+   "lat": -77.846938,
+   "lon": 166.749102,
+   "name": "斯科特基地"
+  }
+ ],
+ "AR": [
+  {
+   "english": "Buenos Aires",
+   "lat": -34.600556,
+   "lon": -58.399477,
+   "name": "布宜诺斯艾利斯"
+  },
+  {
+   "english": "Córdoba",
+   "lat": -31.398012,
+   "lon": -64.18424,
+   "name": "科尔多瓦"
+  },
+  {
+   "english": "Rosario",
+   "lat": -32.949184,
+   "lon": -60.668254,
+   "name": "罗萨里奥"
+  },
+  {
+   "english": "Mendoza",
+   "lat": -32.881384,
+   "lon": -68.818557,
+   "name": "门多萨"
+  },
+  {
+   "english": "Tucumán",
+   "lat": -26.814054,
+   "lon": -65.21857,
+   "name": "圣米格尔-德-图库曼"
+  },
+  {
+   "english": "La Plata",
+   "lat": -34.909615,
+   "lon": -57.959961,
+   "name": "拉普拉塔"
+  },
+  {
+   "english": "Mar del Plata",
+   "lat": -38.00002,
+   "lon": -57.579984,
+   "name": "马德普拉塔"
+  },
+  {
+   "english": "Salta",
+   "lat": -24.783359,
+   "lon": -65.416638,
+   "name": "萨尔塔"
+  },
+  {
+   "english": "Santa Fe",
+   "lat": -31.623872,
+   "lon": -60.690001,
+   "name": "圣菲"
+  },
+  {
+   "english": "San Juan",
+   "lat": -31.550026,
+   "lon": -68.519988,
+   "name": "圣胡安"
+  },
+  {
+   "english": "San Luis",
+   "lat": -33.299997,
+   "lon": -66.350018,
+   "name": "圣路易斯"
+  },
+  {
+   "english": "Resistencia",
+   "lat": -27.459992,
+   "lon": -58.990028,
+   "name": "雷西斯滕西亚"
+  }
+ ],
+ "AS": [
+  {
+   "english": "Pago Pago",
+   "lat": -14.276611,
+   "lon": -170.706645,
+   "name": "帕果帕果"
+  }
+ ],
+ "AT": [
+  {
+   "english": "Vienna",
+   "lat": 48.201961,
+   "lon": 16.364693,
+   "name": "维也纳"
+  },
+  {
+   "english": "Linz",
+   "lat": 48.319233,
+   "lon": 14.288781,
+   "name": "林茨"
+  },
+  {
+   "english": "Graz",
+   "lat": 47.077758,
+   "lon": 15.410005,
+   "name": "格拉茨"
+  },
+  {
+   "english": "Salzburg",
+   "lat": 47.810478,
+   "lon": 13.04002,
+   "name": "萨尔茨堡"
+  },
+  {
+   "english": "Innsbruck",
+   "lat": 47.280407,
+   "lon": 11.409991,
+   "name": "因斯布鲁克"
+  },
+  {
+   "english": "Klagenfurt",
+   "lat": 46.620344,
+   "lon": 14.31002,
+   "name": "克拉根福"
+  },
+  {
+   "english": "Wiener Neustadt",
+   "lat": 47.815982,
+   "lon": 16.249954,
+   "name": "维也纳新城"
+  },
+  {
+   "english": "Bregenz",
+   "lat": 47.516697,
+   "lon": 9.766702,
+   "name": "布雷根茨"
+  },
+  {
+   "english": "Eisenstadt",
+   "lat": 47.833299,
+   "lon": 16.533298,
+   "name": "艾森斯塔特"
+  }
+ ],
+ "AU": [
+  {
+   "english": "Canberra",
+   "lat": -35.283029,
+   "lon": 149.129026,
+   "name": "堪培拉"
+  },
+  {
+   "english": "Sydney",
+   "lat": -33.918065,
+   "lon": 151.183234,
+   "name": "悉尼"
+  },
+  {
+   "english": "Melbourne",
+   "lat": -37.818086,
+   "lon": 144.97307,
+   "name": "墨尔本"
+  },
+  {
+   "english": "Brisbane",
+   "lat": -27.453085,
+   "lon": 153.033147,
+   "name": "布里斯班"
+  },
+  {
+   "english": "Perth",
+   "lat": -31.953069,
+   "lon": 115.838053,
+   "name": "珀斯"
+  },
+  {
+   "english": "Adelaide",
+   "lat": -34.933042,
+   "lon": 138.598059,
+   "name": "阿德莱德"
+  },
+  {
+   "english": "Newcastle",
+   "lat": -32.845348,
+   "lon": 151.815012,
+   "name": "纽卡斯尔"
+  },
+  {
+   "english": "Gold Coast",
+   "lat": -28.081504,
+   "lon": 153.448246,
+   "name": "黄金海岸"
+  },
+  {
+   "english": "Cranbourne",
+   "lat": -38.099601,
+   "lon": 145.28337,
+   "name": "克兰伯恩"
+  },
+  {
+   "english": "Wollongong",
+   "lat": -34.415381,
+   "lon": 150.890004,
+   "name": "卧龙岗"
+  },
+  {
+   "english": "Geelong",
+   "lat": -38.167495,
+   "lon": 144.395634,
+   "name": "吉朗"
+  },
+  {
+   "english": "Cairns",
+   "lat": -16.88784,
+   "lon": 145.763331,
+   "name": "凯恩斯"
+  }
+ ],
+ "AW": [
+  {
+   "english": "Oranjestad",
+   "lat": 12.530384,
+   "lon": -70.028992,
+   "name": "奥腊涅斯塔德"
+  }
+ ],
+ "AX": [
+  {
+   "english": "Mariehamn",
+   "lat": 60.096996,
+   "lon": 19.949005,
+   "name": "玛丽港"
+  }
+ ],
+ "AZ": [
+  {
+   "english": "Baku",
+   "lat": 40.397218,
+   "lon": 49.860271,
+   "name": "巴库"
+  },
+  {
+   "english": "Ganca",
+   "lat": 40.684996,
+   "lon": 46.350028,
+   "name": "占贾"
+  },
+  {
+   "english": "Sumqayt",
+   "lat": 40.580015,
+   "lon": 49.629983,
+   "name": "苏姆盖特"
+  },
+  {
+   "english": "Naxcivan",
+   "lat": 39.20922,
+   "lon": 45.412205,
+   "name": "纳希切万"
+  },
+  {
+   "english": "Şirvan",
+   "lat": 39.932303,
+   "lon": 48.920259,
+   "name": "希尔万"
+  },
+  {
+   "english": "Saki",
+   "lat": 41.192329,
+   "lon": 47.170547,
+   "name": "舍基"
+  },
+  {
+   "english": "Lankaran",
+   "lat": 38.754003,
+   "lon": 48.851064,
+   "name": "连科兰"
+  },
+  {
+   "english": "Stepanakert",
+   "lat": 39.815643,
+   "lon": 46.751968,
+   "name": "斯捷潘纳克特"
+  },
+  {
+   "english": "Yevlax",
+   "lat": 40.617197,
+   "lon": 47.150031,
+   "name": "葉夫拉赫"
+  },
+  {
+   "english": "Kapan",
+   "lat": 39.201521,
+   "lon": 46.414986,
+   "name": "卡潘"
+  },
+  {
+   "english": "Goycay",
+   "lat": 40.653422,
+   "lon": 47.74059,
+   "name": "蓋奧克恰伊"
+  },
+  {
+   "english": "Tovuz",
+   "lat": 40.992222,
+   "lon": 45.628889,
+   "name": "塔乌兹"
+  }
+ ],
+ "BA": [
+  {
+   "english": "Sarajevo",
+   "lat": 43.850022,
+   "lon": 18.383002,
+   "name": "萨拉热窝"
+  },
+  {
+   "english": "Banja Luka",
+   "lat": 44.780405,
+   "lon": 17.179974,
+   "name": "巴尼亚卢卡"
+  },
+  {
+   "english": "Zenica",
+   "lat": 44.219974,
+   "lon": 17.919981,
+   "name": "泽尼察"
+  },
+  {
+   "english": "Mostar",
+   "lat": 43.350492,
+   "lon": 17.820039,
+   "name": "莫斯塔尔"
+  },
+  {
+   "english": "Tuzla",
+   "lat": 44.550471,
+   "lon": 18.680038,
+   "name": "图兹拉"
+  },
+  {
+   "english": "Prijedor",
+   "lat": 44.980393,
+   "lon": 16.700004,
+   "name": "普里耶多尔"
+  }
+ ],
+ "BB": [
+  {
+   "english": "Bridgetown",
+   "lat": 13.102003,
+   "lon": -59.616527,
+   "name": "布里奇顿"
+  }
+ ],
+ "BD": [
+  {
+   "english": "Dhaka",
+   "lat": 23.725006,
+   "lon": 90.406634,
+   "name": "达卡"
+  },
+  {
+   "english": "Chattogram",
+   "lat": 22.331938,
+   "lon": 91.798022,
+   "name": "吉大港"
+  },
+  {
+   "english": "Khulna",
+   "lat": 22.841933,
+   "lon": 89.558055,
+   "name": "库尔纳"
+  },
+  {
+   "english": "Rajshahi",
+   "lat": 24.37693,
+   "lon": 88.603074,
+   "name": "拉杰沙希"
+  },
+  {
+   "english": "Comilla",
+   "lat": 23.470414,
+   "lon": 91.16998,
+   "name": "库米拉"
+  },
+  {
+   "english": "Mymensingh",
+   "lat": 24.750413,
+   "lon": 90.380002,
+   "name": "迈门辛"
+  },
+  {
+   "english": "Rangpur",
+   "lat": 25.750016,
+   "lon": 89.280018,
+   "name": "朗布尔"
+  },
+  {
+   "english": "Jashore",
+   "lat": 23.170432,
+   "lon": 89.199971,
+   "name": "杰索尔"
+  },
+  {
+   "english": "Sylhet",
+   "lat": 24.903556,
+   "lon": 91.873606,
+   "name": "锡尔赫特"
+  },
+  {
+   "english": "Saidpur",
+   "lat": 25.800427,
+   "lon": 88.999983,
+   "name": "赛伊德布尔"
+  },
+  {
+   "english": "Narayanganj",
+   "lat": 23.620405,
+   "lon": 90.499995,
+   "name": "纳拉扬甘杰"
+  },
+  {
+   "english": "Barishal",
+   "lat": 22.700409,
+   "lon": 90.37499,
+   "name": "巴里薩爾"
+  }
+ ],
+ "BE": [
+  {
+   "english": "Brussels",
+   "lat": 50.835263,
+   "lon": 4.331371,
+   "name": "布鲁塞尔"
+  },
+  {
+   "english": "Antwerpen",
+   "lat": 51.222319,
+   "lon": 4.413071,
+   "name": "安特卫普"
+  },
+  {
+   "english": "Liège",
+   "lat": 50.629996,
+   "lon": 5.580011,
+   "name": "列日"
+  },
+  {
+   "english": "Gent",
+   "lat": 51.029998,
+   "lon": 3.700022,
+   "name": "根特"
+  },
+  {
+   "english": "Charleroi",
+   "lat": 50.420397,
+   "lon": 4.450002,
+   "name": "沙勒罗瓦"
+  },
+  {
+   "english": "Brugge",
+   "lat": 51.220374,
+   "lon": 3.230025,
+   "name": "布鲁日"
+  },
+  {
+   "english": "Namur",
+   "lat": 50.470394,
+   "lon": 4.870028,
+   "name": "那慕尔"
+  },
+  {
+   "english": "Mons",
+   "lat": 50.445999,
+   "lon": 3.939004,
+   "name": "蒙斯"
+  },
+  {
+   "english": "Hasselt",
+   "lat": 50.964003,
+   "lon": 5.483998,
+   "name": "哈瑟尔特"
+  },
+  {
+   "english": "Arlon",
+   "lat": 49.683303,
+   "lon": 5.816701,
+   "name": "阿尔隆"
+  }
+ ],
+ "BF": [
+  {
+   "english": "Ouagadougou",
+   "lat": 12.372262,
+   "lon": -1.52667,
+   "name": "瓦加杜古"
+  },
+  {
+   "english": "Bobo Dioulasso",
+   "lat": 11.179975,
+   "lon": -4.289981,
+   "name": "博博迪乌拉索"
+  },
+  {
+   "english": "Koudougou",
+   "lat": 12.250478,
+   "lon": -2.369995,
+   "name": "库杜古"
+  },
+  {
+   "english": "Ouahigouya",
+   "lat": 13.570424,
+   "lon": -2.419992,
+   "name": "瓦希古亞"
+  },
+  {
+   "english": "Banfora",
+   "lat": 10.630448,
+   "lon": -4.760004,
+   "name": "邦福拉"
+  },
+  {
+   "english": "Dédougou",
+   "lat": 12.455001,
+   "lon": -3.464,
+   "name": "代杜古"
+  },
+  {
+   "english": "Kaya",
+   "lat": 13.090375,
+   "lon": -1.090047,
+   "name": "卡亞"
+  },
+  {
+   "english": "Tenkodogo",
+   "lat": 11.780404,
+   "lon": -0.369704,
+   "name": "滕科多戈"
+  },
+  {
+   "english": "Dori",
+   "lat": 14.033997,
+   "lon": -0.027999,
+   "name": "多里"
+  },
+  {
+   "english": "Réo",
+   "lat": 12.333492,
+   "lon": -2.466945,
+   "name": "雷奥"
+  },
+  {
+   "english": "Fada Ngourma",
+   "lat": 12.054996,
+   "lon": 0.361,
+   "name": "法达恩古尔马"
+  },
+  {
+   "english": "Koupéla",
+   "lat": 12.177,
+   "lon": -0.356004,
+   "name": "库佩拉"
+  }
+ ],
+ "BG": [
+  {
+   "english": "Sofia",
+   "lat": 42.685295,
+   "lon": 23.314708,
+   "name": "索非亚"
+  },
+  {
+   "english": "Plovdiv",
+   "lat": 42.153976,
+   "lon": 24.753982,
+   "name": "普罗夫迪夫"
+  },
+  {
+   "english": "Varna",
+   "lat": 43.215643,
+   "lon": 27.895289,
+   "name": "瓦尔纳"
+  },
+  {
+   "english": "Burgas",
+   "lat": 42.5146,
+   "lon": 27.474643,
+   "name": "布尔加斯"
+  },
+  {
+   "english": "Ruse",
+   "lat": 43.853691,
+   "lon": 25.973339,
+   "name": "鲁塞"
+  },
+  {
+   "english": "Stara Zagora",
+   "lat": 42.423133,
+   "lon": 25.622715,
+   "name": "旧扎戈拉"
+  },
+  {
+   "english": "Pleven",
+   "lat": 43.423769,
+   "lon": 24.613371,
+   "name": "普列文"
+  },
+  {
+   "english": "Sliven",
+   "lat": 42.67937,
+   "lon": 26.33001,
+   "name": "斯利文"
+  },
+  {
+   "english": "Dobrich",
+   "lat": 43.585052,
+   "lon": 27.839996,
+   "name": "多布里奇"
+  },
+  {
+   "english": "Shumen",
+   "lat": 43.270006,
+   "lon": 26.929353,
+   "name": "舒门"
+  },
+  {
+   "english": "Pernik",
+   "lat": 42.609995,
+   "lon": 23.022719,
+   "name": "佩尔尼克"
+  },
+  {
+   "english": "Khaskovo",
+   "lat": 41.943782,
+   "lon": 25.563287,
+   "name": "哈斯科沃"
+  }
+ ],
+ "BH": [
+  {
+   "english": "Manama",
+   "lat": 26.236136,
+   "lon": 50.583052,
+   "name": "麦纳麦"
+  }
+ ],
+ "BI": [
+  {
+   "english": "Bujumbura",
+   "lat": -3.376087,
+   "lon": 29.360006,
+   "name": "布琼布拉"
+  },
+  {
+   "english": "Muyinga",
+   "lat": -2.852347,
+   "lon": 30.31726,
+   "name": "穆因加"
+  },
+  {
+   "english": "Ruyigi",
+   "lat": -3.481002,
+   "lon": 30.243997,
+   "name": "鲁伊吉"
+  },
+  {
+   "english": "Gitega",
+   "lat": -3.426007,
+   "lon": 29.843594,
+   "name": "基特加"
+  },
+  {
+   "english": "Ngozi",
+   "lat": -2.912004,
+   "lon": 29.825002,
+   "name": "恩戈齊"
+  },
+  {
+   "english": "Rutana",
+   "lat": -3.931002,
+   "lon": 29.993005,
+   "name": "鲁塔纳"
+  },
+  {
+   "english": "Bururi",
+   "lat": -3.950729,
+   "lon": 29.61658,
+   "name": "布鲁里"
+  },
+  {
+   "english": "Makamba",
+   "lat": -4.133304,
+   "lon": 29.8,
+   "name": "马坎巴"
+  },
+  {
+   "english": "Kayanza",
+   "lat": -2.899998,
+   "lon": 29.566702,
+   "name": "卡扬扎"
+  },
+  {
+   "english": "Muramvya",
+   "lat": -3.260997,
+   "lon": 29.611999,
+   "name": "穆拉姆维亚"
+  },
+  {
+   "english": "Bubanza",
+   "lat": -3.083301,
+   "lon": 29.366704,
+   "name": "布班扎"
+  },
+  {
+   "english": "Karusi",
+   "lat": -3.099996,
+   "lon": 30.162997,
+   "name": "卡鲁齐"
+  }
+ ],
+ "BJ": [
+  {
+   "english": "Cotonou",
+   "lat": 6.401954,
+   "lon": 2.518045,
+   "name": "科托努"
+  },
+  {
+   "english": "Porto-Novo",
+   "lat": 6.483311,
+   "lon": 2.616626,
+   "name": "波多诺伏"
+  },
+  {
+   "english": "Djougou",
+   "lat": 9.700427,
+   "lon": 1.680042,
+   "name": "朱古"
+  },
+  {
+   "english": "Parakou",
+   "lat": 9.34001,
+   "lon": 2.620036,
+   "name": "帕拉库"
+  },
+  {
+   "english": "Kandi",
+   "lat": 11.130366,
+   "lon": 2.940017,
+   "name": "康迪"
+  },
+  {
+   "english": "Lokossa",
+   "lat": 6.615,
+   "lon": 1.715005,
+   "name": "洛科薩"
+  },
+  {
+   "english": "Ouidah",
+   "lat": 6.360373,
+   "lon": 2.089991,
+   "name": "威达"
+  },
+  {
+   "english": "Abomey",
+   "lat": 7.1904,
+   "lon": 1.989997,
+   "name": "阿波美"
+  },
+  {
+   "english": "Natitingou",
+   "lat": 10.320415,
+   "lon": 1.389982,
+   "name": "纳蒂廷古"
+  }
+ ],
+ "BM": [
+  {
+   "english": "Hamilton",
+   "lat": 32.29419,
+   "lon": -64.783937,
+   "name": "哈密尔顿"
+  }
+ ],
+ "BN": [
+  {
+   "english": "Bandar Seri Begawan",
+   "lat": 4.883331,
+   "lon": 114.933284,
+   "name": "斯里巴加湾"
+  }
+ ],
+ "BO": [
+  {
+   "english": "La Paz",
+   "lat": -16.496028,
+   "lon": -68.151931,
+   "name": "拉巴斯"
+  },
+  {
+   "english": "Sucre",
+   "lat": -19.040971,
+   "lon": -65.259516,
+   "name": "苏克雷"
+  },
+  {
+   "english": "Santa Cruz",
+   "lat": -17.751972,
+   "lon": -63.227942,
+   "name": "圣克鲁斯"
+  },
+  {
+   "english": "Cochabamba",
+   "lat": -17.410011,
+   "lon": -66.169977,
+   "name": "科恰班巴"
+  },
+  {
+   "english": "Oruro",
+   "lat": -17.97995,
+   "lon": -67.129996,
+   "name": "奥鲁罗"
+  },
+  {
+   "english": "Santa Ana",
+   "lat": -13.760001,
+   "lon": -65.579961,
+   "name": "聖安納德爾亞庫馬"
+  },
+  {
+   "english": "Quillacollo",
+   "lat": -17.399986,
+   "lon": -66.279996,
+   "name": "基亞科約"
+  },
+  {
+   "english": "Potosí",
+   "lat": -19.569569,
+   "lon": -65.750028,
+   "name": "波托西"
+  },
+  {
+   "english": "Tarija",
+   "lat": -21.516685,
+   "lon": -64.749986,
+   "name": "塔里哈"
+  },
+  {
+   "english": "Montero",
+   "lat": -17.349601,
+   "lon": -63.260025,
+   "name": "蒙特罗"
+  },
+  {
+   "english": "Trinidad",
+   "lat": -14.833372,
+   "lon": -64.899977,
+   "name": "特立尼达"
+  },
+  {
+   "english": "Riberalta",
+   "lat": -10.983013,
+   "lon": -66.100007,
+   "name": "里韦拉尔塔"
+  }
+ ],
+ "BR": [
+  {
+   "english": "Brasília",
+   "lat": -15.781394,
+   "lon": -47.917998,
+   "name": "巴西利亚"
+  },
+  {
+   "english": "São Paulo",
+   "lat": -23.556734,
+   "lon": -46.626966,
+   "name": "圣保罗"
+  },
+  {
+   "english": "Rio de Janeiro",
+   "lat": -22.923077,
+   "lon": -43.226967,
+   "name": "里约热内卢"
+  },
+  {
+   "english": "Belo Horizonte",
+   "lat": -19.91308,
+   "lon": -43.91695,
+   "name": "贝洛奥里藏特"
+  },
+  {
+   "english": "Porto Alegre",
+   "lat": -30.048069,
+   "lon": -51.201958,
+   "name": "阿雷格里港"
+  },
+  {
+   "english": "Recife",
+   "lat": -8.0737,
+   "lon": -34.917551,
+   "name": "累西腓"
+  },
+  {
+   "english": "Fortaleza",
+   "lat": -3.748072,
+   "lon": -38.581927,
+   "name": "福塔雷萨"
+  },
+  {
+   "english": "Salvador",
+   "lat": -12.968026,
+   "lon": -38.481933,
+   "name": "萨尔瓦多"
+  },
+  {
+   "english": "Curitiba",
+   "lat": -25.418067,
+   "lon": -49.321944,
+   "name": "库里奇巴"
+  },
+  {
+   "english": "Campinas",
+   "lat": -22.898066,
+   "lon": -47.101976,
+   "name": "坎皮纳斯"
+  },
+  {
+   "english": "Belém",
+   "lat": -1.448057,
+   "lon": -48.481969,
+   "name": "贝伦"
+  },
+  {
+   "english": "Goiânia",
+   "lat": -16.718081,
+   "lon": -49.301971,
+   "name": "戈亚尼亚"
+  }
+ ],
+ "BS": [
+  {
+   "english": "Nassau",
+   "lat": 25.08339,
+   "lon": -77.350044,
+   "name": "拿骚"
+  },
+  {
+   "english": "Freeport",
+   "lat": 26.533276,
+   "lon": -78.700013,
+   "name": "自由港"
+  }
+ ],
+ "BT": [
+  {
+   "english": "Thimphu",
+   "lat": 27.472986,
+   "lon": 89.639014,
+   "name": "廷布"
+  },
+  {
+   "english": "Paro",
+   "lat": 27.42937,
+   "lon": 89.416777,
+   "name": "帕罗"
+  },
+  {
+   "english": "Punakha",
+   "lat": 27.584154,
+   "lon": 89.864135,
+   "name": "普那卡"
+  },
+  {
+   "english": "Wangdue Prodrang",
+   "lat": 27.433296,
+   "lon": 89.916697,
+   "name": "旺杜波德朗"
+  }
+ ],
+ "BW": [
+  {
+   "english": "Gaborone",
+   "lat": -24.646314,
+   "lon": 25.911948,
+   "name": "嘉柏隆里"
+  },
+  {
+   "english": "Francistown",
+   "lat": -21.17004,
+   "lon": 27.500016,
+   "name": "弗朗西斯敦"
+  },
+  {
+   "english": "Lobatse",
+   "lat": -25.219612,
+   "lon": 25.680024,
+   "name": "洛巴策"
+  },
+  {
+   "english": "Molepolole",
+   "lat": -24.399972,
+   "lon": 25.510009,
+   "name": "莫莱波洛莱"
+  },
+  {
+   "english": "Mahalapye",
+   "lat": -23.1,
+   "lon": 26.820006,
+   "name": "马哈拉佩"
+  },
+  {
+   "english": "Maun",
+   "lat": -19.989595,
+   "lon": 23.420007,
+   "name": "马翁"
+  },
+  {
+   "english": "Serowe",
+   "lat": -22.390017,
+   "lon": 26.710039,
+   "name": "塞罗韦"
+  },
+  {
+   "english": "Kanye",
+   "lat": -24.969601,
+   "lon": 25.339993,
+   "name": "卡内"
+  },
+  {
+   "english": "Mochudi",
+   "lat": -24.377004,
+   "lon": 26.152003,
+   "name": "莫丘迪"
+  },
+  {
+   "english": "Palapye",
+   "lat": -22.559619,
+   "lon": 27.130013,
+   "name": "帕拉佩"
+  },
+  {
+   "english": "Tshabong",
+   "lat": -26.009486,
+   "lon": 22.400018,
+   "name": "察邦"
+  },
+  {
+   "english": "Kasane",
+   "lat": -17.809573,
+   "lon": 25.150031,
+   "name": "卡萨内"
+  }
+ ],
+ "BY": [
+  {
+   "english": "Minsk",
+   "lat": 53.901923,
+   "lon": 27.564681,
+   "name": "明斯克"
+  },
+  {
+   "english": "Homyel",
+   "lat": 52.430016,
+   "lon": 31.000009,
+   "name": "戈梅利"
+  },
+  {
+   "english": "Mahilyow",
+   "lat": 53.898505,
+   "lon": 30.32465,
+   "name": "莫吉廖夫"
+  },
+  {
+   "english": "Vitsyebsk",
+   "lat": 55.18871,
+   "lon": 30.18533,
+   "name": "维捷布斯克"
+  },
+  {
+   "english": "Hrodna",
+   "lat": 53.677872,
+   "lon": 23.83409,
+   "name": "格罗德诺"
+  },
+  {
+   "english": "Brest",
+   "lat": 52.099984,
+   "lon": 23.69999,
+   "name": "布列斯特"
+  },
+  {
+   "english": "Babruysk",
+   "lat": 53.126562,
+   "lon": 29.192781,
+   "name": "博布鲁伊斯克"
+  },
+  {
+   "english": "Baranavichy",
+   "lat": 53.136846,
+   "lon": 26.01344,
+   "name": "巴拉诺维奇"
+  },
+  {
+   "english": "Barysaw",
+   "lat": 54.226004,
+   "lon": 28.492152,
+   "name": "鲍里索夫"
+  },
+  {
+   "english": "Orsha",
+   "lat": 54.515315,
+   "lon": 30.421543,
+   "name": "奥尔沙"
+  },
+  {
+   "english": "Pinsk",
+   "lat": 52.127863,
+   "lon": 26.094056,
+   "name": "平斯克"
+  },
+  {
+   "english": "Mazyr",
+   "lat": 52.045956,
+   "lon": 29.272156,
+   "name": "莫济里"
+  }
+ ],
+ "BZ": [
+  {
+   "english": "Belmopan",
+   "lat": 17.252034,
+   "lon": -88.767073,
+   "name": "贝尔墨邦"
+  },
+  {
+   "english": "Belize City",
+   "lat": 17.498711,
+   "lon": -88.188375,
+   "name": "伯利兹"
+  },
+  {
+   "english": "Orange Walk",
+   "lat": 18.090432,
+   "lon": -88.55998,
+   "name": "橘园镇"
+  },
+  {
+   "english": "El Cayo",
+   "lat": 17.155998,
+   "lon": -89.061003,
+   "name": "埃尔卡约"
+  },
+  {
+   "english": "Dangriga",
+   "lat": 16.970035,
+   "lon": -88.22,
+   "name": "丹格里加"
+  },
+  {
+   "english": "Corozal",
+   "lat": 18.397998,
+   "lon": -88.388001,
+   "name": "科罗萨尔镇"
+  },
+  {
+   "english": "Punta Gorda",
+   "lat": 16.100347,
+   "lon": -88.810016,
+   "name": "蓬塔戈尔达"
+  }
+ ],
+ "CA": [
+  {
+   "english": "Ottawa",
+   "lat": 45.418643,
+   "lon": -75.701961,
+   "name": "渥太华"
+  },
+  {
+   "english": "Toronto",
+   "lat": 43.701926,
+   "lon": -79.421967,
+   "name": "多伦多"
+  },
+  {
+   "english": "Montréal",
+   "lat": 45.501945,
+   "lon": -73.585243,
+   "name": "蒙特利尔"
+  },
+  {
+   "english": "Vancouver",
+   "lat": 49.275362,
+   "lon": -123.12359,
+   "name": "温哥华"
+  },
+  {
+   "english": "Calgary",
+   "lat": 51.084938,
+   "lon": -114.081944,
+   "name": "卡尔加里"
+  },
+  {
+   "english": "Edmonton",
+   "lat": 53.551971,
+   "lon": -113.501928,
+   "name": "埃德蒙顿"
+  },
+  {
+   "english": "Hamilton",
+   "lat": 43.249982,
+   "lon": -79.829996,
+   "name": "哈密尔顿"
+  },
+  {
+   "english": "Winnipeg",
+   "lat": 49.882988,
+   "lon": -97.165992,
+   "name": "温尼伯"
+  },
+  {
+   "english": "Québec",
+   "lat": 46.839969,
+   "lon": -71.24561,
+   "name": "魁北克"
+  },
+  {
+   "english": "Oshawa",
+   "lat": 43.879995,
+   "lon": -78.849978,
+   "name": "奥沙华"
+  },
+  {
+   "english": "Kitchener",
+   "lat": 43.449995,
+   "lon": -80.500007,
+   "name": "基秦拿"
+  },
+  {
+   "english": "Halifax",
+   "lat": 44.650025,
+   "lon": -63.600005,
+   "name": "哈利法克斯"
+  }
+ ],
+ "CD": [
+  {
+   "english": "Kinshasa",
+   "lat": -4.327778,
+   "lon": 15.313026,
+   "name": "金沙萨"
+  },
+  {
+   "english": "Lubumbashi",
+   "lat": -11.678079,
+   "lon": 27.478072,
+   "name": "卢本巴希"
+  },
+  {
+   "english": "Mbuji-Mayi",
+   "lat": -6.148081,
+   "lon": 23.59805,
+   "name": "姆布吉马伊"
+  },
+  {
+   "english": "Kananga",
+   "lat": -5.888096,
+   "lon": 22.398072,
+   "name": "卡南加"
+  },
+  {
+   "english": "Kikwit",
+   "lat": -5.030043,
+   "lon": 18.850002,
+   "name": "基奎特"
+  },
+  {
+   "english": "Kisangani",
+   "lat": 0.520006,
+   "lon": 25.22,
+   "name": "基桑加尼"
+  },
+  {
+   "english": "Bukavu",
+   "lat": -2.50999,
+   "lon": 28.840038,
+   "name": "布卡武"
+  },
+  {
+   "english": "Likasi",
+   "lat": -10.970042,
+   "lon": 26.780009,
+   "name": "利卡西"
+  },
+  {
+   "english": "Kolwezi",
+   "lat": -10.716724,
+   "lon": 25.47244,
+   "name": "科卢韦齐"
+  },
+  {
+   "english": "Beni",
+   "lat": 0.490447,
+   "lon": 29.450026,
+   "name": "贝尼"
+  },
+  {
+   "english": "Butembo",
+   "lat": 0.130004,
+   "lon": 29.280011,
+   "name": "布滕博"
+  },
+  {
+   "english": "Mbandaka",
+   "lat": 0.040035,
+   "lon": 18.260012,
+   "name": "姆班达卡"
+  }
+ ],
+ "CF": [
+  {
+   "english": "Bangui",
+   "lat": 4.366644,
+   "lon": 18.558288,
+   "name": "班吉"
+  },
+  {
+   "english": "Mbaïki",
+   "lat": 3.870421,
+   "lon": 17.999976,
+   "name": "姆拜基"
+  },
+  {
+   "english": "Bossangoa",
+   "lat": 6.483724,
+   "lon": 17.449984,
+   "name": "博桑戈阿"
+  },
+  {
+   "english": "Bambari",
+   "lat": 5.76196,
+   "lon": 20.667203,
+   "name": "班巴里"
+  },
+  {
+   "english": "Berbérati",
+   "lat": 4.249959,
+   "lon": 15.780008,
+   "name": "貝貝拉蒂"
+  },
+  {
+   "english": "Kaga Bandoro",
+   "lat": 6.980387,
+   "lon": 19.180007,
+   "name": "卡加班多罗"
+  },
+  {
+   "english": "Bozoum",
+   "lat": 6.31699,
+   "lon": 16.38333,
+   "name": "博祖姆"
+  },
+  {
+   "english": "Carnot",
+   "lat": 4.93369,
+   "lon": 15.866618,
+   "name": "卡諾"
+  },
+  {
+   "english": "Bouar",
+   "lat": 5.95001,
+   "lon": 15.599967,
+   "name": "布阿尔"
+  },
+  {
+   "english": "Sibut",
+   "lat": 5.73377,
+   "lon": 19.083321,
+   "name": "锡布"
+  },
+  {
+   "english": "Bangassou",
+   "lat": 4.733754,
+   "lon": 22.816633,
+   "name": "班加蘇"
+  },
+  {
+   "english": "Bria",
+   "lat": 6.533308,
+   "lon": 21.983299,
+   "name": "布里亞"
+  }
+ ],
+ "CG": [
+  {
+   "english": "Brazzaville",
+   "lat": -4.25724,
+   "lon": 15.282744,
+   "name": "布拉柴维尔"
+  },
+  {
+   "english": "Pointe-Noire",
+   "lat": -4.770007,
+   "lon": 11.880039,
+   "name": "黑角"
+  },
+  {
+   "english": "Loubomo",
+   "lat": -4.179604,
+   "lon": 12.670017,
+   "name": "多利西"
+  },
+  {
+   "english": "Kayes",
+   "lat": -4.180018,
+   "lon": 13.280006,
+   "name": "卡耶斯"
+  },
+  {
+   "english": "Owando",
+   "lat": -0.479623,
+   "lon": 15.92,
+   "name": "奥旺多"
+  },
+  {
+   "english": "Mossendjo",
+   "lat": -2.939628,
+   "lon": 12.719988,
+   "name": "莫森焦"
+  },
+  {
+   "english": "Ouésso",
+   "lat": 1.609991,
+   "lon": 16.050018,
+   "name": "韋索"
+  },
+  {
+   "english": "Sibiti",
+   "lat": -3.689608,
+   "lon": 13.350027,
+   "name": "錫比提"
+  },
+  {
+   "english": "Madingou",
+   "lat": -4.164003,
+   "lon": 13.554001,
+   "name": "馬丁古"
+  },
+  {
+   "english": "Gamboma",
+   "lat": -1.879486,
+   "lon": 15.85003,
+   "name": "甘博马"
+  },
+  {
+   "english": "Impfondo",
+   "lat": 1.640377,
+   "lon": 18.040025,
+   "name": "因普丰多"
+  },
+  {
+   "english": "Kinkala",
+   "lat": -4.356,
+   "lon": 14.761999,
+   "name": "金卡拉"
+  }
+ ],
+ "CH": [
+  {
+   "english": "Bern",
+   "lat": 46.916683,
+   "lon": 7.466976,
+   "name": "伯尔尼"
+  },
+  {
+   "english": "Geneva",
+   "lat": 46.210008,
+   "lon": 6.140028,
+   "name": "日内瓦"
+  },
+  {
+   "english": "Zürich",
+   "lat": 47.381934,
+   "lon": 8.548064,
+   "name": "苏黎世"
+  },
+  {
+   "english": "Basel",
+   "lat": 47.580389,
+   "lon": 7.590017,
+   "name": "巴塞尔"
+  },
+  {
+   "english": "Lausanne",
+   "lat": 46.530427,
+   "lon": 6.650023,
+   "name": "洛桑"
+  },
+  {
+   "english": "Luzern",
+   "lat": 47.050421,
+   "lon": 8.280001,
+   "name": "卢塞恩"
+  },
+  {
+   "english": "Lugano",
+   "lat": 46.000382,
+   "lon": 8.966677,
+   "name": "卢加诺"
+  },
+  {
+   "english": "Biel",
+   "lat": 47.16659,
+   "lon": 7.250038,
+   "name": "比尔"
+  },
+  {
+   "english": "Saint Gallen",
+   "lat": 47.422998,
+   "lon": 9.361999,
+   "name": "圣加仑"
+  },
+  {
+   "english": "Chur",
+   "lat": 46.85002,
+   "lon": 9.50003,
+   "name": "库尔"
+  },
+  {
+   "english": "Schaffhausen",
+   "lat": 47.706003,
+   "lon": 8.632999,
+   "name": "沙夫豪森"
+  },
+  {
+   "english": "Fribourg",
+   "lat": 46.8,
+   "lon": 7.149997,
+   "name": "弗里堡"
+  }
+ ],
+ "CI": [
+  {
+   "english": "Abidjan",
+   "lat": 5.321943,
+   "lon": -4.041994,
+   "name": "阿比让"
+  },
+  {
+   "english": "Yamoussoukro",
+   "lat": 6.818381,
+   "lon": -5.275503,
+   "name": "亚穆苏克罗"
+  },
+  {
+   "english": "Bouaké",
+   "lat": 7.689982,
+   "lon": -5.030014,
+   "name": "布瓦凯"
+  },
+  {
+   "english": "Daloa",
+   "lat": 6.889979,
+   "lon": -6.450005,
+   "name": "达洛亚"
+  },
+  {
+   "english": "San-Pedro",
+   "lat": 4.770418,
+   "lon": -6.639967,
+   "name": "圣佩德罗"
+  },
+  {
+   "english": "Korhogo",
+   "lat": 9.459977,
+   "lon": -5.639951,
+   "name": "科霍戈"
+  },
+  {
+   "english": "Man",
+   "lat": 7.400413,
+   "lon": -7.549989,
+   "name": "曼镇"
+  },
+  {
+   "english": "Divo",
+   "lat": 5.839002,
+   "lon": -5.360004,
+   "name": "迪沃"
+  },
+  {
+   "english": "Gagnoa",
+   "lat": 6.150411,
+   "lon": -5.879988,
+   "name": "加尼奧阿"
+  },
+  {
+   "english": "Soubré",
+   "lat": 5.790408,
+   "lon": -6.610021,
+   "name": "苏布雷"
+  },
+  {
+   "english": "Abengourou",
+   "lat": 6.730376,
+   "lon": -3.490004,
+   "name": "阿本古鲁"
+  },
+  {
+   "english": "Agboville",
+   "lat": 5.940347,
+   "lon": -4.280034,
+   "name": "阿博维尔"
+  }
+ ],
+ "CK": [
+  {
+   "english": "Avarua",
+   "lat": -21.196226,
+   "lon": -159.785437,
+   "name": "阿瓦鲁阿"
+  }
+ ],
+ "CL": [
+  {
+   "english": "Santiago",
+   "lat": -33.448068,
+   "lon": -70.668987,
+   "name": "圣地亚哥"
+  },
+  {
+   "english": "Concepción",
+   "lat": -36.830014,
+   "lon": -73.050022,
+   "name": "康塞普西翁"
+  },
+  {
+   "english": "Valparaíso",
+   "lat": -33.045819,
+   "lon": -71.62296,
+   "name": "瓦尔帕莱索"
+  },
+  {
+   "english": "Viña del Mar",
+   "lat": -33.029988,
+   "lon": -71.539985,
+   "name": "比尼亚德尔马"
+  },
+  {
+   "english": "Antofagasta",
+   "lat": -23.649992,
+   "lon": -70.400003,
+   "name": "安托法加斯塔"
+  },
+  {
+   "english": "Talcahuano",
+   "lat": -36.716688,
+   "lon": -73.116659,
+   "name": "塔尔卡瓦诺"
+  },
+  {
+   "english": "Temuco",
+   "lat": -38.730002,
+   "lon": -72.579999,
+   "name": "特木科"
+  },
+  {
+   "english": "San Bernardo",
+   "lat": -33.599979,
+   "lon": -70.699985,
+   "name": "圣贝尔纳多"
+  },
+  {
+   "english": "Rancagua",
+   "lat": -34.170022,
+   "lon": -70.739982,
+   "name": "兰卡瓜"
+  },
+  {
+   "english": "Iquique",
+   "lat": -20.249993,
+   "lon": -70.129968,
+   "name": "伊基克"
+  },
+  {
+   "english": "Talca",
+   "lat": -35.455008,
+   "lon": -71.670003,
+   "name": "塔尔卡"
+  },
+  {
+   "english": "Arica",
+   "lat": -18.500022,
+   "lon": -70.289984,
+   "name": "阿里卡"
+  }
+ ],
+ "CM": [
+  {
+   "english": "Yaoundé",
+   "lat": 3.868647,
+   "lon": 11.514705,
+   "name": "雅温得"
+  },
+  {
+   "english": "Douala",
+   "lat": 4.062356,
+   "lon": 9.708045,
+   "name": "杜阿拉"
+  },
+  {
+   "english": "Bamenda",
+   "lat": 5.959984,
+   "lon": 10.150016,
+   "name": "巴门达"
+  },
+  {
+   "english": "Garoua",
+   "lat": 9.300012,
+   "lon": 13.390025,
+   "name": "加鲁阿"
+  },
+  {
+   "english": "Maroua",
+   "lat": 10.595566,
+   "lon": 14.324696,
+   "name": "马鲁阿"
+  },
+  {
+   "english": "Bafoussam",
+   "lat": 5.490426,
+   "lon": 10.409948,
+   "name": "巴富薩姆"
+  },
+  {
+   "english": "Ngaoundéré",
+   "lat": 7.320366,
+   "lon": 13.579987,
+   "name": "恩冈代雷"
+  },
+  {
+   "english": "Bertoua",
+   "lat": 4.58043,
+   "lon": 13.679981,
+   "name": "贝尔图阿"
+  },
+  {
+   "english": "Limbe",
+   "lat": 4.030386,
+   "lon": 9.190023,
+   "name": "林贝"
+  },
+  {
+   "english": "Edéa",
+   "lat": 3.800477,
+   "lon": 10.119992,
+   "name": "埃代阿"
+  },
+  {
+   "english": "Kumba",
+   "lat": 4.640374,
+   "lon": 9.439982,
+   "name": "昆巴"
+  },
+  {
+   "english": "Kumbo",
+   "lat": 6.220381,
+   "lon": 10.680009,
+   "name": "昆博"
+  }
+ ],
+ "CO": [
+  {
+   "english": "Bogota",
+   "lat": 4.598369,
+   "lon": -74.08529,
+   "name": "波哥大"
+  },
+  {
+   "english": "Medellín",
+   "lat": 6.276949,
+   "lon": -75.576956,
+   "name": "麦德林"
+  },
+  {
+   "english": "Cali",
+   "lat": 3.401905,
+   "lon": -76.501912,
+   "name": "卡利"
+  },
+  {
+   "english": "Barranquilla",
+   "lat": 10.961935,
+   "lon": -74.801913,
+   "name": "巴兰基亚"
+  },
+  {
+   "english": "Bucaramanga",
+   "lat": 7.132039,
+   "lon": -73.127829,
+   "name": "布卡拉曼加"
+  },
+  {
+   "english": "Cartagena",
+   "lat": 10.401684,
+   "lon": -75.516339,
+   "name": "卡塔赫纳"
+  },
+  {
+   "english": "Cúcuta",
+   "lat": 7.920019,
+   "lon": -72.519977,
+   "name": "库库塔"
+  },
+  {
+   "english": "Soledad",
+   "lat": 10.920017,
+   "lon": -74.769995,
+   "name": "索萊達"
+  },
+  {
+   "english": "Pereira",
+   "lat": 4.81039,
+   "lon": -75.679991,
+   "name": "佩雷拉"
+  },
+  {
+   "english": "Bello",
+   "lat": 6.329987,
+   "lon": -75.569997,
+   "name": "貝約"
+  },
+  {
+   "english": "Santa Marta",
+   "lat": 11.247206,
+   "lon": -74.201657,
+   "name": "圣玛尔塔"
+  },
+  {
+   "english": "Ibagué",
+   "lat": 4.438914,
+   "lon": -75.232214,
+   "name": "伊瓦格"
+  }
+ ],
+ "CR": [
+  {
+   "english": "San José",
+   "lat": 9.936958,
+   "lon": -84.085997,
+   "name": "圣荷西"
+  },
+  {
+   "english": "Alajuela",
+   "lat": 10.02002,
+   "lon": -84.230037,
+   "name": "阿拉胡埃拉"
+  },
+  {
+   "english": "Cartago",
+   "lat": 9.869978,
+   "lon": -83.929978,
+   "name": "卡塔戈"
+  },
+  {
+   "english": "Limón",
+   "lat": 10.000021,
+   "lon": -83.03334,
+   "name": "利蒙"
+  },
+  {
+   "english": "Puntarenas",
+   "lat": 9.970164,
+   "lon": -84.83359,
+   "name": "蓬塔雷納斯"
+  },
+  {
+   "english": "Liberia",
+   "lat": 10.633755,
+   "lon": -85.433323,
+   "name": "利韦里亚"
+  },
+  {
+   "english": "Quesada",
+   "lat": 10.330492,
+   "lon": -84.439973,
+   "name": "克薩達"
+  },
+  {
+   "english": "Heredia",
+   "lat": 9.991998,
+   "lon": -84.120003,
+   "name": "埃雷迪亚"
+  },
+  {
+   "english": "Cañas",
+   "lat": 10.429995,
+   "lon": -85.10001,
+   "name": "卡尼亞斯區"
+  },
+  {
+   "english": "Golfito",
+   "lat": 8.650026,
+   "lon": -83.149974,
+   "name": "戈爾菲托區"
+  },
+  {
+   "english": "La Cruz",
+   "lat": 11.070421,
+   "lon": -85.630004,
+   "name": "拉克魯斯區"
+  },
+  {
+   "english": "Ciudad Cortés",
+   "lat": 8.960369,
+   "lon": -83.530003,
+   "name": "科爾特斯城區"
+  }
+ ],
+ "CU": [
+  {
+   "english": "Havana",
+   "lat": 23.133905,
+   "lon": -82.366128,
+   "name": "哈瓦那"
+  },
+  {
+   "english": "Santiago de Cuba",
+   "lat": 20.025017,
+   "lon": -75.821326,
+   "name": "圣地亚哥－德古巴"
+  },
+  {
+   "english": "Camagüey",
+   "lat": 21.380825,
+   "lon": -77.916934,
+   "name": "卡马圭"
+  },
+  {
+   "english": "Holguín",
+   "lat": 20.887238,
+   "lon": -76.263056,
+   "name": "奥尔金"
+  },
+  {
+   "english": "Guantánamo",
+   "lat": 20.145294,
+   "lon": -75.206144,
+   "name": "关塔那摩"
+  },
+  {
+   "english": "Santa Clara",
+   "lat": 22.400014,
+   "lon": -79.966654,
+   "name": "圣克拉拉"
+  },
+  {
+   "english": "Las Tunas",
+   "lat": 20.960128,
+   "lon": -76.954383,
+   "name": "维多利亚-德拉斯图纳斯"
+  },
+  {
+   "english": "Bayamo",
+   "lat": 20.379543,
+   "lon": -76.643291,
+   "name": "巴亚莫"
+  },
+  {
+   "english": "Pinar del Rio",
+   "lat": 22.417506,
+   "lon": -83.69808,
+   "name": "比那尔德里奥"
+  },
+  {
+   "english": "Cienfuegos",
+   "lat": 22.144448,
+   "lon": -80.440294,
+   "name": "西恩富戈斯"
+  },
+  {
+   "english": "Matanzas",
+   "lat": 23.041525,
+   "lon": -81.577486,
+   "name": "马坦萨斯"
+  },
+  {
+   "english": "Ciego de Ávila",
+   "lat": 21.839996,
+   "lon": -78.761947,
+   "name": "谢戈德阿维拉"
+  }
+ ],
+ "CV": [
+  {
+   "english": "Praia",
+   "lat": 14.916698,
+   "lon": -23.516689,
+   "name": "培亞"
+  },
+  {
+   "english": "Mindelo",
+   "lat": 16.883761,
+   "lon": -25.000009,
+   "name": "明德卢"
+  }
+ ],
+ "CW": [
+  {
+   "english": "Willemstad",
+   "lat": 12.20043,
+   "lon": -69.019984,
+   "name": "威廉斯塔德"
+  }
+ ],
+ "CY": [
+  {
+   "english": "Nicosia",
+   "lat": 35.166677,
+   "lon": 33.366635,
+   "name": "尼科西亚"
+  },
+  {
+   "english": "Lemosos",
+   "lat": 34.675414,
+   "lon": 33.033322,
+   "name": "利马索尔"
+  },
+  {
+   "english": "Larnaka",
+   "lat": 34.917003,
+   "lon": 33.635998,
+   "name": "拉纳卡"
+  },
+  {
+   "english": "Paphos",
+   "lat": 34.755915,
+   "lon": 32.422457,
+   "name": "帕福斯"
+  }
+ ],
+ "CZ": [
+  {
+   "english": "Prague",
+   "lat": 50.085283,
+   "lon": 14.464034,
+   "name": "布拉格"
+  },
+  {
+   "english": "Ostrava",
+   "lat": 49.830355,
+   "lon": 18.249987,
+   "name": "俄斯特拉发"
+  },
+  {
+   "english": "Brno",
+   "lat": 49.200394,
+   "lon": 16.609983,
+   "name": "布尔诺"
+  },
+  {
+   "english": "Pizen",
+   "lat": 49.740438,
+   "lon": 13.360001,
+   "name": "比尔森"
+  },
+  {
+   "english": "Zlín",
+   "lat": 49.230418,
+   "lon": 17.650023,
+   "name": "兹林"
+  },
+  {
+   "english": "Pardubice",
+   "lat": 50.04042,
+   "lon": 15.760009,
+   "name": "帕尔杜比采"
+  },
+  {
+   "english": "Liberec",
+   "lat": 50.79996,
+   "lon": 15.079999,
+   "name": "利贝雷茨"
+  },
+  {
+   "english": "Olomouc",
+   "lat": 49.630031,
+   "lon": 17.249996,
+   "name": "奥洛穆克"
+  },
+  {
+   "english": "České Budějovice",
+   "lat": 48.980019,
+   "lon": 14.460037,
+   "name": "捷克布杰约维采"
+  },
+  {
+   "english": "Hradec Králové",
+   "lat": 50.205996,
+   "lon": 15.812002,
+   "name": "赫拉德茨-克拉洛韦"
+  },
+  {
+   "english": "Usti Nad Labem",
+   "lat": 50.662998,
+   "lon": 14.081005,
+   "name": "拉贝河畔乌斯季"
+  },
+  {
+   "english": "Jihlava",
+   "lat": 49.400381,
+   "lon": 15.583328,
+   "name": "伊赫拉瓦"
+  }
+ ],
+ "DE": [
+  {
+   "english": "Berlin",
+   "lat": 52.523765,
+   "lon": 13.399603,
+   "name": "柏林"
+  },
+  {
+   "english": "Stuttgart",
+   "lat": 48.77998,
+   "lon": 9.199996,
+   "name": "斯图加特"
+  },
+  {
+   "english": "Frankfurt",
+   "lat": 50.099977,
+   "lon": 8.675015,
+   "name": "美因河畔法兰克福"
+  },
+  {
+   "english": "Mannheim",
+   "lat": 49.500375,
+   "lon": 8.470015,
+   "name": "曼海姆"
+  },
+  {
+   "english": "Hamburg",
+   "lat": 53.551971,
+   "lon": 9.998053,
+   "name": "汉堡"
+  },
+  {
+   "english": "Essen",
+   "lat": 51.449998,
+   "lon": 7.016615,
+   "name": "埃森"
+  },
+  {
+   "english": "Duisburg",
+   "lat": 51.429973,
+   "lon": 6.750017,
+   "name": "杜伊斯堡"
+  },
+  {
+   "english": "Munich",
+   "lat": 48.131888,
+   "lon": 11.573048,
+   "name": "慕尼黑"
+  },
+  {
+   "english": "Düsseldorf",
+   "lat": 51.220374,
+   "lon": 6.779989,
+   "name": "杜塞道夫"
+  },
+  {
+   "english": "Cologne",
+   "lat": 50.93195,
+   "lon": 6.948059,
+   "name": "科隆"
+  },
+  {
+   "english": "Wuppertal",
+   "lat": 51.25001,
+   "lon": 7.169991,
+   "name": "伍珀塔尔"
+  },
+  {
+   "english": "Saarbrücken",
+   "lat": 49.25039,
+   "lon": 6.970003,
+   "name": "萨尔布吕肯"
+  }
+ ],
+ "DJ": [
+  {
+   "english": "Djibouti",
+   "lat": 11.595015,
+   "lon": 43.148002,
+   "name": "吉布地"
+  },
+  {
+   "english": "Ali Sabih",
+   "lat": 11.15623,
+   "lon": 42.712524,
+   "name": "阿里萨比耶"
+  },
+  {
+   "english": "Tadjoura",
+   "lat": 11.783304,
+   "lon": 42.900004,
+   "name": "塔朱拉"
+  },
+  {
+   "english": "Obock",
+   "lat": 11.973441,
+   "lon": 43.285564,
+   "name": "奥博克"
+  },
+  {
+   "english": "Dikhil",
+   "lat": 11.104002,
+   "lon": 42.372001,
+   "name": "迪基勒"
+  }
+ ],
+ "DK": [
+  {
+   "english": "København",
+   "lat": 55.68051,
+   "lon": 12.56154,
+   "name": "哥本哈根"
+  },
+  {
+   "english": "Århus",
+   "lat": 56.157204,
+   "lon": 10.210684,
+   "name": "奥胡斯"
+  },
+  {
+   "english": "Odense",
+   "lat": 55.400377,
+   "lon": 10.383335,
+   "name": "欧登塞"
+  },
+  {
+   "english": "Aalborg",
+   "lat": 57.033714,
+   "lon": 9.916593,
+   "name": "奥尔堡"
+  },
+  {
+   "english": "Esbjerg",
+   "lat": 55.467039,
+   "lon": 8.450016,
+   "name": "埃斯比约"
+  },
+  {
+   "english": "Vejle",
+   "lat": 55.709001,
+   "lon": 9.534997,
+   "name": "瓦埃勒"
+  },
+  {
+   "english": "Roskilde",
+   "lat": 55.649974,
+   "lon": 12.083335,
+   "name": "罗斯基勒"
+  },
+  {
+   "english": "Viborg",
+   "lat": 56.433337,
+   "lon": 9.399984,
+   "name": "維堡"
+  },
+  {
+   "english": "Svendborg",
+   "lat": 55.070423,
+   "lon": 10.616654,
+   "name": "斯温堡"
+  },
+  {
+   "english": "Hillerød",
+   "lat": 55.933299,
+   "lon": 12.316699,
+   "name": "希勒勒"
+  },
+  {
+   "english": "Frederikshavn",
+   "lat": 57.433689,
+   "lon": 10.5333,
+   "name": "腓特烈港"
+  },
+  {
+   "english": "Sorø",
+   "lat": 55.432998,
+   "lon": 11.566702,
+   "name": "索勒"
+  }
+ ],
+ "DM": [
+  {
+   "english": "Roseau",
+   "lat": 15.301016,
+   "lon": -61.387013,
+   "name": "罗索"
+  }
+ ],
+ "DO": [
+  {
+   "english": "Santo Domingo",
+   "lat": 18.472019,
+   "lon": -69.902031,
+   "name": "圣多明哥"
+  },
+  {
+   "english": "Santiago",
+   "lat": 19.50001,
+   "lon": -70.670012,
+   "name": "聖地牙哥"
+  },
+  {
+   "english": "San Pedro de Macorís",
+   "lat": 18.450358,
+   "lon": -69.299967,
+   "name": "圣佩德罗德马科里斯"
+  },
+  {
+   "english": "La Romana",
+   "lat": 18.417001,
+   "lon": -68.966602,
+   "name": "羅馬納"
+  },
+  {
+   "english": "La Vega",
+   "lat": 19.216591,
+   "lon": -70.516585,
+   "name": "拉维加"
+  },
+  {
+   "english": "San Cristóbal",
+   "lat": 18.415998,
+   "lon": -70.109001,
+   "name": "聖克里斯托瓦爾"
+  },
+  {
+   "english": "San Francisco de Macorís",
+   "lat": 19.299996,
+   "lon": -70.250012,
+   "name": "圣弗朗西斯科德马科里斯"
+  },
+  {
+   "english": "Higuey",
+   "lat": 18.615996,
+   "lon": -68.707998,
+   "name": "伊圭"
+  },
+  {
+   "english": "Puerto Plata",
+   "lat": 19.790217,
+   "lon": -70.690248,
+   "name": "圣斐利-银港"
+  },
+  {
+   "english": "Barahona",
+   "lat": 18.200374,
+   "lon": -71.099986,
+   "name": "巴拉奥纳"
+  },
+  {
+   "english": "Bonao",
+   "lat": 18.942003,
+   "lon": -70.408998,
+   "name": "博瑙"
+  },
+  {
+   "english": "San Juan",
+   "lat": 18.808949,
+   "lon": -71.230942,
+   "name": "圣胡安德拉马瓜纳"
+  }
+ ],
+ "DZ": [
+  {
+   "english": "Algiers",
+   "lat": 36.765011,
+   "lon": 3.048607,
+   "name": "阿尔及尔"
+  },
+  {
+   "english": "Oran",
+   "lat": 35.711948,
+   "lon": -0.621919,
+   "name": "瓦赫兰"
+  },
+  {
+   "english": "Constantine",
+   "lat": 36.359989,
+   "lon": 6.599948,
+   "name": "君士坦丁"
+  },
+  {
+   "english": "Blida",
+   "lat": 36.420347,
+   "lon": 2.829998,
+   "name": "卜利达"
+  },
+  {
+   "english": "Annaba",
+   "lat": 36.920006,
+   "lon": 7.759981,
+   "name": "安纳巴"
+  },
+  {
+   "english": "Chlef",
+   "lat": 36.170414,
+   "lon": 1.319961,
+   "name": "谢利夫"
+  },
+  {
+   "english": "Arak",
+   "lat": 25.279993,
+   "lon": 3.749993,
+   "name": "阿拉克"
+  },
+  {
+   "english": "Béjaïa",
+   "lat": 36.760378,
+   "lon": 5.070016,
+   "name": "贝贾亚"
+  },
+  {
+   "english": "Batna",
+   "lat": 35.569959,
+   "lon": 6.17,
+   "name": "巴特纳"
+  },
+  {
+   "english": "Sétif",
+   "lat": 36.180026,
+   "lon": 5.39997,
+   "name": "塞提夫"
+  },
+  {
+   "english": "Tlimcen",
+   "lat": 34.890414,
+   "lon": -1.320008,
+   "name": "特莱姆森"
+  },
+  {
+   "english": "Skikda",
+   "lat": 36.880422,
+   "lon": 6.899982,
+   "name": "斯基克达"
+  }
+ ],
+ "EC": [
+  {
+   "english": "Quito",
+   "lat": -0.213042,
+   "lon": -78.501997,
+   "name": "基多"
+  },
+  {
+   "english": "Guayaquil",
+   "lat": -2.218088,
+   "lon": -79.921988,
+   "name": "瓜亚基尔"
+  },
+  {
+   "english": "Cuenca",
+   "lat": -2.899992,
+   "lon": -78.999995,
+   "name": "昆卡"
+  },
+  {
+   "english": "Ambato",
+   "lat": -1.269601,
+   "lon": -78.619992,
+   "name": "安巴托"
+  },
+  {
+   "english": "Portoviejo",
+   "lat": -1.060001,
+   "lon": -80.459983,
+   "name": "波托维耶霍"
+  },
+  {
+   "english": "Machala",
+   "lat": -3.260022,
+   "lon": -79.959988,
+   "name": "马查拉"
+  },
+  {
+   "english": "Manta",
+   "lat": -0.980006,
+   "lon": -80.729967,
+   "name": "曼塔"
+  },
+  {
+   "english": "Sangolquí",
+   "lat": -0.310021,
+   "lon": -78.45995,
+   "name": "桑戈爾基"
+  },
+  {
+   "english": "Esmeraldas",
+   "lat": 0.93042,
+   "lon": -79.66998,
+   "name": "埃斯梅拉达斯"
+  },
+  {
+   "english": "Riobamba",
+   "lat": -1.670042,
+   "lon": -78.650042,
+   "name": "里奧班巴"
+  },
+  {
+   "english": "Ibarra",
+   "lat": 0.360377,
+   "lon": -78.129996,
+   "name": "伊瓦拉"
+  },
+  {
+   "english": "Loja",
+   "lat": -3.990003,
+   "lon": -79.210008,
+   "name": "洛哈"
+  }
+ ],
+ "EE": [
+  {
+   "english": "Tallinn",
+   "lat": 59.433877,
+   "lon": 24.728041,
+   "name": "塔林"
+  },
+  {
+   "english": "Tartu",
+   "lat": 58.383942,
+   "lon": 26.709884,
+   "name": "塔尔图"
+  },
+  {
+   "english": "Narva",
+   "lat": 59.377628,
+   "lon": 28.160286,
+   "name": "纳尔瓦"
+  },
+  {
+   "english": "Kohtla-Järve",
+   "lat": 59.399978,
+   "lon": 27.283337,
+   "name": "科赫特拉-耶尔韦"
+  },
+  {
+   "english": "Pärnu",
+   "lat": 58.374743,
+   "lon": 24.513584,
+   "name": "派尔努"
+  },
+  {
+   "english": "Viljandi",
+   "lat": 58.363889,
+   "lon": 25.59,
+   "name": "维尔扬迪"
+  },
+  {
+   "english": "Haapsalu",
+   "lat": 58.943056,
+   "lon": 23.541389,
+   "name": "哈普萨卢"
+  }
+ ],
+ "EG": [
+  {
+   "english": "Cairo",
+   "lat": 30.051906,
+   "lon": 31.248022,
+   "name": "开罗"
+  },
+  {
+   "english": "Alexandria",
+   "lat": 31.201965,
+   "lon": 29.94805,
+   "name": "亚历山大港"
+  },
+  {
+   "english": "Giza",
+   "lat": 30.009989,
+   "lon": 31.190024,
+   "name": "吉萨"
+  },
+  {
+   "english": "Ismaïlia",
+   "lat": 30.590341,
+   "lon": 32.259984,
+   "name": "伊斯梅利亚"
+  },
+  {
+   "english": "Bur Said",
+   "lat": 31.25999,
+   "lon": 32.290008,
+   "name": "塞得港"
+  },
+  {
+   "english": "Luxor",
+   "lat": 25.700019,
+   "lon": 32.650038,
+   "name": "卢克索"
+  },
+  {
+   "english": "El Mansura",
+   "lat": 31.050442,
+   "lon": 31.380038,
+   "name": "曼苏拉"
+  },
+  {
+   "english": "Sohag",
+   "lat": 26.550407,
+   "lon": 31.700018,
+   "name": "索哈杰"
+  },
+  {
+   "english": "Suez",
+   "lat": 30.004976,
+   "lon": 32.549941,
+   "name": "苏伊士"
+  },
+  {
+   "english": "Damanhûr",
+   "lat": 31.050442,
+   "lon": 30.470016,
+   "name": "达曼胡尔"
+  },
+  {
+   "english": "El Minya",
+   "lat": 28.090003,
+   "lon": 30.749999,
+   "name": "明亚"
+  },
+  {
+   "english": "Beni Suef",
+   "lat": 29.080381,
+   "lon": 31.09003,
+   "name": "贝尼苏韦夫"
+  }
+ ],
+ "EH": [
+  {
+   "english": "Bir Lehlou",
+   "lat": 26.119167,
+   "lon": -9.652522,
+   "name": "比鄂-雷楼"
+  }
+ ],
+ "ER": [
+  {
+   "english": "Asmara",
+   "lat": 15.333339,
+   "lon": 38.933324,
+   "name": "阿斯马拉"
+  },
+  {
+   "english": "Mendefera",
+   "lat": 14.885976,
+   "lon": 38.816328,
+   "name": "门德费拉"
+  },
+  {
+   "english": "Keren",
+   "lat": 15.680398,
+   "lon": 38.449994,
+   "name": "克伦"
+  },
+  {
+   "english": "Massawa",
+   "lat": 15.610118,
+   "lon": 39.450036,
+   "name": "马萨瓦"
+  },
+  {
+   "english": "Assab",
+   "lat": 13.010019,
+   "lon": 42.729991,
+   "name": "阿萨布"
+  },
+  {
+   "english": "Agordat",
+   "lat": 15.549037,
+   "lon": 37.886669,
+   "name": "阿科達特"
+  },
+  {
+   "english": "Tessenei",
+   "lat": 15.110381,
+   "lon": 36.657493,
+   "name": "特瑟內"
+  }
+ ],
+ "ES": [
+  {
+   "english": "Madrid",
+   "lat": 40.401972,
+   "lon": -3.685298,
+   "name": "马德里"
+  },
+  {
+   "english": "Barcelona",
+   "lat": 41.385245,
+   "lon": 2.181425,
+   "name": "巴塞罗那"
+  },
+  {
+   "english": "Seville",
+   "lat": 37.405015,
+   "lon": -5.980007,
+   "name": "塞维利亚"
+  },
+  {
+   "english": "Bilbao",
+   "lat": 43.249982,
+   "lon": -2.929987,
+   "name": "毕尔巴鄂"
+  },
+  {
+   "english": "Valencia",
+   "lat": 39.486963,
+   "lon": -0.401958,
+   "name": "巴伦西亚"
+  },
+  {
+   "english": "Zaragoza",
+   "lat": 41.650002,
+   "lon": -0.889982,
+   "name": "萨拉戈萨"
+  },
+  {
+   "english": "Málaga",
+   "lat": 36.720406,
+   "lon": -4.419999,
+   "name": "马拉加"
+  },
+  {
+   "english": "Murcia",
+   "lat": 37.979993,
+   "lon": -1.129968,
+   "name": "木尔西亚"
+  },
+  {
+   "english": "Granada‎",
+   "lat": 37.164978,
+   "lon": -3.585011,
+   "name": "格拉纳达"
+  },
+  {
+   "english": "Vigo",
+   "lat": 42.220019,
+   "lon": -8.729995,
+   "name": "维戈"
+  },
+  {
+   "english": "Las Palmas",
+   "lat": 28.099976,
+   "lon": -15.429999,
+   "name": "拉斯帕尔马斯"
+  },
+  {
+   "english": "Palma",
+   "lat": 39.574263,
+   "lon": 2.654246,
+   "name": "帕尔马"
+  }
+ ],
+ "ET": [
+  {
+   "english": "Addis Ababa",
+   "lat": 9.035256,
+   "lon": 38.698059,
+   "name": "亚的斯亚贝巴"
+  },
+  {
+   "english": "Nazret",
+   "lat": 8.549981,
+   "lon": 39.269996,
+   "name": "阿达玛"
+  },
+  {
+   "english": "Dire Dawa",
+   "lat": 9.589995,
+   "lon": 41.860018,
+   "name": "德雷达瓦"
+  },
+  {
+   "english": "Bahir Dar",
+   "lat": 11.600053,
+   "lon": 37.383289,
+   "name": "巴赫达尔"
+  },
+  {
+   "english": "Dese",
+   "lat": 11.129978,
+   "lon": 39.630025,
+   "name": "德西"
+  },
+  {
+   "english": "Harar",
+   "lat": 9.31996,
+   "lon": 42.150026,
+   "name": "哈勒尔"
+  },
+  {
+   "english": "Gondar",
+   "lat": 12.610043,
+   "lon": 37.460028,
+   "name": "贡德尔"
+  },
+  {
+   "english": "Awasa",
+   "lat": 7.059996,
+   "lon": 38.476999,
+   "name": "阿瓦萨"
+  },
+  {
+   "english": "Jima",
+   "lat": 7.679982,
+   "lon": 36.830041,
+   "name": "吉马"
+  },
+  {
+   "english": "Giyon",
+   "lat": 8.530421,
+   "lon": 37.970023,
+   "name": "沃利索"
+  },
+  {
+   "english": "Shashemene",
+   "lat": 7.200399,
+   "lon": 38.590037,
+   "name": "沙沙山"
+  },
+  {
+   "english": "Adigrat",
+   "lat": 14.280432,
+   "lon": 39.469983,
+   "name": "阿迪格拉特"
+  }
+ ],
+ "FI": [
+  {
+   "english": "Helsinki",
+   "lat": 60.177509,
+   "lon": 24.932181,
+   "name": "赫尔辛基"
+  },
+  {
+   "english": "Tampere",
+   "lat": 61.500005,
+   "lon": 23.750013,
+   "name": "坦佩雷"
+  },
+  {
+   "english": "Turku",
+   "lat": 60.453867,
+   "lon": 22.254962,
+   "name": "图尔库"
+  },
+  {
+   "english": "Oulu",
+   "lat": 64.999998,
+   "lon": 25.470011,
+   "name": "奥卢"
+  },
+  {
+   "english": "Lahti",
+   "lat": 60.99386,
+   "lon": 25.664934,
+   "name": "拉赫蒂"
+  },
+  {
+   "english": "Jyväskylä",
+   "lat": 62.260346,
+   "lon": 25.749994,
+   "name": "于韦斯屈莱"
+  },
+  {
+   "english": "Kuopio",
+   "lat": 62.894286,
+   "lon": 27.69494,
+   "name": "库奥皮奥"
+  },
+  {
+   "english": "Pori",
+   "lat": 61.478895,
+   "lon": 21.774939,
+   "name": "波里"
+  },
+  {
+   "english": "Lappeenranta",
+   "lat": 61.067059,
+   "lon": 28.183334,
+   "name": "拉彭兰塔"
+  },
+  {
+   "english": "Vaasa",
+   "lat": 63.099984,
+   "lon": 21.600015,
+   "name": "瓦萨"
+  },
+  {
+   "english": "Joensuu",
+   "lat": 62.599989,
+   "lon": 29.766648,
+   "name": "约恩苏"
+  },
+  {
+   "english": "Hämeenlinna",
+   "lat": 60.996996,
+   "lon": 24.472,
+   "name": "海门林纳"
+  }
+ ],
+ "FJ": [
+  {
+   "english": "Suva",
+   "lat": -18.133016,
+   "lon": 178.441707,
+   "name": "苏瓦"
+  },
+  {
+   "english": "Lautoka",
+   "lat": -17.616097,
+   "lon": 177.466625,
+   "name": "劳托卡"
+  },
+  {
+   "english": "Nandi",
+   "lat": -17.7996,
+   "lon": 177.416602,
+   "name": "楠迪"
+  },
+  {
+   "english": "Labasa",
+   "lat": -16.416583,
+   "lon": 179.383304,
+   "name": "拉巴萨"
+  }
+ ],
+ "FK": [
+  {
+   "english": "Stanley",
+   "lat": -51.700011,
+   "lon": -57.849968,
+   "name": "斯坦利"
+  },
+  {
+   "english": "Fox Bay",
+   "lat": -51.95059,
+   "lon": -60.086963,
+   "name": "福克兰群岛"
+  }
+ ],
+ "FM": [
+  {
+   "english": "Palikir",
+   "lat": 6.916644,
+   "lon": 158.149974,
+   "name": "帕利基尔"
+  }
+ ],
+ "FO": [
+  {
+   "english": "Tórshavn",
+   "lat": 62.030024,
+   "lon": -6.820034,
+   "name": "托尔斯港"
+  },
+  {
+   "english": "Klaksvík",
+   "lat": 62.237478,
+   "lon": -6.539012,
+   "name": "克拉克斯维克"
+  }
+ ],
+ "FR": [
+  {
+   "english": "Paris",
+   "lat": 48.868639,
+   "lon": 2.33139,
+   "name": "巴黎"
+  },
+  {
+   "english": "Lyon",
+   "lat": 45.771954,
+   "lon": 4.828085,
+   "name": "里昂"
+  },
+  {
+   "english": "Marseille",
+   "lat": 43.291925,
+   "lon": 5.373064,
+   "name": "马赛"
+  },
+  {
+   "english": "Lille",
+   "lat": 50.651915,
+   "lon": 3.078062,
+   "name": "里尔"
+  },
+  {
+   "english": "Nice",
+   "lat": 43.716964,
+   "lon": 7.263078,
+   "name": "尼斯"
+  },
+  {
+   "english": "Toulouse",
+   "lat": 43.621905,
+   "lon": 1.447981,
+   "name": "图卢兹"
+  },
+  {
+   "english": "Bordeaux",
+   "lat": 44.851959,
+   "lon": -0.596959,
+   "name": "波尔多"
+  },
+  {
+   "english": "Rouen",
+   "lat": 49.430405,
+   "lon": 1.079975,
+   "name": "鲁昂"
+  },
+  {
+   "english": "Strasbourg",
+   "lat": 48.579966,
+   "lon": 7.750007,
+   "name": "斯特拉斯堡"
+  },
+  {
+   "english": "Nantes",
+   "lat": 47.210386,
+   "lon": -1.590017,
+   "name": "南特"
+  },
+  {
+   "english": "Metz",
+   "lat": 49.120347,
+   "lon": 6.180026,
+   "name": "梅斯"
+  },
+  {
+   "english": "Grenoble",
+   "lat": 45.180381,
+   "lon": 5.720002,
+   "name": "格勒诺布尔"
+  }
+ ],
+ "GA": [
+  {
+   "english": "Libreville",
+   "lat": 0.385389,
+   "lon": 9.457965,
+   "name": "利伯维尔"
+  },
+  {
+   "english": "Port-Gentil",
+   "lat": -0.720022,
+   "lon": 8.780022,
+   "name": "让蒂尔港"
+  },
+  {
+   "english": "Oyem",
+   "lat": 1.616631,
+   "lon": 11.583313,
+   "name": "奥耶姆"
+  },
+  {
+   "english": "Franceville",
+   "lat": -1.6333,
+   "lon": 13.583295,
+   "name": "弗朗斯维尔"
+  },
+  {
+   "english": "Moanda",
+   "lat": -1.5655,
+   "lon": 13.200011,
+   "name": "莫安达"
+  },
+  {
+   "english": "Mouila",
+   "lat": -1.866154,
+   "lon": 11.016681,
+   "name": "穆伊拉"
+  },
+  {
+   "english": "Lambaréné",
+   "lat": -0.69961,
+   "lon": 10.216627,
+   "name": "兰巴雷内"
+  },
+  {
+   "english": "Ebebiyín",
+   "lat": 2.152998,
+   "lon": 11.330002,
+   "name": "埃贝比因"
+  },
+  {
+   "english": "Tchibanga",
+   "lat": -2.856996,
+   "lon": 11.026999,
+   "name": "奇班加"
+  },
+  {
+   "english": "Bitam",
+   "lat": 2.083657,
+   "lon": 11.483371,
+   "name": "比塔姆"
+  },
+  {
+   "english": "Makokou",
+   "lat": 0.567083,
+   "lon": 12.866594,
+   "name": "马科库"
+  },
+  {
+   "english": "Koulamoutou",
+   "lat": -1.132917,
+   "lon": 12.48331,
+   "name": "库拉穆图"
+  }
+ ],
+ "GB": [
+  {
+   "english": "London",
+   "lat": 51.501941,
+   "lon": -0.118668,
+   "name": "伦敦"
+  },
+  {
+   "english": "Birmingham",
+   "lat": 52.47692,
+   "lon": -1.921943,
+   "name": "伯明翰"
+  },
+  {
+   "english": "Manchester",
+   "lat": 53.502361,
+   "lon": -2.249933,
+   "name": "曼彻斯特"
+  },
+  {
+   "english": "Leeds",
+   "lat": 53.831953,
+   "lon": -1.581963,
+   "name": "利兹"
+  },
+  {
+   "english": "Sheffield",
+   "lat": 53.366677,
+   "lon": -1.499997,
+   "name": "谢菲尔德"
+  },
+  {
+   "english": "Glasgow",
+   "lat": 55.876351,
+   "lon": -4.252653,
+   "name": "格拉斯哥"
+  },
+  {
+   "english": "Newcastle",
+   "lat": 55.002321,
+   "lon": -1.601936,
+   "name": "泰恩河畔纽卡斯尔"
+  },
+  {
+   "english": "Cardiff",
+   "lat": 51.499995,
+   "lon": -3.225008,
+   "name": "加地夫"
+  },
+  {
+   "english": "Nottingham",
+   "lat": 52.970344,
+   "lon": -1.170017,
+   "name": "诺丁汉"
+  },
+  {
+   "english": "Liverpool",
+   "lat": 53.417948,
+   "lon": -2.919944,
+   "name": "利物浦"
+  },
+  {
+   "english": "Southend-on-Sea",
+   "lat": 51.550018,
+   "lon": 0.719997,
+   "name": "滨海绍森德"
+  },
+  {
+   "english": "Bristol",
+   "lat": 51.449998,
+   "lon": -2.583316,
+   "name": "布里斯托尔"
+  }
+ ],
+ "GD": [
+  {
+   "english": "Saint George's",
+   "lat": 12.052633,
+   "lon": -61.741643,
+   "name": "圣乔治"
+  }
+ ],
+ "GE": [
+  {
+   "english": "Tbilisi",
+   "lat": 41.726956,
+   "lon": 44.78885,
+   "name": "第比利斯"
+  },
+  {
+   "english": "Kutaisi",
+   "lat": 42.249991,
+   "lon": 42.729991,
+   "name": "库塔伊西"
+  },
+  {
+   "english": "Rustavi",
+   "lat": 41.570368,
+   "lon": 45.050004,
+   "name": "鲁斯塔维"
+  },
+  {
+   "english": "Batumi",
+   "lat": 41.600005,
+   "lon": 41.630007,
+   "name": "巴统"
+  },
+  {
+   "english": "Sukhumi",
+   "lat": 43.020021,
+   "lon": 41.020018,
+   "name": "苏呼米"
+  },
+  {
+   "english": "Poti",
+   "lat": 42.155656,
+   "lon": 41.671606,
+   "name": "波季"
+  },
+  {
+   "english": "Tskhinvali",
+   "lat": 42.232498,
+   "lon": 43.975031,
+   "name": "茨欣瓦利"
+  }
+ ],
+ "GF": [
+  {
+   "english": "Cayenne",
+   "lat": 4.932992,
+   "lon": -52.330021,
+   "name": "卡宴"
+  },
+  {
+   "english": "Saint-Laurent-du-Maroni",
+   "lat": 5.497624,
+   "lon": -54.032535,
+   "name": "马罗尼河畔圣洛朗"
+  },
+  {
+   "english": "Kourou",
+   "lat": 5.159981,
+   "lon": -52.649949,
+   "name": "库鲁"
+  },
+  {
+   "english": "Sinnamary",
+   "lat": 5.380019,
+   "lon": -52.959982,
+   "name": "锡纳马里"
+  },
+  {
+   "english": "Saint-Georges",
+   "lat": 3.910471,
+   "lon": -51.810001,
+   "name": "聖喬治"
+  },
+  {
+   "english": "Roura",
+   "lat": 4.729981,
+   "lon": -52.330021,
+   "name": "鲁拉"
+  },
+  {
+   "english": "Iracoubo",
+   "lat": 5.480427,
+   "lon": -53.219992,
+   "name": "伊拉库博"
+  }
+ ],
+ "GH": [
+  {
+   "english": "Accra",
+   "lat": 5.551981,
+   "lon": -0.218662,
+   "name": "阿克拉"
+  },
+  {
+   "english": "Kumasi",
+   "lat": 6.691937,
+   "lon": -1.63196,
+   "name": "库马西"
+  },
+  {
+   "english": "Tamale",
+   "lat": 9.40042,
+   "lon": -0.839985,
+   "name": "塔马利"
+  },
+  {
+   "english": "Sekondi",
+   "lat": 4.943276,
+   "lon": -1.704015,
+   "name": "塞康第─塔科拉迪"
+  },
+  {
+   "english": "Tema",
+   "lat": 5.640365,
+   "lon": 0.010015,
+   "name": "特马"
+  },
+  {
+   "english": "Obuasi",
+   "lat": 6.190409,
+   "lon": -1.659987,
+   "name": "奥布阿西"
+  },
+  {
+   "english": "Koforidua",
+   "lat": 6.090415,
+   "lon": -0.260021,
+   "name": "科福里杜亚"
+  },
+  {
+   "english": "Cape Coast",
+   "lat": 5.110372,
+   "lon": -1.249986,
+   "name": "海岸角"
+  },
+  {
+   "english": "Ho",
+   "lat": 6.60041,
+   "lon": 0.469987,
+   "name": "霍城"
+  },
+  {
+   "english": "Bolgatanga",
+   "lat": 10.790387,
+   "lon": -0.849985,
+   "name": "博尔加坦加"
+  },
+  {
+   "english": "Wa",
+   "lat": 10.060405,
+   "lon": -2.500013,
+   "name": "瓦"
+  },
+  {
+   "english": "Bawku",
+   "lat": 11.060396,
+   "lon": -0.239996,
+   "name": "包库"
+  }
+ ],
+ "GI": [
+  {
+   "english": "Gibraltar",
+   "lat": 36.132435,
+   "lon": -5.378075,
+   "name": "直布罗陀"
+  }
+ ],
+ "GL": [
+  {
+   "english": "Nuuk",
+   "lat": 64.198282,
+   "lon": -51.732659,
+   "name": "努克"
+  },
+  {
+   "english": "Sisimiut",
+   "lat": 66.950008,
+   "lon": -53.666606,
+   "name": "西西缪特"
+  },
+  {
+   "english": "Ilulissat",
+   "lat": 69.216665,
+   "lon": -51.099967,
+   "name": "伊卢利萨特"
+  },
+  {
+   "english": "Qaqortoq",
+   "lat": 60.72891,
+   "lon": -46.036412,
+   "name": "卡科尔托克"
+  },
+  {
+   "english": "Paamiut",
+   "lat": 62.004102,
+   "lon": -49.63507,
+   "name": "帕缪特"
+  },
+  {
+   "english": "Tasiilaq",
+   "lat": 65.601869,
+   "lon": -37.633737,
+   "name": "安馬赫夏利克"
+  },
+  {
+   "english": "Qasigiannguit",
+   "lat": 68.81927,
+   "lon": -51.178519,
+   "name": "卡西江吉特"
+  },
+  {
+   "english": "Uummannaq",
+   "lat": 70.675023,
+   "lon": -52.122934,
+   "name": "乌玛纳克"
+  },
+  {
+   "english": "Upernavik",
+   "lat": 72.709367,
+   "lon": -56.141675,
+   "name": "乌佩纳维克"
+  },
+  {
+   "english": "Qaanaaq",
+   "lat": 77.483473,
+   "lon": -69.332239,
+   "name": "卡纳克"
+  },
+  {
+   "english": "Kangerlussuaq",
+   "lat": 67.014123,
+   "lon": -50.709909,
+   "name": "康克魯斯瓦格"
+  },
+  {
+   "english": "Ittoqqortoormiit",
+   "lat": 70.483358,
+   "lon": -21.966654,
+   "name": "斯科斯比松"
+  }
+ ],
+ "GM": [
+  {
+   "english": "Banjul",
+   "lat": 13.453877,
+   "lon": -16.591702,
+   "name": "班竹"
+  },
+  {
+   "english": "Brikama",
+   "lat": 13.280364,
+   "lon": -16.65995,
+   "name": "布里卡马"
+  },
+  {
+   "english": "Mansa Konko",
+   "lat": 13.377312,
+   "lon": -15.678566,
+   "name": "曼薩孔科"
+  },
+  {
+   "english": "Basse Santa Su",
+   "lat": 13.310001,
+   "lon": -14.222997,
+   "name": "巴塞圣苏"
+  },
+  {
+   "english": "Bansang",
+   "lat": 13.433636,
+   "lon": -14.650021,
+   "name": "班桑"
+  },
+  {
+   "english": "Georgetown",
+   "lat": 13.551003,
+   "lon": -14.767002,
+   "name": "詹江布尔"
+  },
+  {
+   "english": "Kerewan",
+   "lat": 13.493997,
+   "lon": -16.094997,
+   "name": "凯雷万"
+  }
+ ],
+ "GN": [
+  {
+   "english": "Conakry",
+   "lat": 9.533469,
+   "lon": -13.682181,
+   "name": "科纳克里"
+  },
+  {
+   "english": "Gueckedou",
+   "lat": 8.553996,
+   "lon": -10.151001,
+   "name": "盖凯杜"
+  },
+  {
+   "english": "Nzérékoré",
+   "lat": 7.760003,
+   "lon": -8.829988,
+   "name": "恩泽雷科雷"
+  },
+  {
+   "english": "Labé",
+   "lat": 11.319993,
+   "lon": -12.300009,
+   "name": "拉贝"
+  },
+  {
+   "english": "Kindia",
+   "lat": 10.060018,
+   "lon": -12.869974,
+   "name": "肯迪亚"
+  },
+  {
+   "english": "Boké",
+   "lat": 10.93999,
+   "lon": -14.299991,
+   "name": "博凱"
+  },
+  {
+   "english": "Kankan",
+   "lat": 10.389998,
+   "lon": -9.310011,
+   "name": "坎坎"
+  },
+  {
+   "english": "Mamou",
+   "lat": 10.380386,
+   "lon": -12.100021,
+   "name": "马木"
+  },
+  {
+   "english": "Kissidougou",
+   "lat": 9.190458,
+   "lon": -10.120013,
+   "name": "博城"
+  },
+  {
+   "english": "Siguiri",
+   "lat": 11.417093,
+   "lon": -9.166635,
+   "name": "锡吉里"
+  },
+  {
+   "english": "Macenta",
+   "lat": 8.550368,
+   "lon": -9.48,
+   "name": "弗里敦"
+  },
+  {
+   "english": "Kamsar",
+   "lat": 10.685406,
+   "lon": -14.605011,
+   "name": "卡姆薩爾"
+  }
+ ],
+ "GP": [
+  {
+   "english": "Pointe-à-Pitre",
+   "lat": 16.241475,
+   "lon": -61.532999,
+   "name": "皮特尔角城"
+  },
+  {
+   "english": "Basse-terre",
+   "lat": 16.01041,
+   "lon": -61.705484,
+   "name": "巴斯特尔"
+  }
+ ],
+ "GQ": [
+  {
+   "english": "Malabo",
+   "lat": 3.750015,
+   "lon": 8.783278,
+   "name": "马拉博"
+  },
+  {
+   "english": "Bata",
+   "lat": 1.870001,
+   "lon": 9.769987,
+   "name": "巴塔"
+  },
+  {
+   "english": "Luba",
+   "lat": 3.449997,
+   "lon": 8.550001,
+   "name": "卢巴"
+  },
+  {
+   "english": "Evinayong",
+   "lat": 1.449999,
+   "lon": 10.566703,
+   "name": "埃维纳永"
+  },
+  {
+   "english": "Mongomo",
+   "lat": 1.633685,
+   "lon": 11.31656,
+   "name": "蒙戈莫"
+  },
+  {
+   "english": "Calatrava",
+   "lat": 1.116403,
+   "lon": 9.418588,
+   "name": "卡拉特拉瓦"
+  }
+ ],
+ "GR": [
+  {
+   "english": "Athens",
+   "lat": 37.985272,
+   "lon": 23.731375,
+   "name": "雅典"
+  },
+  {
+   "english": "Thessaloniki",
+   "lat": 40.698052,
+   "lon": 22.883055,
+   "name": "塞萨洛尼基"
+  },
+  {
+   "english": "Piraeus",
+   "lat": 37.950021,
+   "lon": 23.69999,
+   "name": "比雷埃夫斯"
+  },
+  {
+   "english": "Patra",
+   "lat": 38.230004,
+   "lon": 21.729981,
+   "name": "帕特雷"
+  },
+  {
+   "english": "Iraklio",
+   "lat": 35.325013,
+   "lon": 25.130497,
+   "name": "伊拉克利翁"
+  },
+  {
+   "english": "Larissa",
+   "lat": 39.630409,
+   "lon": 22.420016,
+   "name": "拉里萨"
+  },
+  {
+   "english": "Volos",
+   "lat": 39.36996,
+   "lon": 22.95001,
+   "name": "沃洛斯"
+  },
+  {
+   "english": "Ioanina",
+   "lat": 39.6679,
+   "lon": 20.850861,
+   "name": "约阿尼纳"
+  },
+  {
+   "english": "Hania",
+   "lat": 35.512211,
+   "lon": 24.015578,
+   "name": "哈尼亚"
+  },
+  {
+   "english": "Agrinio",
+   "lat": 38.621763,
+   "lon": 21.407727,
+   "name": "阿格林尼翁"
+  },
+  {
+   "english": "Chalkida",
+   "lat": 38.463995,
+   "lon": 23.612398,
+   "name": "哈尔基斯"
+  },
+  {
+   "english": "Kalamata",
+   "lat": 37.038914,
+   "lon": 22.114195,
+   "name": "卡拉马塔"
+  }
+ ],
+ "GS": [
+  {
+   "english": "Grytviken",
+   "lat": -54.280577,
+   "lon": -36.507989,
+   "name": "古利德维肯"
+  }
+ ],
+ "GT": [
+  {
+   "english": "Guatemala City",
+   "lat": 14.623081,
+   "lon": -90.528911,
+   "name": "瓜地馬拉"
+  },
+  {
+   "english": "Quetzaltenango",
+   "lat": 14.829959,
+   "lon": -91.520006,
+   "name": "克萨尔特南戈"
+  },
+  {
+   "english": "El Progreso",
+   "lat": 14.85,
+   "lon": -90.016704,
+   "name": "埃爾普羅格雷索"
+  },
+  {
+   "english": "San Luis",
+   "lat": 16.200005,
+   "lon": -89.440004,
+   "name": "聖路易"
+  },
+  {
+   "english": "Escuintla",
+   "lat": 14.300405,
+   "lon": -90.779999,
+   "name": "埃斯昆特拉"
+  },
+  {
+   "english": "Huehuetenango",
+   "lat": 15.320394,
+   "lon": -91.469983,
+   "name": "韦韦特南戈"
+  },
+  {
+   "english": "Chimaltenango",
+   "lat": 14.661999,
+   "lon": -90.819999,
+   "name": "奇马尔特南戈"
+  },
+  {
+   "english": "Totonicapán",
+   "lat": 14.913999,
+   "lon": -91.358001,
+   "name": "托托尼卡潘"
+  },
+  {
+   "english": "Cobán",
+   "lat": 15.469998,
+   "lon": -90.379998,
+   "name": "科万"
+  },
+  {
+   "english": "Mazatenango",
+   "lat": 14.530365,
+   "lon": -91.509981,
+   "name": "马萨特南戈"
+  },
+  {
+   "english": "Puerto Barrios",
+   "lat": 15.717495,
+   "lon": -88.592652,
+   "name": "巴里奥斯港"
+  },
+  {
+   "english": "Jutiapa",
+   "lat": 14.289992,
+   "lon": -89.900001,
+   "name": "胡蒂亚帕"
+  }
+ ],
+ "GU": [
+  {
+   "english": "Agana",
+   "lat": 13.470016,
+   "lon": 144.750017,
+   "name": "阿加尼亚"
+  }
+ ],
+ "GW": [
+  {
+   "english": "Bissau",
+   "lat": 11.865024,
+   "lon": -15.598361,
+   "name": "比绍"
+  },
+  {
+   "english": "Bafatá",
+   "lat": 12.166995,
+   "lon": -14.666015,
+   "name": "巴法塔"
+  },
+  {
+   "english": "Gabú",
+   "lat": 12.279996,
+   "lon": -14.234004,
+   "name": "加布"
+  },
+  {
+   "english": "Bolama",
+   "lat": 11.582953,
+   "lon": -15.482804,
+   "name": "博拉马"
+  },
+  {
+   "english": "Cacheu",
+   "lat": 12.268998,
+   "lon": -16.164999,
+   "name": "卡谢乌"
+  },
+  {
+   "english": "Catió",
+   "lat": 11.2167,
+   "lon": -15.166701,
+   "name": "卡提奥"
+  },
+  {
+   "english": "Farim",
+   "lat": 12.492999,
+   "lon": -15.227,
+   "name": "法林"
+  },
+  {
+   "english": "Fulacunda",
+   "lat": 11.772999,
+   "lon": -15.194997,
+   "name": "富拉孔达"
+  }
+ ],
+ "GY": [
+  {
+   "english": "Georgetown",
+   "lat": 6.801974,
+   "lon": -58.167029,
+   "name": "乔治敦"
+  },
+  {
+   "english": "New Amsterdam",
+   "lat": 6.250018,
+   "lon": -57.529987,
+   "name": "新阿姆斯特丹"
+  },
+  {
+   "english": "Linden",
+   "lat": 5.990008,
+   "lon": -58.269968,
+   "name": "林登"
+  },
+  {
+   "english": "Corriverton",
+   "lat": 5.900039,
+   "lon": -57.169984,
+   "name": "科里弗顿"
+  },
+  {
+   "english": "Bartica",
+   "lat": 6.410421,
+   "lon": -58.630024,
+   "name": "巴蒂卡"
+  },
+  {
+   "english": "Anna Regina",
+   "lat": 7.270421,
+   "lon": -58.500057,
+   "name": "安娜女王村"
+  },
+  {
+   "english": "Mabaruma",
+   "lat": 8.199976,
+   "lon": -59.779979,
+   "name": "马巴鲁马"
+  },
+  {
+   "english": "Kumaka",
+   "lat": 3.900394,
+   "lon": -58.380013,
+   "name": "库马卡"
+  },
+  {
+   "english": "Lethem",
+   "lat": 3.38996,
+   "lon": -59.80003,
+   "name": "莱瑟姆"
+  },
+  {
+   "english": "Ituni",
+   "lat": 5.430016,
+   "lon": -58.249995,
+   "name": "伊图尼"
+  }
+ ],
+ "HK": [
+  {
+   "english": "Hong Kong",
+   "lat": 22.306927,
+   "lon": 114.183064,
+   "name": "香港"
+  }
+ ],
+ "HN": [
+  {
+   "english": "Tegucigalpa",
+   "lat": 14.103991,
+   "lon": -87.219475,
+   "name": "特古西加尔巴"
+  },
+  {
+   "english": "San Pedro Sula",
+   "lat": 15.500022,
+   "lon": -88.029986,
+   "name": "圣佩德罗苏拉"
+  },
+  {
+   "english": "La Ceiba",
+   "lat": 15.763106,
+   "lon": -86.796987,
+   "name": "拉塞瓦"
+  },
+  {
+   "english": "Choluteca",
+   "lat": 13.300673,
+   "lon": -87.190813,
+   "name": "乔卢特卡"
+  },
+  {
+   "english": "Comayagua",
+   "lat": 14.460395,
+   "lon": -87.649984,
+   "name": "科马亚瓜"
+  },
+  {
+   "english": "Nacaome",
+   "lat": 13.529987,
+   "lon": -87.489968,
+   "name": "納考梅"
+  },
+  {
+   "english": "Juticalpa",
+   "lat": 14.670408,
+   "lon": -86.229967,
+   "name": "胡蒂卡尔帕"
+  },
+  {
+   "english": "Santa Rosa de Copán",
+   "lat": 14.769989,
+   "lon": -88.779992,
+   "name": "科潘省圣罗莎"
+  },
+  {
+   "english": "La Paz",
+   "lat": 14.319999,
+   "lon": -87.684003,
+   "name": "拉巴斯"
+  },
+  {
+   "english": "Yoro",
+   "lat": 15.059997,
+   "lon": -87.290001,
+   "name": "约罗"
+  },
+  {
+   "english": "Santa Bárbara",
+   "lat": 14.919003,
+   "lon": -88.236,
+   "name": "圣巴巴拉"
+  },
+  {
+   "english": "Trujillo",
+   "lat": 15.910358,
+   "lon": -85.960009,
+   "name": "特鲁希略"
+  }
+ ],
+ "HR": [
+  {
+   "english": "Zagreb",
+   "lat": 45.800007,
+   "lon": 15.999995,
+   "name": "萨格勒布"
+  },
+  {
+   "english": "Split",
+   "lat": 43.520404,
+   "lon": 16.469992,
+   "name": "斯普利特"
+  },
+  {
+   "english": "Rijeka",
+   "lat": 45.329984,
+   "lon": 14.450012,
+   "name": "里耶卡"
+  },
+  {
+   "english": "Slavonski Brod",
+   "lat": 45.160278,
+   "lon": 18.015582,
+   "name": "斯拉沃尼亚布罗德"
+  },
+  {
+   "english": "Osijek",
+   "lat": 45.550384,
+   "lon": 18.680038,
+   "name": "奥西耶克"
+  },
+  {
+   "english": "Zadar",
+   "lat": 44.120135,
+   "lon": 15.262262,
+   "name": "扎达尔"
+  },
+  {
+   "english": "Pula",
+   "lat": 44.86872,
+   "lon": 13.848085,
+   "name": "普拉"
+  },
+  {
+   "english": "Karlovac",
+   "lat": 45.487209,
+   "lon": 15.547774,
+   "name": "卡尔洛瓦茨"
+  },
+  {
+   "english": "Šibenik",
+   "lat": 43.727222,
+   "lon": 15.905833,
+   "name": "希贝尼克"
+  },
+  {
+   "english": "Dubrovnik",
+   "lat": 42.660948,
+   "lon": 18.091392,
+   "name": "杜布罗夫尼克"
+  }
+ ],
+ "HT": [
+  {
+   "english": "Port-au-Prince",
+   "lat": 18.542971,
+   "lon": -72.33798,
+   "name": "太子港"
+  },
+  {
+   "english": "Cap-Haïtien",
+   "lat": 19.759222,
+   "lon": -72.212516,
+   "name": "海地角"
+  },
+  {
+   "english": "Les Cayes",
+   "lat": 18.200374,
+   "lon": -73.749979,
+   "name": "莱凯"
+  },
+  {
+   "english": "Gonaïves",
+   "lat": 19.450427,
+   "lon": -72.683249,
+   "name": "戈纳伊夫"
+  },
+  {
+   "english": "Port-De-Paix",
+   "lat": 19.93176,
+   "lon": -72.829485,
+   "name": "和平港"
+  },
+  {
+   "english": "Jacmel",
+   "lat": 18.234999,
+   "lon": -72.537003,
+   "name": "雅克梅勒"
+  },
+  {
+   "english": "Jérémie",
+   "lat": 18.633935,
+   "lon": -74.118425,
+   "name": "热雷米"
+  },
+  {
+   "english": "Hinche",
+   "lat": 19.143,
+   "lon": -72.003996,
+   "name": "安什"
+  },
+  {
+   "english": "Fort-Liberté",
+   "lat": 19.665567,
+   "lon": -71.84484,
+   "name": "利贝泰堡"
+  }
+ ],
+ "HU": [
+  {
+   "english": "Budapest",
+   "lat": 47.501952,
+   "lon": 19.081375,
+   "name": "布达佩斯"
+  },
+  {
+   "english": "Miskolc",
+   "lat": 48.100409,
+   "lon": 20.780013,
+   "name": "米什科尔茨"
+  },
+  {
+   "english": "Debrecen",
+   "lat": 47.53047,
+   "lon": 21.630039,
+   "name": "德布勒森"
+  },
+  {
+   "english": "Szeged",
+   "lat": 46.250393,
+   "lon": 20.150026,
+   "name": "塞格德"
+  },
+  {
+   "english": "Pécs",
+   "lat": 46.080429,
+   "lon": 18.220014,
+   "name": "佩奇"
+  },
+  {
+   "english": "Nyíregyháza",
+   "lat": 47.965327,
+   "lon": 21.718715,
+   "name": "尼赖吉哈佐"
+  },
+  {
+   "english": "Székesfehérvár",
+   "lat": 47.194676,
+   "lon": 18.408065,
+   "name": "塞克什白堡"
+  },
+  {
+   "english": "Győr",
+   "lat": 47.700356,
+   "lon": 17.630024,
+   "name": "杰尔"
+  },
+  {
+   "english": "Kecskemét",
+   "lat": 46.900043,
+   "lon": 19.700027,
+   "name": "凯奇凯梅特"
+  },
+  {
+   "english": "Szombathely",
+   "lat": 47.225346,
+   "lon": 16.628742,
+   "name": "松博特海伊"
+  },
+  {
+   "english": "Szolnok",
+   "lat": 47.186356,
+   "lon": 20.179378,
+   "name": "索尔诺克"
+  },
+  {
+   "english": "Kaposvár",
+   "lat": 46.367026,
+   "lon": 17.799988,
+   "name": "考波什堡"
+  }
+ ],
+ "ID": [
+  {
+   "english": "Jakarta",
+   "lat": -6.172472,
+   "lon": 106.827492,
+   "name": "雅加达"
+  },
+  {
+   "english": "Surabaya",
+   "lat": -7.24729,
+   "lon": 112.748887,
+   "name": "泗水"
+  },
+  {
+   "english": "Bandung",
+   "lat": -6.948083,
+   "lon": 107.568067,
+   "name": "万隆"
+  },
+  {
+   "english": "Bekasi",
+   "lat": -6.217258,
+   "lon": 106.972323,
+   "name": "勿加泗"
+  },
+  {
+   "english": "Medan",
+   "lat": 3.58192,
+   "lon": 98.648094,
+   "name": "棉兰"
+  },
+  {
+   "english": "Palembang",
+   "lat": -2.978093,
+   "lon": 104.748084,
+   "name": "巨港"
+  },
+  {
+   "english": "Semarang",
+   "lat": -6.964672,
+   "lon": 110.418074,
+   "name": "三宝垄"
+  },
+  {
+   "english": "Makassar",
+   "lat": -5.138013,
+   "lon": 119.430082,
+   "name": "望加锡"
+  },
+  {
+   "english": "Cilacap",
+   "lat": -7.71882,
+   "lon": 109.015402,
+   "name": "芝拉扎"
+  },
+  {
+   "english": "Bogor",
+   "lat": -6.568055,
+   "lon": 106.748065,
+   "name": "茂物"
+  },
+  {
+   "english": "Bandar Lampung",
+   "lat": -5.449604,
+   "lon": 105.300022,
+   "name": "班達楠榜"
+  },
+  {
+   "english": "Bandar Lampung",
+   "lat": -5.428073,
+   "lon": 105.268052,
+   "name": "班達楠榜"
+  }
+ ],
+ "IE": [
+  {
+   "english": "Dublin",
+   "lat": 53.335007,
+   "lon": -6.250852,
+   "name": "都柏林"
+  },
+  {
+   "english": "Cork",
+   "lat": 51.898601,
+   "lon": -8.495771,
+   "name": "科克"
+  },
+  {
+   "english": "Limerick",
+   "lat": 52.664704,
+   "lon": -8.62305,
+   "name": "利默里克"
+  },
+  {
+   "english": "Galway",
+   "lat": 53.272393,
+   "lon": -9.048812,
+   "name": "戈尔韦"
+  },
+  {
+   "english": "Waterford",
+   "lat": 52.258295,
+   "lon": -7.111928,
+   "name": "沃特福德"
+  },
+  {
+   "english": "Dundalk",
+   "lat": 54.000411,
+   "lon": -6.416673,
+   "name": "邓多克"
+  },
+  {
+   "english": "Drogheda",
+   "lat": 53.719265,
+   "lon": -6.347763,
+   "name": "德罗赫达"
+  },
+  {
+   "english": "Tralee",
+   "lat": 52.266692,
+   "lon": -9.716653,
+   "name": "特拉利"
+  },
+  {
+   "english": "Kilkenny",
+   "lat": 52.65455,
+   "lon": -7.252255,
+   "name": "基尔肯尼"
+  },
+  {
+   "english": "Sligo",
+   "lat": 54.267061,
+   "lon": -8.483317,
+   "name": "斯莱戈"
+  },
+  {
+   "english": "Killarney",
+   "lat": 52.0504,
+   "lon": -9.516665,
+   "name": "基拉尼"
+  },
+  {
+   "english": "Shannon",
+   "lat": 52.703849,
+   "lon": -8.864147,
+   "name": "香农镇"
+  }
+ ],
+ "IL": [
+  {
+   "english": "Jerusalem",
+   "lat": 31.778408,
+   "lon": 35.206626,
+   "name": "耶路撒冷"
+  },
+  {
+   "english": "Tel Aviv",
+   "lat": 32.081937,
+   "lon": 34.768066,
+   "name": "特拉维夫"
+  },
+  {
+   "english": "Haifa",
+   "lat": 32.822357,
+   "lon": 34.978079,
+   "name": "海法"
+  },
+  {
+   "english": "Beer Sheva",
+   "lat": 31.250016,
+   "lon": 34.830008,
+   "name": "贝尔谢巴"
+  },
+  {
+   "english": "Nazareth",
+   "lat": 32.703984,
+   "lon": 35.295509,
+   "name": "拿撒勒"
+  },
+  {
+   "english": "Ramla",
+   "lat": 31.9167,
+   "lon": 34.866703,
+   "name": "拉姆拉"
+  }
+ ],
+ "IM": [
+  {
+   "english": "Douglas",
+   "lat": 54.150427,
+   "lon": -4.480021,
+   "name": "道格拉斯"
+  }
+ ],
+ "IN": [
+  {
+   "english": "New Delhi",
+   "lat": 28.600023,
+   "lon": 77.19998,
+   "name": "新德里"
+  },
+  {
+   "english": "Mumbai",
+   "lat": 19.018936,
+   "lon": 72.855043,
+   "name": "孟买"
+  },
+  {
+   "english": "Delhi",
+   "lat": 28.671939,
+   "lon": 77.228058,
+   "name": "德里"
+  },
+  {
+   "english": "Kolkata",
+   "lat": 22.496915,
+   "lon": 88.32273,
+   "name": "加尔各答"
+  },
+  {
+   "english": "Chennai",
+   "lat": 13.091934,
+   "lon": 80.278053,
+   "name": "金奈"
+  },
+  {
+   "english": "Bengaluru",
+   "lat": 12.971941,
+   "lon": 77.558064,
+   "name": "班加罗尔"
+  },
+  {
+   "english": "Hyderabad",
+   "lat": 17.401929,
+   "lon": 78.478008,
+   "name": "海德拉巴"
+  },
+  {
+   "english": "Amaravati",
+   "lat": 16.533658,
+   "lon": 80.52432,
+   "name": "阿马拉瓦蒂"
+  },
+  {
+   "english": "Ahmedabad",
+   "lat": 23.031999,
+   "lon": 72.578058,
+   "name": "阿麼达巴德"
+  },
+  {
+   "english": "Haora",
+   "lat": 22.58039,
+   "lon": 88.329947,
+   "name": "豪拉"
+  },
+  {
+   "english": "Pune",
+   "lat": 18.531963,
+   "lon": 73.848058,
+   "name": "浦那"
+  },
+  {
+   "english": "Surat",
+   "lat": 21.20193,
+   "lon": 72.838094,
+   "name": "苏拉特"
+  }
+ ],
+ "IQ": [
+  {
+   "english": "Baghdad",
+   "lat": 33.340594,
+   "lon": 44.391923,
+   "name": "巴格达"
+  },
+  {
+   "english": "Mosul",
+   "lat": 36.346948,
+   "lon": 43.143059,
+   "name": "摩苏尔"
+  },
+  {
+   "english": "Duhok",
+   "lat": 36.8667,
+   "lon": 43.000003,
+   "name": "达霍克"
+  },
+  {
+   "english": "Irbil",
+   "lat": 36.18099,
+   "lon": 44.006675,
+   "name": "埃尔比勒"
+  },
+  {
+   "english": "Basra",
+   "lat": 30.51547,
+   "lon": 47.811611,
+   "name": "巴士拉"
+  },
+  {
+   "english": "As Sulaymaniyah",
+   "lat": 35.561278,
+   "lon": 45.43086,
+   "name": "苏莱曼尼亚"
+  },
+  {
+   "english": "Najaf",
+   "lat": 32.000332,
+   "lon": 44.335371,
+   "name": "纳杰夫"
+  },
+  {
+   "english": "Kirkuk",
+   "lat": 35.472239,
+   "lon": 44.392267,
+   "name": "基尔库克"
+  },
+  {
+   "english": "Al Hillah",
+   "lat": 32.472138,
+   "lon": 44.421722,
+   "name": "希拉"
+  },
+  {
+   "english": "Karbala",
+   "lat": 32.61492,
+   "lon": 44.024486,
+   "name": "卡尔巴拉"
+  },
+  {
+   "english": "An Nasiriyah",
+   "lat": 31.042949,
+   "lon": 46.267553,
+   "name": "纳西里耶"
+  },
+  {
+   "english": "Ad Diwaniyah",
+   "lat": 31.988938,
+   "lon": 44.923966,
+   "name": "迪瓦尼耶"
+  }
+ ],
+ "IR": [
+  {
+   "english": "Tehran",
+   "lat": 35.673889,
+   "lon": 51.422398,
+   "name": "德黑兰"
+  },
+  {
+   "english": "Mashhad",
+   "lat": 36.271966,
+   "lon": 59.568051,
+   "name": "马什哈德"
+  },
+  {
+   "english": "Isfahan",
+   "lat": 32.701951,
+   "lon": 51.698092,
+   "name": "伊斯法罕"
+  },
+  {
+   "english": "Karaj",
+   "lat": 35.802305,
+   "lon": 50.968059,
+   "name": "卡拉季"
+  },
+  {
+   "english": "Tabriz",
+   "lat": 38.088237,
+   "lon": 46.2993,
+   "name": "大不里士"
+  },
+  {
+   "english": "Shiraz",
+   "lat": 29.631906,
+   "lon": 52.568065,
+   "name": "西菈子"
+  },
+  {
+   "english": "Ahvaz",
+   "lat": 31.281935,
+   "lon": 48.718067,
+   "name": "阿瓦士"
+  },
+  {
+   "english": "Qom",
+   "lat": 34.651961,
+   "lon": 50.94806,
+   "name": "库姆"
+  },
+  {
+   "english": "Kermanshah",
+   "lat": 34.381952,
+   "lon": 47.058065,
+   "name": "克尔曼沙赫"
+  },
+  {
+   "english": "Zahedan",
+   "lat": 29.499994,
+   "lon": 60.830023,
+   "name": "扎黑丹"
+  },
+  {
+   "english": "Rasht",
+   "lat": 37.299983,
+   "lon": 49.629983,
+   "name": "拉什特"
+  },
+  {
+   "english": "Kerman",
+   "lat": 30.299997,
+   "lon": 57.08002,
+   "name": "克尔曼"
+  }
+ ],
+ "IS": [
+  {
+   "english": "Reykjavík",
+   "lat": 64.150024,
+   "lon": -21.950015,
+   "name": "雷克雅未克"
+  },
+  {
+   "english": "Akureyri",
+   "lat": 65.666572,
+   "lon": -18.100017,
+   "name": "阿克雷里"
+  },
+  {
+   "english": "Keflavík",
+   "lat": 64.016647,
+   "lon": -22.566592,
+   "name": "凯夫拉维克"
+  },
+  {
+   "english": "Selfoss",
+   "lat": 63.933422,
+   "lon": -20.996946,
+   "name": "塞尔福斯"
+  },
+  {
+   "english": "Sauðárkrókur",
+   "lat": 65.746412,
+   "lon": -19.638993,
+   "name": "瑟伊藻克罗屈尔"
+  },
+  {
+   "english": "Ísafjörður",
+   "lat": 66.083317,
+   "lon": -23.149967,
+   "name": "伊萨菲厄泽"
+  },
+  {
+   "english": "Egilsstaðir",
+   "lat": 65.267423,
+   "lon": -14.394998,
+   "name": "埃伊尔斯塔济"
+  },
+  {
+   "english": "Borgarnes",
+   "lat": 64.569503,
+   "lon": -21.862322,
+   "name": "博尔加内斯"
+  },
+  {
+   "english": "Höfn",
+   "lat": 64.272315,
+   "lon": -15.21386,
+   "name": "赫本"
+  }
+ ],
+ "IT": [
+  {
+   "english": "Rome",
+   "lat": 41.897902,
+   "lon": 12.481313,
+   "name": "罗马"
+  },
+  {
+   "english": "Milan",
+   "lat": 45.471921,
+   "lon": 9.203063,
+   "name": "米兰"
+  },
+  {
+   "english": "Naples",
+   "lat": 40.841971,
+   "lon": 14.243066,
+   "name": "那不勒斯"
+  },
+  {
+   "english": "Turin",
+   "lat": 45.072333,
+   "lon": 7.668015,
+   "name": "都灵"
+  },
+  {
+   "english": "Florence",
+   "lat": 43.780001,
+   "lon": 11.25,
+   "name": "佛罗伦萨"
+  },
+  {
+   "english": "Salerno",
+   "lat": 40.680397,
+   "lon": 14.769941,
+   "name": "萨莱诺"
+  },
+  {
+   "english": "Palermo",
+   "lat": 38.126969,
+   "lon": 13.348081,
+   "name": "巴勒莫"
+  },
+  {
+   "english": "Catania",
+   "lat": 37.499971,
+   "lon": 15.079999,
+   "name": "卡塔纳"
+  },
+  {
+   "english": "Genoa",
+   "lat": 44.409988,
+   "lon": 8.930039,
+   "name": "热那亚"
+  },
+  {
+   "english": "Bari",
+   "lat": 41.11422,
+   "lon": 16.872758,
+   "name": "巴里"
+  },
+  {
+   "english": "Bologna",
+   "lat": 44.500422,
+   "lon": 11.340021,
+   "name": "波隆那"
+  },
+  {
+   "english": "Verona",
+   "lat": 45.44039,
+   "lon": 10.990016,
+   "name": "维罗纳"
+  }
+ ],
+ "JM": [
+  {
+   "english": "Kingston",
+   "lat": 17.977077,
+   "lon": -76.767434,
+   "name": "京斯敦"
+  },
+  {
+   "english": "Spanish Town",
+   "lat": 17.983333,
+   "lon": -76.949991,
+   "name": "西班牙镇"
+  },
+  {
+   "english": "May Pen",
+   "lat": 17.966615,
+   "lon": -77.233281,
+   "name": "梅彭"
+  },
+  {
+   "english": "Montego Bay",
+   "lat": 18.466688,
+   "lon": -77.916676,
+   "name": "蒙特哥貝"
+  },
+  {
+   "english": "Half Way Tree",
+   "lat": 18.0333,
+   "lon": -76.799997,
+   "name": "哈夫韦树"
+  },
+  {
+   "english": "Mandeville",
+   "lat": 18.033003,
+   "lon": -77.499999,
+   "name": "曼德维尔"
+  },
+  {
+   "english": "Savanna-la-Mar",
+   "lat": 18.163998,
+   "lon": -77.948001,
+   "name": "濱海薩凡納"
+  },
+  {
+   "english": "Port Antonio",
+   "lat": 18.159003,
+   "lon": -76.380003,
+   "name": "安東尼奧港"
+  },
+  {
+   "english": "Saint Ann's Bay",
+   "lat": 18.432639,
+   "lon": -77.199525,
+   "name": "聖安斯貝"
+  },
+  {
+   "english": "Port Morant",
+   "lat": 17.891001,
+   "lon": -76.329,
+   "name": "莫蘭港"
+  },
+  {
+   "english": "Port Maria",
+   "lat": 18.377001,
+   "lon": -76.899996,
+   "name": "瑪麗亞港"
+  },
+  {
+   "english": "Falmouth",
+   "lat": 18.479583,
+   "lon": -77.65605,
+   "name": "法爾茅斯"
+  }
+ ],
+ "JO": [
+  {
+   "english": "Amman",
+   "lat": 31.951971,
+   "lon": 35.931354,
+   "name": "安曼"
+  },
+  {
+   "english": "Az Zarqa",
+   "lat": 32.069992,
+   "lon": 36.100008,
+   "name": "扎尔卡"
+  },
+  {
+   "english": "Irbid",
+   "lat": 32.549989,
+   "lon": 35.849998,
+   "name": "伊尔比德"
+  },
+  {
+   "english": "As Salt",
+   "lat": 32.039193,
+   "lon": 35.727214,
+   "name": "薩爾特"
+  },
+  {
+   "english": "Al Aqabah",
+   "lat": 29.526995,
+   "lon": 35.077693,
+   "name": "亚喀巴"
+  },
+  {
+   "english": "Al Karak",
+   "lat": 31.185111,
+   "lon": 35.704735,
+   "name": "卡拉克"
+  },
+  {
+   "english": "Al Mafraq",
+   "lat": 32.283297,
+   "lon": 36.233299,
+   "name": "马弗拉克"
+  },
+  {
+   "english": "Ma'an",
+   "lat": 30.192003,
+   "lon": 35.736004,
+   "name": "马安"
+  },
+  {
+   "english": "At Tafilah",
+   "lat": 30.833334,
+   "lon": 35.600005,
+   "name": "塔菲拉"
+  }
+ ],
+ "JP": [
+  {
+   "english": "Tokyo",
+   "lat": 35.686963,
+   "lon": 139.749462,
+   "name": "东京"
+  },
+  {
+   "english": "Ōsaka",
+   "lat": 34.751981,
+   "lon": 135.458199,
+   "name": "大阪"
+  },
+  {
+   "english": "Yokohama",
+   "lat": 35.430656,
+   "lon": 139.602021,
+   "name": "横滨"
+  },
+  {
+   "english": "Nagoya",
+   "lat": 35.156943,
+   "lon": 136.913046,
+   "name": "名古屋"
+  },
+  {
+   "english": "Fukuoka",
+   "lat": 33.596961,
+   "lon": 130.408068,
+   "name": "福冈"
+  },
+  {
+   "english": "Sapporo",
+   "lat": 43.076925,
+   "lon": 141.338099,
+   "name": "札幌"
+  },
+  {
+   "english": "Sendai",
+   "lat": 38.289052,
+   "lon": 141.019772,
+   "name": "仙台"
+  },
+  {
+   "english": "Hiroshima",
+   "lat": 34.389781,
+   "lon": 132.440967,
+   "name": "广岛"
+  },
+  {
+   "english": "Kyoto",
+   "lat": 35.031938,
+   "lon": 135.748052,
+   "name": "京都"
+  },
+  {
+   "english": "Kōbe",
+   "lat": 34.679988,
+   "lon": 135.169982,
+   "name": "神戶"
+  },
+  {
+   "english": "Kawasaki",
+   "lat": 35.529988,
+   "lon": 139.705002,
+   "name": "川崎"
+  },
+  {
+   "english": "Kitakyūshū",
+   "lat": 33.870399,
+   "lon": 130.820015,
+   "name": "北九州"
+  }
+ ],
+ "KE": [
+  {
+   "english": "Nairobi",
+   "lat": -1.281401,
+   "lon": 36.814711,
+   "name": "内罗毕"
+  },
+  {
+   "english": "Mombasa",
+   "lat": -4.03808,
+   "lon": 39.687972,
+   "name": "蒙巴萨"
+  },
+  {
+   "english": "Kisumu",
+   "lat": -0.090035,
+   "lon": 34.750013,
+   "name": "基苏木"
+  },
+  {
+   "english": "Nakuru",
+   "lat": -0.279997,
+   "lon": 36.069984,
+   "name": "纳库鲁"
+  },
+  {
+   "english": "Eldoret",
+   "lat": 0.520006,
+   "lon": 35.269981,
+   "name": "埃尔多雷特"
+  },
+  {
+   "english": "Kitale",
+   "lat": 1.030466,
+   "lon": 34.989947,
+   "name": "基塔萊"
+  },
+  {
+   "english": "Machakos",
+   "lat": -1.509535,
+   "lon": 37.259989,
+   "name": "马查科斯"
+  },
+  {
+   "english": "Thika",
+   "lat": -1.039589,
+   "lon": 37.090025,
+   "name": "锡卡"
+  },
+  {
+   "english": "Kericho",
+   "lat": -0.359579,
+   "lon": 35.280007,
+   "name": "凯里乔"
+  },
+  {
+   "english": "Malindi",
+   "lat": -3.209999,
+   "lon": 40.100022,
+   "name": "马林迪"
+  },
+  {
+   "english": "Kendu Bay",
+   "lat": -0.359579,
+   "lon": 34.639994,
+   "name": "肯杜贝"
+  },
+  {
+   "english": "Kilifi",
+   "lat": -3.609613,
+   "lon": 39.850012,
+   "name": "基利菲"
+  }
+ ],
+ "KG": [
+  {
+   "english": "Bishkek",
+   "lat": 42.875025,
+   "lon": 74.583258,
+   "name": "比什凯克"
+  },
+  {
+   "english": "Osh",
+   "lat": 40.540405,
+   "lon": 72.790017,
+   "name": "奥什"
+  },
+  {
+   "english": "Jalal Abad",
+   "lat": 40.942887,
+   "lon": 73.00251,
+   "name": "贾拉拉巴德"
+  },
+  {
+   "english": "Tokmak",
+   "lat": 42.829878,
+   "lon": 75.284593,
+   "name": "托克马克"
+  },
+  {
+   "english": "Kara Balta",
+   "lat": 42.830627,
+   "lon": 73.88566,
+   "name": "卡拉巴尔塔"
+  },
+  {
+   "english": "Karakol",
+   "lat": 42.492043,
+   "lon": 78.38182,
+   "name": "卡拉科尔"
+  },
+  {
+   "english": "Naryn",
+   "lat": 41.426346,
+   "lon": 75.991062,
+   "name": "纳伦"
+  },
+  {
+   "english": "Balykchy",
+   "lat": 42.456025,
+   "lon": 76.185365,
+   "name": "巴雷克奇"
+  },
+  {
+   "english": "Talas",
+   "lat": 42.518372,
+   "lon": 72.242918,
+   "name": "塔拉斯"
+  },
+  {
+   "english": "Toktogul",
+   "lat": 41.882571,
+   "lon": 72.937191,
+   "name": "托克托古尔"
+  },
+  {
+   "english": "Tash Komur",
+   "lat": 41.341855,
+   "lon": 72.231446,
+   "name": "塔什库梅尔"
+  },
+  {
+   "english": "Cholpon Ata",
+   "lat": 42.651336,
+   "lon": 77.081073,
+   "name": "乔尔蓬阿塔"
+  }
+ ],
+ "KH": [
+  {
+   "english": "Phnom Penh",
+   "lat": 11.551976,
+   "lon": 104.914689,
+   "name": "金边"
+  },
+  {
+   "english": "Battambang",
+   "lat": 13.100013,
+   "lon": 103.200047,
+   "name": "马德望"
+  },
+  {
+   "english": "Siem Reap",
+   "lat": 13.366638,
+   "lon": 103.850033,
+   "name": "暹粒"
+  },
+  {
+   "english": "Kampong Cham",
+   "lat": 12.000442,
+   "lon": 105.450039,
+   "name": "磅湛"
+  },
+  {
+   "english": "Kompong Chhnang",
+   "lat": 12.250478,
+   "lon": 104.666624,
+   "name": "磅清扬"
+  },
+  {
+   "english": "Prey Veng",
+   "lat": 11.484,
+   "lon": 105.324004,
+   "name": "波蘿勉"
+  },
+  {
+   "english": "Pursat",
+   "lat": 12.533691,
+   "lon": 103.916696,
+   "name": "菩萨"
+  },
+  {
+   "english": "Sisophon",
+   "lat": 13.583756,
+   "lon": 102.983316,
+   "name": "诗梳风"
+  },
+  {
+   "english": "Kampot",
+   "lat": 10.61709,
+   "lon": 104.183346,
+   "name": "贡布"
+  },
+  {
+   "english": "Kampong Spoe",
+   "lat": 11.451996,
+   "lon": 104.518999,
+   "name": "磅士卑"
+  },
+  {
+   "english": "Krong Koh Kong",
+   "lat": 11.617539,
+   "lon": 102.984933,
+   "name": "戈公"
+  },
+  {
+   "english": "Stoeng Treng",
+   "lat": 13.523004,
+   "lon": 105.974002,
+   "name": "上丁"
+  }
+ ],
+ "KI": [
+  {
+   "english": "Tarawa",
+   "lat": 1.338188,
+   "lon": 173.017571,
+   "name": "南塔拉瓦"
+  }
+ ],
+ "KM": [
+  {
+   "english": "Moroni",
+   "lat": -11.704158,
+   "lon": 43.240244,
+   "name": "莫洛尼"
+  }
+ ],
+ "KN": [
+  {
+   "english": "Basseterre",
+   "lat": 17.302031,
+   "lon": -62.717009,
+   "name": "巴斯特尔"
+  }
+ ],
+ "KP": [
+  {
+   "english": "Pyongyang",
+   "lat": 39.021385,
+   "lon": 125.752745,
+   "name": "平壤"
+  },
+  {
+   "english": "Nampo",
+   "lat": 38.768867,
+   "lon": 125.450488,
+   "name": "南浦特别"
+  },
+  {
+   "english": "Hamhung",
+   "lat": 39.912002,
+   "lon": 127.543488,
+   "name": "咸兴"
+  },
+  {
+   "english": "Chongjin",
+   "lat": 41.784619,
+   "lon": 129.79,
+   "name": "清津"
+  },
+  {
+   "english": "Sunchon",
+   "lat": 39.4236,
+   "lon": 125.938969,
+   "name": "顺川"
+  },
+  {
+   "english": "Kaesong",
+   "lat": 37.963999,
+   "lon": 126.564409,
+   "name": "开城特级"
+  },
+  {
+   "english": "Wonsan",
+   "lat": 39.16049,
+   "lon": 127.430816,
+   "name": "元山"
+  },
+  {
+   "english": "Kanggye",
+   "lat": 40.973221,
+   "lon": 126.603218,
+   "name": "江界"
+  },
+  {
+   "english": "Sinuiju",
+   "lat": 40.085859,
+   "lon": 124.421284,
+   "name": "新义州"
+  },
+  {
+   "english": "Hyeson",
+   "lat": 41.392731,
+   "lon": 128.192733,
+   "name": "惠山"
+  },
+  {
+   "english": "Haeju",
+   "lat": 38.039421,
+   "lon": 125.714383,
+   "name": "海州"
+  },
+  {
+   "english": "Kimchaek",
+   "lat": 40.672309,
+   "lon": 129.202749,
+   "name": "金策"
+  }
+ ],
+ "KR": [
+  {
+   "english": "Seoul",
+   "lat": 37.568295,
+   "lon": 126.997785,
+   "name": "首尔"
+  },
+  {
+   "english": "Busan",
+   "lat": 35.096999,
+   "lon": 129.008102,
+   "name": "釜山"
+  },
+  {
+   "english": "Incheon",
+   "lat": 37.478094,
+   "lon": 126.640288,
+   "name": "仁川廣域"
+  },
+  {
+   "english": "Daegu",
+   "lat": 35.868735,
+   "lon": 128.605026,
+   "name": "大邱"
+  },
+  {
+   "english": "Daejeon",
+   "lat": 36.337492,
+   "lon": 127.423082,
+   "name": "大田广域"
+  },
+  {
+   "english": "Gwangju",
+   "lat": 35.172912,
+   "lon": 126.908488,
+   "name": "光州广域"
+  },
+  {
+   "english": "Changwon",
+   "lat": 35.219102,
+   "lon": 128.583562,
+   "name": "昌原"
+  },
+  {
+   "english": "Suwon",
+   "lat": 37.259735,
+   "lon": 127.008947,
+   "name": "水原"
+  },
+  {
+   "english": "Ulsan",
+   "lat": 35.548677,
+   "lon": 129.315008,
+   "name": "蔚山广域"
+  },
+  {
+   "english": "Songnam",
+   "lat": 37.440557,
+   "lon": 127.135832,
+   "name": "城南"
+  },
+  {
+   "english": "Goyang",
+   "lat": 37.654682,
+   "lon": 126.835303,
+   "name": "高阳"
+  },
+  {
+   "english": "Bucheon",
+   "lat": 37.500835,
+   "lon": 126.78111,
+   "name": "富川"
+  }
+ ],
+ "KW": [
+  {
+   "english": "Kuwait City",
+   "lat": 29.371664,
+   "lon": 47.976355,
+   "name": "科威特城"
+  },
+  {
+   "english": "Al Jahra",
+   "lat": 29.337472,
+   "lon": 47.658062,
+   "name": "杰赫拉"
+  },
+  {
+   "english": "Hawalli",
+   "lat": 29.33334,
+   "lon": 47.999998,
+   "name": "哈瓦利"
+  },
+  {
+   "english": "Al Ahmadi",
+   "lat": 29.076945,
+   "lon": 48.083773,
+   "name": "艾哈迈迪"
+  }
+ ],
+ "KY": [
+  {
+   "english": "George Town",
+   "lat": 19.280437,
+   "lon": -81.329982,
+   "name": "乔治敦"
+  }
+ ],
+ "KZ": [
+  {
+   "english": "Nur-Sultan",
+   "lat": 51.181125,
+   "lon": 71.427774,
+   "name": "努尔苏丹"
+  },
+  {
+   "english": "Almaty",
+   "lat": 43.326936,
+   "lon": 76.91309,
+   "name": "阿拉木图"
+  },
+  {
+   "english": "Shymkent",
+   "lat": 42.320012,
+   "lon": 69.595018,
+   "name": "希姆肯特"
+  },
+  {
+   "english": "Qaraghandy",
+   "lat": 49.884977,
+   "lon": 73.11501,
+   "name": "卡拉干达"
+  },
+  {
+   "english": "Taraz",
+   "lat": 42.899977,
+   "lon": 71.364987,
+   "name": "塔拉兹"
+  },
+  {
+   "english": "Pavlodar",
+   "lat": 52.299998,
+   "lon": 76.950021,
+   "name": "巴甫洛达尔"
+  },
+  {
+   "english": "Oskemen",
+   "lat": 49.990035,
+   "lon": 82.614947,
+   "name": "厄斯克门"
+  },
+  {
+   "english": "Semey",
+   "lat": 50.434995,
+   "lon": 80.275038,
+   "name": "塞米伊"
+  },
+  {
+   "english": "Qyzylorda",
+   "lat": 44.800016,
+   "lon": 65.464986,
+   "name": "克孜勒奥尔达"
+  },
+  {
+   "english": "Aqtobe",
+   "lat": 50.280018,
+   "lon": 57.169988,
+   "name": "阿克托比"
+  },
+  {
+   "english": "Oostanay",
+   "lat": 53.220897,
+   "lon": 63.628302,
+   "name": "库斯塔奈"
+  },
+  {
+   "english": "Petropavlovsk",
+   "lat": 54.879995,
+   "lon": 69.220002,
+   "name": "彼得罗巴甫尔"
+  }
+ ],
+ "LA": [
+  {
+   "english": "Vientiane",
+   "lat": 17.966693,
+   "lon": 102.59998,
+   "name": "万象"
+  },
+  {
+   "english": "Louangphrabang",
+   "lat": 19.884534,
+   "lon": 102.14161,
+   "name": "琅勃拉邦"
+  },
+  {
+   "english": "Pakxe",
+   "lat": 15.12206,
+   "lon": 105.818337,
+   "name": "巴色"
+  },
+  {
+   "english": "Savannakhet",
+   "lat": 16.537581,
+   "lon": 104.772974,
+   "name": "凯山丰威汉"
+  },
+  {
+   "english": "Thakhek",
+   "lat": 17.411197,
+   "lon": 104.836123,
+   "name": "他曲"
+  },
+  {
+   "english": "Xam Nua",
+   "lat": 20.416698,
+   "lon": 104.033305,
+   "name": "桑怒"
+  },
+  {
+   "english": "Phonsavan",
+   "lat": 19.451896,
+   "lon": 103.195997,
+   "name": "丰沙湾"
+  },
+  {
+   "english": "Xaignabouri",
+   "lat": 19.250465,
+   "lon": 101.750058,
+   "name": "沙耶武里"
+  },
+  {
+   "english": "Champasak",
+   "lat": 14.8833,
+   "lon": 105.866704,
+   "name": "占巴塞"
+  },
+  {
+   "english": "Ban Houayxay",
+   "lat": 20.2775,
+   "lon": 100.412778,
+   "name": "会晒"
+  },
+  {
+   "english": "Phongsali",
+   "lat": 21.683304,
+   "lon": 102.099997,
+   "name": "丰沙里县"
+  },
+  {
+   "english": "Saravan",
+   "lat": 15.715998,
+   "lon": 106.426999,
+   "name": "沙拉湾"
+  }
+ ],
+ "LB": [
+  {
+   "english": "Beirut",
+   "lat": 33.873921,
+   "lon": 35.507762,
+   "name": "贝鲁特"
+  },
+  {
+   "english": "Ṭarābulus",
+   "lat": 34.42195,
+   "lon": 35.86805,
+   "name": "的黎波里"
+  },
+  {
+   "english": "Saida",
+   "lat": 33.563028,
+   "lon": 35.368787,
+   "name": "赛达"
+  },
+  {
+   "english": "Nabatiye et Tahta",
+   "lat": 33.383304,
+   "lon": 35.450002,
+   "name": "纳巴泰"
+  },
+  {
+   "english": "Zahlé",
+   "lat": 33.850116,
+   "lon": 35.904154,
+   "name": "扎赫勒"
+  },
+  {
+   "english": "B'abda",
+   "lat": 33.833304,
+   "lon": 35.533297,
+   "name": "巴卜达"
+  }
+ ],
+ "LC": [
+  {
+   "english": "Castries",
+   "lat": 14.001974,
+   "lon": -61.000008,
+   "name": "卡斯特里"
+  }
+ ],
+ "LI": [
+  {
+   "english": "Vaduz",
+   "lat": 47.133724,
+   "lon": 9.51667,
+   "name": "瓦都兹"
+  }
+ ],
+ "LK": [
+  {
+   "english": "Colombo",
+   "lat": 6.931966,
+   "lon": 79.857751,
+   "name": "科伦坡"
+  },
+  {
+   "english": "Jaffna",
+   "lat": 9.675003,
+   "lon": 80.005028,
+   "name": "賈夫納"
+  },
+  {
+   "english": "Moratuwa",
+   "lat": 6.780399,
+   "lon": 79.880023,
+   "name": "莫拉图瓦"
+  },
+  {
+   "english": "Batticaloa",
+   "lat": 7.717008,
+   "lon": 81.700015,
+   "name": "巴提卡洛阿"
+  },
+  {
+   "english": "Anuradhapura",
+   "lat": 8.349993,
+   "lon": 80.3833,
+   "name": "阿努拉德普勒"
+  },
+  {
+   "english": "Sri Jayawardenepura Kotte",
+   "lat": 6.900004,
+   "lon": 79.949993,
+   "name": "斯里贾亚瓦德纳普拉科特"
+  },
+  {
+   "english": "Kandy",
+   "lat": 7.279981,
+   "lon": 80.670001,
+   "name": "康提"
+  },
+  {
+   "english": "Trincomalee",
+   "lat": 8.568999,
+   "lon": 81.233002,
+   "name": "亭可马里"
+  },
+  {
+   "english": "Kilinochchi",
+   "lat": 9.40042,
+   "lon": 80.39994,
+   "name": "基利诺奇"
+  },
+  {
+   "english": "Galle",
+   "lat": 6.030005,
+   "lon": 80.240001,
+   "name": "加勒"
+  },
+  {
+   "english": "Matara",
+   "lat": 5.948977,
+   "lon": 80.542773,
+   "name": "馬塔拉"
+  },
+  {
+   "english": "Ratnapura",
+   "lat": 6.693003,
+   "lon": 80.386003,
+   "name": "拉特纳普勒"
+  }
+ ],
+ "LR": [
+  {
+   "english": "Monrovia",
+   "lat": 6.314582,
+   "lon": -10.79966,
+   "name": "蒙罗维亚"
+  },
+  {
+   "english": "Buchanan",
+   "lat": 5.916085,
+   "lon": -10.052472,
+   "name": "布坎南"
+  },
+  {
+   "english": "Gbarnga",
+   "lat": 7.010411,
+   "lon": -9.49,
+   "name": "邦加"
+  },
+  {
+   "english": "Kakata",
+   "lat": 6.525999,
+   "lon": -10.349001,
+   "name": "卡卡塔"
+  },
+  {
+   "english": "Harper",
+   "lat": 4.375378,
+   "lon": -7.716981,
+   "name": "哈珀"
+  },
+  {
+   "english": "Voinjama",
+   "lat": 8.416701,
+   "lon": -9.749997,
+   "name": "沃因贾马"
+  },
+  {
+   "english": "Zwedru",
+   "lat": 6.07039,
+   "lon": -8.130005,
+   "name": "绥德鲁"
+  },
+  {
+   "english": "Robertsport",
+   "lat": 6.75332,
+   "lon": -11.368593,
+   "name": "罗伯茨港"
+  },
+  {
+   "english": "Sanniquellie",
+   "lat": 7.371,
+   "lon": -8.685,
+   "name": "萨尼科莱"
+  },
+  {
+   "english": "Greenville",
+   "lat": 5.011127,
+   "lon": -9.038813,
+   "name": "格林维尔"
+  },
+  {
+   "english": "Bensonville",
+   "lat": 6.433299,
+   "lon": -10.600002,
+   "name": "本森維爾"
+  },
+  {
+   "english": "Barclayville",
+   "lat": 4.799997,
+   "lon": -8.166699,
+   "name": "巴克利維爾"
+  }
+ ],
+ "LS": [
+  {
+   "english": "Maseru",
+   "lat": -29.316674,
+   "lon": 27.483273,
+   "name": "马塞卢"
+  },
+  {
+   "english": "Mafetang",
+   "lat": -29.816644,
+   "lon": 27.250006,
+   "name": "马费滕"
+  },
+  {
+   "english": "Hlotse",
+   "lat": -28.878003,
+   "lon": 28.055998,
+   "name": "莱里贝"
+  },
+  {
+   "english": "Mohales Hoek",
+   "lat": -30.159,
+   "lon": 27.479998,
+   "name": "莫哈萊斯胡克"
+  },
+  {
+   "english": "Moyeni",
+   "lat": -30.411,
+   "lon": 27.716005,
+   "name": "古廷"
+  },
+  {
+   "english": "Butha-Buthe",
+   "lat": -28.749996,
+   "lon": 28.250002,
+   "name": "布塔-布泰"
+  },
+  {
+   "english": "Mokhotlong",
+   "lat": -29.291004,
+   "lon": 29.078002,
+   "name": "莫霍特隆"
+  },
+  {
+   "english": "Teyateyaneng",
+   "lat": -29.152998,
+   "lon": 27.753004,
+   "name": "泰亚泰亚嫩"
+  }
+ ],
+ "LT": [
+  {
+   "english": "Vilnius",
+   "lat": 54.683366,
+   "lon": 25.316635,
+   "name": "维尔纽斯"
+  },
+  {
+   "english": "Kaunas",
+   "lat": 54.950404,
+   "lon": 23.880031,
+   "name": "考纳斯"
+  },
+  {
+   "english": "Klaipėda",
+   "lat": 55.720409,
+   "lon": 21.119941,
+   "name": "克莱佩达"
+  },
+  {
+   "english": "Šiauliai",
+   "lat": 55.938639,
+   "lon": 23.325026,
+   "name": "希奥利艾"
+  },
+  {
+   "english": "Panevežys",
+   "lat": 55.74002,
+   "lon": 24.370026,
+   "name": "帕内韦日斯"
+  }
+ ],
+ "LU": [
+  {
+   "english": "Luxembourg",
+   "lat": 49.61166,
+   "lon": 6.130003,
+   "name": "卢森堡"
+  },
+  {
+   "english": "Diekirch",
+   "lat": 49.883301,
+   "lon": 6.166702,
+   "name": "迪基希"
+  },
+  {
+   "english": "Grevenmacher",
+   "lat": 49.699998,
+   "lon": 6.333301,
+   "name": "格雷文马赫"
+  }
+ ],
+ "LV": [
+  {
+   "english": "Riga",
+   "lat": 56.950024,
+   "lon": 24.099965,
+   "name": "里加"
+  },
+  {
+   "english": "Daugavpils",
+   "lat": 55.87996,
+   "lon": 26.509999,
+   "name": "陶格夫匹尔斯"
+  },
+  {
+   "english": "Liepaga",
+   "lat": 56.509973,
+   "lon": 21.010025,
+   "name": "利耶帕亚"
+  },
+  {
+   "english": "Jelgava",
+   "lat": 56.652704,
+   "lon": 23.712806,
+   "name": "叶尔加瓦"
+  },
+  {
+   "english": "Ventspils",
+   "lat": 57.389868,
+   "lon": 21.560586,
+   "name": "文茨皮尔斯"
+  },
+  {
+   "english": "Rēzekne",
+   "lat": 56.500026,
+   "lon": 27.316565,
+   "name": "雷泽克内"
+  }
+ ],
+ "LY": [
+  {
+   "english": "Tripoli",
+   "lat": 32.8925,
+   "lon": 13.180012,
+   "name": "的黎波里"
+  },
+  {
+   "english": "Banghazi",
+   "lat": 32.118679,
+   "lon": 20.064777,
+   "name": "班加西"
+  },
+  {
+   "english": "Misrata",
+   "lat": 32.379973,
+   "lon": 15.099998,
+   "name": "米苏拉塔"
+  },
+  {
+   "english": "Tubruq",
+   "lat": 32.079992,
+   "lon": 23.960026,
+   "name": "图卜鲁格"
+  },
+  {
+   "english": "Al Khums",
+   "lat": 32.660421,
+   "lon": 14.259998,
+   "name": "胡姆斯"
+  },
+  {
+   "english": "Az Zawiyah",
+   "lat": 32.760415,
+   "lon": 12.719988,
+   "name": "扎维耶"
+  },
+  {
+   "english": "Zuwara",
+   "lat": 32.93441,
+   "lon": 12.079149,
+   "name": "祖瓦拉"
+  },
+  {
+   "english": "Al Marj",
+   "lat": 32.500457,
+   "lon": 20.829984,
+   "name": "迈尔季"
+  },
+  {
+   "english": "Gharyan",
+   "lat": 32.170374,
+   "lon": 13.01997,
+   "name": "盖尔扬"
+  },
+  {
+   "english": "Ajdabiya",
+   "lat": 30.769994,
+   "lon": 20.219996,
+   "name": "艾季达比耶"
+  },
+  {
+   "english": "Surt",
+   "lat": 31.209993,
+   "lon": 16.590036,
+   "name": "苏尔特"
+  },
+  {
+   "english": "Darnah",
+   "lat": 32.764811,
+   "lon": 22.639139,
+   "name": "德尔纳"
+  }
+ ],
+ "MA": [
+  {
+   "english": "Rabat",
+   "lat": 34.025307,
+   "lon": -6.836408,
+   "name": "拉巴特"
+  },
+  {
+   "english": "Casablanca",
+   "lat": 33.601922,
+   "lon": -7.618313,
+   "name": "卡萨布兰卡"
+  },
+  {
+   "english": "Fez",
+   "lat": 34.056546,
+   "lon": -5.002323,
+   "name": "非斯"
+  },
+  {
+   "english": "Marrakesh",
+   "lat": 31.631939,
+   "lon": -8.001933,
+   "name": "马拉喀什"
+  },
+  {
+   "english": "Agadir",
+   "lat": 30.439988,
+   "lon": -9.620044,
+   "name": "阿加迪尔"
+  },
+  {
+   "english": "Tangier",
+   "lat": 35.747287,
+   "lon": -5.832704,
+   "name": "丹吉尔"
+  },
+  {
+   "english": "Meknes",
+   "lat": 33.900423,
+   "lon": -5.559981,
+   "name": "梅克内斯"
+  },
+  {
+   "english": "Kenitra",
+   "lat": 34.2704,
+   "lon": -6.579997,
+   "name": "盖尼特拉"
+  },
+  {
+   "english": "Oujda",
+   "lat": 34.690013,
+   "lon": -1.909972,
+   "name": "乌季达"
+  },
+  {
+   "english": "Safi",
+   "lat": 32.319977,
+   "lon": -9.239989,
+   "name": "萨非"
+  },
+  {
+   "english": "Ksar El Kebir",
+   "lat": 35.020381,
+   "lon": -5.909986,
+   "name": "凯比尔堡"
+  },
+  {
+   "english": "Er Rachidia",
+   "lat": 31.940413,
+   "lon": -4.449972,
+   "name": "拉希迪耶"
+  }
+ ],
+ "MC": [
+  {
+   "english": "Monaco",
+   "lat": 43.739646,
+   "lon": 7.406913,
+   "name": "摩纳哥"
+  }
+ ],
+ "MD": [
+  {
+   "english": "Chișinău",
+   "lat": 47.005024,
+   "lon": 28.857711,
+   "name": "基希讷乌"
+  },
+  {
+   "english": "Tiraspol",
+   "lat": 46.853095,
+   "lon": 29.639989,
+   "name": "蒂拉斯波尔"
+  },
+  {
+   "english": "Bălți",
+   "lat": 47.759086,
+   "lon": 27.905315,
+   "name": "伯尔兹"
+  },
+  {
+   "english": "Cahul",
+   "lat": 45.907881,
+   "lon": 28.194444,
+   "name": "卡胡尔"
+  },
+  {
+   "english": "Dubăsari",
+   "lat": 47.263056,
+   "lon": 29.160833,
+   "name": "杜伯萨里"
+  }
+ ],
+ "ME": [
+  {
+   "english": "Podgorica",
+   "lat": 42.465973,
+   "lon": 19.266307,
+   "name": "波德戈里察"
+  }
+ ],
+ "MG": [
+  {
+   "english": "Antananarivo",
+   "lat": -18.914692,
+   "lon": 47.514678,
+   "name": "塔那那利佛"
+  },
+  {
+   "english": "Antsirabe",
+   "lat": -19.850017,
+   "lon": 47.033294,
+   "name": "安齐拉贝"
+  },
+  {
+   "english": "Toamasina",
+   "lat": -18.181799,
+   "lon": 49.404984,
+   "name": "图阿马西纳"
+  },
+  {
+   "english": "Fianarantsoa",
+   "lat": -21.433331,
+   "lon": 47.083265,
+   "name": "菲亞納蘭楚阿"
+  },
+  {
+   "english": "Mahajanga",
+   "lat": -15.670014,
+   "lon": 46.345016,
+   "name": "马哈赞加"
+  },
+  {
+   "english": "Toliara",
+   "lat": -23.356831,
+   "lon": 43.689984,
+   "name": "图利亚拉"
+  },
+  {
+   "english": "Antsiranana",
+   "lat": -12.276502,
+   "lon": 49.311526,
+   "name": "安齐拉纳纳"
+  },
+  {
+   "english": "Antalaha",
+   "lat": -14.883344,
+   "lon": 50.283328,
+   "name": "安塔拉哈"
+  },
+  {
+   "english": "Sambava",
+   "lat": -14.266172,
+   "lon": 50.166591,
+   "name": "桑巴瓦"
+  },
+  {
+   "english": "Ambatondrazaka",
+   "lat": -17.832879,
+   "lon": 48.416672,
+   "name": "安巴通德拉扎卡"
+  },
+  {
+   "english": "Maroantsetra",
+   "lat": -15.433336,
+   "lon": 49.733336,
+   "name": "馬魯安采特拉"
+  },
+  {
+   "english": "Morondava",
+   "lat": -20.283272,
+   "lon": 44.283333,
+   "name": "穆龙达瓦"
+  }
+ ],
+ "MH": [
+  {
+   "english": "Majuro",
+   "lat": 7.103004,
+   "lon": 171.38,
+   "name": "马朱罗"
+  }
+ ],
+ "MK": [
+  {
+   "english": "Skopje",
+   "lat": 42.000006,
+   "lon": 21.433462,
+   "name": "斯科普里"
+  },
+  {
+   "english": "Tetovo",
+   "lat": 42.00923,
+   "lon": 20.970079,
+   "name": "泰托沃"
+  },
+  {
+   "english": "Bitola",
+   "lat": 41.039057,
+   "lon": 21.339514,
+   "name": "比托拉"
+  }
+ ],
+ "ML": [
+  {
+   "english": "Bamako",
+   "lat": 12.651961,
+   "lon": -8.001985,
+   "name": "巴马科"
+  },
+  {
+   "english": "Sikasso",
+   "lat": 11.320406,
+   "lon": -5.68,
+   "name": "锡卡索"
+  },
+  {
+   "english": "Ségou",
+   "lat": 13.439992,
+   "lon": -6.260016,
+   "name": "塞古"
+  },
+  {
+   "english": "Gao",
+   "lat": 16.26659,
+   "lon": -0.050008,
+   "name": "加奥"
+  },
+  {
+   "english": "Mopti",
+   "lat": 14.48998,
+   "lon": -4.18004,
+   "name": "莫普提"
+  },
+  {
+   "english": "Koutiala",
+   "lat": 12.390418,
+   "lon": -5.469987,
+   "name": "庫佳拉"
+  },
+  {
+   "english": "Kayes",
+   "lat": 14.449982,
+   "lon": -11.44001,
+   "name": "卡伊"
+  },
+  {
+   "english": "Timbuktu",
+   "lat": 16.766585,
+   "lon": -3.016597,
+   "name": "通布图"
+  },
+  {
+   "english": "Kati",
+   "lat": 12.750422,
+   "lon": -8.080008,
+   "name": "卡蒂"
+  },
+  {
+   "english": "Markala",
+   "lat": 13.670366,
+   "lon": -6.06995,
+   "name": "馬爾卡拉"
+  },
+  {
+   "english": "Kita",
+   "lat": 13.050404,
+   "lon": -9.483308,
+   "name": "基塔"
+  },
+  {
+   "english": "San",
+   "lat": 13.300414,
+   "lon": -4.900047,
+   "name": "桑鎮"
+  }
+ ],
+ "MM": [
+  {
+   "english": "Naypyidaw",
+   "lat": 19.768503,
+   "lon": 96.116673,
+   "name": "奈比多"
+  },
+  {
+   "english": "Yangon",
+   "lat": 16.7853,
+   "lon": 96.164732,
+   "name": "仰光"
+  },
+  {
+   "english": "Mandalay",
+   "lat": 21.971934,
+   "lon": 96.083083,
+   "name": "曼德勒"
+  },
+  {
+   "english": "Mawlamyine",
+   "lat": 16.500426,
+   "lon": 97.670048,
+   "name": "毛淡棉"
+  },
+  {
+   "english": "Bago",
+   "lat": 17.320014,
+   "lon": 96.514977,
+   "name": "勃固"
+  },
+  {
+   "english": "Myeik",
+   "lat": 12.454084,
+   "lon": 98.61149,
+   "name": "丹老"
+  },
+  {
+   "english": "Pathein",
+   "lat": 16.770409,
+   "lon": 94.749968,
+   "name": "勃生"
+  },
+  {
+   "english": "Monywa",
+   "lat": 22.104993,
+   "lon": 95.149996,
+   "name": "蒙育瓦"
+  },
+  {
+   "english": "Hinthada",
+   "lat": 17.648263,
+   "lon": 95.467857,
+   "name": "興實達"
+  },
+  {
+   "english": "Sittwe",
+   "lat": 20.139997,
+   "lon": 92.880005,
+   "name": "实兑"
+  },
+  {
+   "english": "Letpadan",
+   "lat": 17.781898,
+   "lon": 95.741484,
+   "name": "礼勃坦"
+  },
+  {
+   "english": "Myingyan",
+   "lat": 21.461828,
+   "lon": 95.391428,
+   "name": "敏建"
+  }
+ ],
+ "MN": [
+  {
+   "english": "Ulaanbaatar",
+   "lat": 47.918619,
+   "lon": 106.91467,
+   "name": "乌兰巴托"
+  },
+  {
+   "english": "Erdenet",
+   "lat": 49.053297,
+   "lon": 104.118337,
+   "name": "额尔登特"
+  },
+  {
+   "english": "Darkhan",
+   "lat": 49.616699,
+   "lon": 106.350035,
+   "name": "达尔汗"
+  },
+  {
+   "english": "Ulaangom",
+   "lat": 49.983317,
+   "lon": 92.066618,
+   "name": "乌兰固木"
+  },
+  {
+   "english": "Olgiy",
+   "lat": 48.933691,
+   "lon": 89.950003,
+   "name": "乌列盖"
+  },
+  {
+   "english": "Choibalsan",
+   "lat": 48.066587,
+   "lon": 114.506023,
+   "name": "乔巴山"
+  },
+  {
+   "english": "Altai",
+   "lat": 46.39612,
+   "lon": 95.845044,
+   "name": "阿爾泰"
+  },
+  {
+   "english": "Dund-Us",
+   "lat": 48.016642,
+   "lon": 91.633259,
+   "name": "科布多城"
+  },
+  {
+   "english": "Arvaikheer",
+   "lat": 46.249979,
+   "lon": 102.766585,
+   "name": "阿尔拜赫雷"
+  },
+  {
+   "english": "Mörön",
+   "lat": 49.645276,
+   "lon": 100.154445,
+   "name": "木伦"
+  },
+  {
+   "english": "Bayankhongor",
+   "lat": 46.300002,
+   "lon": 100.983335,
+   "name": "巴彥洪戈爾"
+  },
+  {
+   "english": "Suchboatar",
+   "lat": 50.249997,
+   "lon": 106.200001,
+   "name": "苏赫巴托尔"
+  }
+ ],
+ "MO": [
+  {
+   "english": "Macau",
+   "lat": 22.202998,
+   "lon": 113.545048,
+   "name": "澳门"
+  }
+ ],
+ "MP": [
+  {
+   "english": "Capitol Hill",
+   "lat": 15.211254,
+   "lon": 145.750576,
+   "name": "卡皮托尔希尔"
+  }
+ ],
+ "MQ": [
+  {
+   "english": "Fort-de-France",
+   "lat": 14.610412,
+   "lon": -61.080029,
+   "name": "法兰西堡"
+  }
+ ],
+ "MR": [
+  {
+   "english": "Nouakchott",
+   "lat": 18.086427,
+   "lon": -15.97534,
+   "name": "努瓦克肖特"
+  },
+  {
+   "english": "Saint-Louis",
+   "lat": 16.01999,
+   "lon": -16.510011,
+   "name": "圣路易"
+  },
+  {
+   "english": "Nema",
+   "lat": 16.617059,
+   "lon": -7.250007,
+   "name": "内马"
+  },
+  {
+   "english": "Nouadhibou",
+   "lat": 20.900002,
+   "lon": -17.056024,
+   "name": "努瓦迪布"
+  },
+  {
+   "english": "Kiffa",
+   "lat": 16.619979,
+   "lon": -11.399987,
+   "name": "基法"
+  },
+  {
+   "english": "Zouirat",
+   "lat": 22.730381,
+   "lon": -12.483306,
+   "name": "祖埃拉特"
+  },
+  {
+   "english": "Rosso",
+   "lat": 16.524016,
+   "lon": -15.812663,
+   "name": "罗索"
+  },
+  {
+   "english": "Atar",
+   "lat": 20.51664,
+   "lon": -13.049989,
+   "name": "阿塔尔"
+  },
+  {
+   "english": "Tidjikdja",
+   "lat": 18.550016,
+   "lon": -11.416601,
+   "name": "提吉克贾"
+  },
+  {
+   "english": "Boutilimit",
+   "lat": 17.550387,
+   "lon": -14.700044,
+   "name": "布提利米特"
+  },
+  {
+   "english": "Bogue",
+   "lat": 16.590394,
+   "lon": -14.269967,
+   "name": "鲍埃"
+  },
+  {
+   "english": "Aleg",
+   "lat": 17.057997,
+   "lon": -13.908996,
+   "name": "阿莱格"
+  }
+ ],
+ "MT": [
+  {
+   "english": "Valletta",
+   "lat": 35.899733,
+   "lon": 14.514711,
+   "name": "瓦莱塔"
+  }
+ ],
+ "MU": [
+  {
+   "english": "Port Louis",
+   "lat": -20.166639,
+   "lon": 57.499994,
+   "name": "路易港"
+  },
+  {
+   "english": "Curepipe",
+   "lat": -20.31619,
+   "lon": 57.516634,
+   "name": "居尔皮普"
+  }
+ ],
+ "MV": [
+  {
+   "english": "Malé",
+   "lat": 4.166708,
+   "lon": 73.499948,
+   "name": "马累"
+  }
+ ],
+ "MW": [
+  {
+   "english": "Lilongwe",
+   "lat": -13.983295,
+   "lon": 33.783302,
+   "name": "利隆圭"
+  },
+  {
+   "english": "Blantyre",
+   "lat": -15.790007,
+   "lon": 34.989947,
+   "name": "布兰太尔"
+  },
+  {
+   "english": "Mzuzu",
+   "lat": -11.459987,
+   "lon": 34.01998,
+   "name": "姆祖祖"
+  },
+  {
+   "english": "Mangochi",
+   "lat": -14.459597,
+   "lon": 35.269981,
+   "name": "曼戈切"
+  },
+  {
+   "english": "Zomba",
+   "lat": -15.390031,
+   "lon": 35.310031,
+   "name": "松巴"
+  },
+  {
+   "english": "Salima",
+   "lat": -13.782946,
+   "lon": 34.433288,
+   "name": "萨利马"
+  },
+  {
+   "english": "Nkhotakota",
+   "lat": -12.91628,
+   "lon": 34.300015,
+   "name": "恩科塔科塔"
+  },
+  {
+   "english": "Karonga",
+   "lat": -9.932896,
+   "lon": 33.933319,
+   "name": "卡龙加"
+  },
+  {
+   "english": "Chiromo",
+   "lat": -16.550012,
+   "lon": 35.133245,
+   "name": "奇罗莫"
+  },
+  {
+   "english": "Nkhata Bay",
+   "lat": -11.599616,
+   "lon": 34.300015,
+   "name": "恩卡塔湾"
+  },
+  {
+   "english": "Nsanje",
+   "lat": -16.916667,
+   "lon": 35.266667,
+   "name": "恩桑杰"
+  },
+  {
+   "english": "Mzimba",
+   "lat": -11.9,
+   "lon": 33.6,
+   "name": "姆津巴"
+  }
+ ],
+ "MX": [
+  {
+   "english": "Mexico City",
+   "lat": 19.444388,
+   "lon": -99.132934,
+   "name": "墨西哥城"
+  },
+  {
+   "english": "Guadalajara",
+   "lat": 20.671962,
+   "lon": -103.33198,
+   "name": "瓜达拉哈拉"
+  },
+  {
+   "english": "Monterrey",
+   "lat": 25.671941,
+   "lon": -100.331931,
+   "name": "蒙特雷"
+  },
+  {
+   "english": "Puebla",
+   "lat": 19.051906,
+   "lon": -98.201983,
+   "name": "普埃布拉"
+  },
+  {
+   "english": "Tijuana",
+   "lat": 32.501963,
+   "lon": -117.081942,
+   "name": "蒂华纳"
+  },
+  {
+   "english": "Toluca",
+   "lat": 19.332328,
+   "lon": -99.671945,
+   "name": "托卢卡"
+  },
+  {
+   "english": "León",
+   "lat": 21.151933,
+   "lon": -101.701976,
+   "name": "莱昂"
+  },
+  {
+   "english": "Ciudad Juárez",
+   "lat": 31.692323,
+   "lon": -106.491994,
+   "name": "華雷斯城"
+  },
+  {
+   "english": "Torreón",
+   "lat": 25.571999,
+   "lon": -103.421949,
+   "name": "托雷翁"
+  },
+  {
+   "english": "Nezahualcoyotl",
+   "lat": 19.410016,
+   "lon": -99.029987,
+   "name": "内萨瓦尔科约特尔城"
+  },
+  {
+   "english": "San Luis Potosí",
+   "lat": 22.171922,
+   "lon": -101.001941,
+   "name": "圣路易斯波托西"
+  },
+  {
+   "english": "Mérida",
+   "lat": 20.968585,
+   "lon": -89.618579,
+   "name": "梅里达"
+  }
+ ],
+ "MY": [
+  {
+   "english": "Kuala Lumpur",
+   "lat": 3.168612,
+   "lon": 101.698037,
+   "name": "吉隆坡"
+  },
+  {
+   "english": "George Town",
+   "lat": 5.413613,
+   "lon": 100.329368,
+   "name": "乔治"
+  },
+  {
+   "english": "Kelang",
+   "lat": 3.022316,
+   "lon": 101.548072,
+   "name": "巴生"
+  },
+  {
+   "english": "Johor Bahru",
+   "lat": 1.481971,
+   "lon": 103.728094,
+   "name": "新山"
+  },
+  {
+   "english": "Butterworth",
+   "lat": 5.417071,
+   "lon": 100.400011,
+   "name": "北海"
+  },
+  {
+   "english": "Malacca",
+   "lat": 2.206414,
+   "lon": 102.246462,
+   "name": "马六甲"
+  },
+  {
+   "english": "Ipoh",
+   "lat": 4.599989,
+   "lon": 101.064983,
+   "name": "怡保"
+  },
+  {
+   "english": "Kuching",
+   "lat": 1.52997,
+   "lon": 110.329999,
+   "name": "古晋"
+  },
+  {
+   "english": "Kota Kinabalu",
+   "lat": 5.979983,
+   "lon": 116.110008,
+   "name": "亚庇"
+  },
+  {
+   "english": "Kota Baharu",
+   "lat": 6.119974,
+   "lon": 102.229977,
+   "name": "哥打巴鲁"
+  },
+  {
+   "english": "Shah Alam",
+   "lat": 3.066696,
+   "lon": 101.549998,
+   "name": "莎阿南"
+  },
+  {
+   "english": "Sandakan",
+   "lat": 5.842963,
+   "lon": 118.107974,
+   "name": "山打根"
+  }
+ ],
+ "MZ": [
+  {
+   "english": "Maputo",
+   "lat": -25.953332,
+   "lon": 32.587217,
+   "name": "马普托"
+  },
+  {
+   "english": "Matola",
+   "lat": -25.969592,
+   "lon": 32.460024,
+   "name": "马托拉"
+  },
+  {
+   "english": "Beira",
+   "lat": -19.820045,
+   "lon": 34.870006,
+   "name": "贝拉"
+  },
+  {
+   "english": "Nampula",
+   "lat": -15.136041,
+   "lon": 39.293043,
+   "name": "楠普拉"
+  },
+  {
+   "english": "Chimoio",
+   "lat": -19.120036,
+   "lon": 33.470039,
+   "name": "希莫尤"
+  },
+  {
+   "english": "Nacala",
+   "lat": -14.518611,
+   "lon": 40.715024,
+   "name": "纳卡拉"
+  },
+  {
+   "english": "Quelimane",
+   "lat": -17.880008,
+   "lon": 36.889986,
+   "name": "克利马内"
+  },
+  {
+   "english": "Tete",
+   "lat": -16.170035,
+   "lon": 33.580007,
+   "name": "太特"
+  },
+  {
+   "english": "Xai-Xai",
+   "lat": -25.039985,
+   "lon": 33.640003,
+   "name": "赛赛"
+  },
+  {
+   "english": "Maxixe",
+   "lat": -23.866023,
+   "lon": 35.388551,
+   "name": "馬希謝"
+  },
+  {
+   "english": "Inhambane",
+   "lat": -23.85804,
+   "lon": 35.339818,
+   "name": "伊尼扬巴内"
+  },
+  {
+   "english": "Pemba",
+   "lat": -12.983046,
+   "lon": 40.532347,
+   "name": "彭巴"
+  }
+ ],
+ "NA": [
+  {
+   "english": "Windhoek",
+   "lat": -22.570006,
+   "lon": 17.083546,
+   "name": "温得和克"
+  },
+  {
+   "english": "Rundu",
+   "lat": -17.920006,
+   "lon": 19.749947,
+   "name": "龙杜"
+  },
+  {
+   "english": "Walvis Bay",
+   "lat": -22.957528,
+   "lon": 14.505306,
+   "name": "鲸湾港"
+  },
+  {
+   "english": "Swakopmund",
+   "lat": -22.668863,
+   "lon": 14.53502,
+   "name": "斯瓦科普蒙德"
+  },
+  {
+   "english": "Rehoboth",
+   "lat": -23.319573,
+   "lon": 17.080032,
+   "name": "里霍博斯"
+  },
+  {
+   "english": "Ongwediva",
+   "lat": -17.780014,
+   "lon": 15.770035,
+   "name": "翁圭迪瓦"
+  },
+  {
+   "english": "Katima Mulilo",
+   "lat": -17.499618,
+   "lon": 24.260007,
+   "name": "卡蒂马穆利洛"
+  },
+  {
+   "english": "Otjiwarongo",
+   "lat": -20.459541,
+   "lon": 16.640007,
+   "name": "奥奇瓦龙戈"
+  },
+  {
+   "english": "Grootfontein",
+   "lat": -19.566624,
+   "lon": 18.116558,
+   "name": "赫鲁特方丹"
+  },
+  {
+   "english": "Okahandja",
+   "lat": -21.979603,
+   "lon": 16.910017,
+   "name": "奥卡汉贾"
+  },
+  {
+   "english": "Keetmanshoop",
+   "lat": -26.573896,
+   "lon": 18.129994,
+   "name": "基特曼斯胡普"
+  },
+  {
+   "english": "Gobabis",
+   "lat": -22.455,
+   "lon": 18.963001,
+   "name": "戈巴比斯"
+  }
+ ],
+ "NC": [
+  {
+   "english": "Nouméa",
+   "lat": -22.262528,
+   "lon": 166.444285,
+   "name": "努美阿"
+  }
+ ],
+ "NE": [
+  {
+   "english": "Niamey",
+   "lat": 13.518652,
+   "lon": 2.11471,
+   "name": "尼亚美"
+  },
+  {
+   "english": "Niamey",
+   "lat": 13.491643,
+   "lon": 7.096404,
+   "name": "马拉迪"
+  },
+  {
+   "english": "Zinder",
+   "lat": 13.799996,
+   "lon": 8.983317,
+   "name": "津德尔"
+  },
+  {
+   "english": "Agadez",
+   "lat": 16.995873,
+   "lon": 7.98281,
+   "name": "阿加德兹"
+  },
+  {
+   "english": "Tahoua",
+   "lat": 14.899981,
+   "lon": 5.259927,
+   "name": "塔瓦"
+  },
+  {
+   "english": "Arlit",
+   "lat": 18.819974,
+   "lon": 7.329981,
+   "name": "阿爾利特"
+  },
+  {
+   "english": "Birni Nkonni",
+   "lat": 13.790436,
+   "lon": 5.259927,
+   "name": "比尼"
+  },
+  {
+   "english": "Dosso",
+   "lat": 13.050016,
+   "lon": 3.200001,
+   "name": "多索"
+  },
+  {
+   "english": "Gaya",
+   "lat": 11.888175,
+   "lon": 3.446652,
+   "name": "加亞"
+  },
+  {
+   "english": "Diffa",
+   "lat": 13.317054,
+   "lon": 12.608884,
+   "name": "迪法"
+  },
+  {
+   "english": "Ayorou",
+   "lat": 14.7318,
+   "lon": 0.919468,
+   "name": "阿約魯"
+  },
+  {
+   "english": "Madaoua",
+   "lat": 14.076181,
+   "lon": 5.958592,
+   "name": "馬達瓦"
+  }
+ ],
+ "NG": [
+  {
+   "english": "Abuja",
+   "lat": 9.085279,
+   "lon": 7.531382,
+   "name": "阿布贾"
+  },
+  {
+   "english": "Lagos",
+   "lat": 6.445208,
+   "lon": 3.389585,
+   "name": "拉各斯"
+  },
+  {
+   "english": "Kano",
+   "lat": 12.001923,
+   "lon": 8.518092,
+   "name": "卡诺"
+  },
+  {
+   "english": "Ibadan",
+   "lat": 7.381972,
+   "lon": 3.928036,
+   "name": "伊巴丹"
+  },
+  {
+   "english": "Kaduna",
+   "lat": 10.521961,
+   "lon": 7.438055,
+   "name": "卡杜纳"
+  },
+  {
+   "english": "Benin City",
+   "lat": 6.342423,
+   "lon": 5.618062,
+   "name": "贝宁城"
+  },
+  {
+   "english": "Ikare",
+   "lat": 7.530431,
+   "lon": 5.76,
+   "name": "伊卡雷"
+  },
+  {
+   "english": "Port Harcourt",
+   "lat": 4.811948,
+   "lon": 7.008055,
+   "name": "哈科特港"
+  },
+  {
+   "english": "Ogbomosho",
+   "lat": 8.131952,
+   "lon": 4.238043,
+   "name": "奥博莫绍"
+  },
+  {
+   "english": "Aba",
+   "lat": 5.100398,
+   "lon": 7.34998,
+   "name": "阿巴"
+  },
+  {
+   "english": "Maiduguri",
+   "lat": 11.851906,
+   "lon": 13.158067,
+   "name": "迈杜古里"
+  },
+  {
+   "english": "Zaria",
+   "lat": 11.081927,
+   "lon": 7.708064,
+   "name": "扎里亚"
+  }
+ ],
+ "NI": [
+  {
+   "english": "Managua",
+   "lat": 12.154962,
+   "lon": -86.270438,
+   "name": "馬拿瓜"
+  },
+  {
+   "english": "León",
+   "lat": 12.435558,
+   "lon": -86.879436,
+   "name": "莱昂"
+  },
+  {
+   "english": "Chinandega",
+   "lat": 12.630378,
+   "lon": -87.130041,
+   "name": "奇南德加"
+  },
+  {
+   "english": "Masaya",
+   "lat": 11.969001,
+   "lon": -86.094999,
+   "name": "马萨亚"
+  },
+  {
+   "english": "Matagalpa",
+   "lat": 12.917079,
+   "lon": -85.916653,
+   "name": "馬塔加爾帕"
+  },
+  {
+   "english": "Estelí",
+   "lat": 13.089988,
+   "lon": -86.359985,
+   "name": "埃斯特利"
+  },
+  {
+   "english": "Granada‎",
+   "lat": 11.933728,
+   "lon": -85.949984,
+   "name": "格拉纳达"
+  },
+  {
+   "english": "Juigalpa",
+   "lat": 12.109996,
+   "lon": -85.379967,
+   "name": "惠加尔帕"
+  },
+  {
+   "english": "Jinotega",
+   "lat": 13.091004,
+   "lon": -86.000004,
+   "name": "希诺特加"
+  },
+  {
+   "english": "Bluefields",
+   "lat": 11.999977,
+   "lon": -83.764949,
+   "name": "布盧菲爾茲"
+  },
+  {
+   "english": "Bilwi",
+   "lat": 14.033341,
+   "lon": -83.383371,
+   "name": "卡贝萨斯港"
+  },
+  {
+   "english": "Ocotal",
+   "lat": 13.629996,
+   "lon": -86.472999,
+   "name": "奥科塔尔"
+  }
+ ],
+ "NL": [
+  {
+   "english": "Amsterdam",
+   "lat": 52.351915,
+   "lon": 4.914694,
+   "name": "阿姆斯特丹"
+  },
+  {
+   "english": "The Hague",
+   "lat": 52.080037,
+   "lon": 4.269961,
+   "name": "海牙"
+  },
+  {
+   "english": "Rotterdam",
+   "lat": 51.921915,
+   "lon": 4.478029,
+   "name": "鹿特丹"
+  },
+  {
+   "english": "Utrecht",
+   "lat": 52.100346,
+   "lon": 5.120039,
+   "name": "乌得勒支"
+  },
+  {
+   "english": "Eindhoven",
+   "lat": 51.429973,
+   "lon": 5.500015,
+   "name": "埃因霍温"
+  },
+  {
+   "english": "Haarlem",
+   "lat": 52.380432,
+   "lon": 4.629991,
+   "name": "哈勒姆"
+  },
+  {
+   "english": "Groningen",
+   "lat": 53.220407,
+   "lon": 6.580001,
+   "name": "格罗宁根"
+  },
+  {
+   "english": "Arnhem",
+   "lat": 51.987996,
+   "lon": 5.923,
+   "name": "阿纳姆"
+  },
+  {
+   "english": "'s-Hertogenbosch",
+   "lat": 51.683337,
+   "lon": 5.316661,
+   "name": "斯海尔托亨博斯"
+  },
+  {
+   "english": "Leeuwarden",
+   "lat": 53.250379,
+   "lon": 5.783357,
+   "name": "吕伐登"
+  },
+  {
+   "english": "Maastricht",
+   "lat": 50.852997,
+   "lon": 5.677003,
+   "name": "马斯特里赫特"
+  },
+  {
+   "english": "Zwolle",
+   "lat": 52.524,
+   "lon": 6.096997,
+   "name": "兹沃勒"
+  }
+ ],
+ "NO": [
+  {
+   "english": "Oslo",
+   "lat": 59.918636,
+   "lon": 10.748033,
+   "name": "奥斯陆"
+  },
+  {
+   "english": "Bergen",
+   "lat": 60.391002,
+   "lon": 5.324522,
+   "name": "卑尔根"
+  },
+  {
+   "english": "Stavanger",
+   "lat": 58.970004,
+   "lon": 5.680004,
+   "name": "斯塔万格"
+  },
+  {
+   "english": "Trondheim",
+   "lat": 63.416658,
+   "lon": 10.416666,
+   "name": "特隆赫姆"
+  },
+  {
+   "english": "Bærum",
+   "lat": 59.913486,
+   "lon": 11.347237,
+   "name": "贝鲁姆"
+  },
+  {
+   "english": "Drammen",
+   "lat": 59.757243,
+   "lon": 10.190737,
+   "name": "德拉门"
+  },
+  {
+   "english": "Skien",
+   "lat": 59.19999,
+   "lon": 9.600024,
+   "name": "希恩"
+  },
+  {
+   "english": "Kristiansand",
+   "lat": 58.166642,
+   "lon": 8.000018,
+   "name": "克里斯蒂安桑"
+  },
+  {
+   "english": "Tromsø",
+   "lat": 69.635076,
+   "lon": 18.992025,
+   "name": "特罗姆瑟"
+  },
+  {
+   "english": "Ålesund",
+   "lat": 62.545419,
+   "lon": 6.388023,
+   "name": "奥勒松"
+  },
+  {
+   "english": "Sandnes",
+   "lat": 58.845412,
+   "lon": 5.69003,
+   "name": "桑内斯"
+  },
+  {
+   "english": "Haugesund",
+   "lat": 59.411915,
+   "lon": 5.277497,
+   "name": "海于格松"
+  }
+ ],
+ "NP": [
+  {
+   "english": "Kathmandu",
+   "lat": 27.718638,
+   "lon": 85.314696,
+   "name": "加德满都"
+  },
+  {
+   "english": "Lalitpur",
+   "lat": 27.666618,
+   "lon": 85.333334,
+   "name": "勒利德布尔"
+  },
+  {
+   "english": "Hetauda",
+   "lat": 27.416684,
+   "lon": 85.033352,
+   "name": "黑道達"
+  },
+  {
+   "english": "Pokhara",
+   "lat": 28.263996,
+   "lon": 83.971999,
+   "name": "博克拉"
+  },
+  {
+   "english": "Biratnagar",
+   "lat": 26.483744,
+   "lon": 87.283344,
+   "name": "比拉德讷格尔"
+  },
+  {
+   "english": "Birganj",
+   "lat": 27.000405,
+   "lon": 84.866592,
+   "name": "比爾甘傑"
+  },
+  {
+   "english": "Dhangarhi",
+   "lat": 28.694997,
+   "lon": 80.593003,
+   "name": "丹加地"
+  },
+  {
+   "english": "Nepalganj",
+   "lat": 28.050341,
+   "lon": 81.616661,
+   "name": "尼泊尔根杰"
+  },
+  {
+   "english": "Bhairawa",
+   "lat": 27.533304,
+   "lon": 83.3833,
+   "name": "錫陀塔那迦"
+  },
+  {
+   "english": "Rajbiraj",
+   "lat": 26.533296,
+   "lon": 86.733298,
+   "name": "拉杰比拉杰"
+  },
+  {
+   "english": "Baglung",
+   "lat": 28.266696,
+   "lon": 83.583298,
+   "name": "巴格隆"
+  },
+  {
+   "english": "Dandeldhura",
+   "lat": 29.300004,
+   "lon": 80.600005,
+   "name": "丹德尔杜拉"
+  }
+ ],
+ "NZ": [
+  {
+   "english": "Wellington",
+   "lat": -41.299988,
+   "lon": 174.783266,
+   "name": "惠灵顿"
+  },
+  {
+   "english": "Auckland",
+   "lat": -36.848055,
+   "lon": 174.763027,
+   "name": "奥克兰都会区"
+  },
+  {
+   "english": "Manukau",
+   "lat": -36.99997,
+   "lon": 174.884971,
+   "name": "曼努考"
+  },
+  {
+   "english": "Christchurch",
+   "lat": -43.535022,
+   "lon": 172.630023,
+   "name": "克赖斯特彻奇"
+  },
+  {
+   "english": "Waitakere",
+   "lat": -36.852449,
+   "lon": 174.554279,
+   "name": "怀塔克雷"
+  },
+  {
+   "english": "North Shore",
+   "lat": -36.791269,
+   "lon": 174.775839,
+   "name": "北岸"
+  },
+  {
+   "english": "Hamilton",
+   "lat": -37.778269,
+   "lon": 175.289578,
+   "name": "哈密尔顿"
+  },
+  {
+   "english": "Tauranga",
+   "lat": -37.696416,
+   "lon": 176.153629,
+   "name": "陶朗加"
+  },
+  {
+   "english": "Dunedin",
+   "lat": -45.885423,
+   "lon": 170.491016,
+   "name": "达尼丁"
+  },
+  {
+   "english": "Lower Hutt",
+   "lat": -41.203745,
+   "lon": 174.912312,
+   "name": "下哈特"
+  },
+  {
+   "english": "Palmerston North",
+   "lat": -40.352691,
+   "lon": 175.607211,
+   "name": "北帕莫斯顿"
+  },
+  {
+   "english": "Hastings",
+   "lat": -39.638203,
+   "lon": 176.8368,
+   "name": "哈斯丁"
+  }
+ ],
+ "OM": [
+  {
+   "english": "Muscat",
+   "lat": 23.613325,
+   "lon": 58.593312,
+   "name": "马斯喀特"
+  },
+  {
+   "english": "Seeb",
+   "lat": 23.680246,
+   "lon": 58.182536,
+   "name": "锡卜"
+  },
+  {
+   "english": "Salalah",
+   "lat": 17.025458,
+   "lon": 54.085215,
+   "name": "塞拉莱"
+  },
+  {
+   "english": "Suhar",
+   "lat": 24.361973,
+   "lon": 56.734419,
+   "name": "苏哈尔"
+  },
+  {
+   "english": "Ibri",
+   "lat": 23.22539,
+   "lon": 56.516953,
+   "name": "伊比利"
+  },
+  {
+   "english": "Nizwa",
+   "lat": 22.92639,
+   "lon": 57.531413,
+   "name": "尼兹瓦"
+  },
+  {
+   "english": "Sur",
+   "lat": 22.575817,
+   "lon": 59.534805,
+   "name": "苏尔"
+  },
+  {
+   "english": "Alayat Samail",
+   "lat": 23.303189,
+   "lon": 57.978208,
+   "name": "阿拉亚特萨迈勒"
+  },
+  {
+   "english": "Hilf",
+   "lat": 20.656153,
+   "lon": 58.876762,
+   "name": "希尔夫"
+  },
+  {
+   "english": "Mirbat",
+   "lat": 16.992437,
+   "lon": 54.691793,
+   "name": "米尔巴特"
+  }
+ ],
+ "PA": [
+  {
+   "english": "Panama City",
+   "lat": 8.969963,
+   "lon": -79.534983,
+   "name": "巴拿马城"
+  },
+  {
+   "english": "Colón",
+   "lat": 9.365021,
+   "lon": -79.87498,
+   "name": "科隆"
+  },
+  {
+   "english": "David",
+   "lat": 8.433321,
+   "lon": -82.433325,
+   "name": "戴维"
+  },
+  {
+   "english": "Balboa",
+   "lat": 8.949982,
+   "lon": -79.566653,
+   "name": "巴爾博亞"
+  },
+  {
+   "english": "Santiago",
+   "lat": 8.10037,
+   "lon": -80.983336,
+   "name": "圣地亚哥-德贝拉瓜斯"
+  },
+  {
+   "english": "Chitré",
+   "lat": 7.970016,
+   "lon": -80.420037,
+   "name": "奇特雷"
+  },
+  {
+   "english": "Penonome",
+   "lat": 8.509983,
+   "lon": -80.359989,
+   "name": "佩诺诺梅"
+  },
+  {
+   "english": "Puerto Armuelles",
+   "lat": 8.280023,
+   "lon": -82.870017,
+   "name": "阿穆埃耶斯港"
+  },
+  {
+   "english": "Las Tablas",
+   "lat": 7.760391,
+   "lon": -80.28002,
+   "name": "拉斯塔布拉斯"
+  },
+  {
+   "english": "Bocas del Toro",
+   "lat": 9.33535,
+   "lon": -82.247471,
+   "name": "博卡斯德尔托罗"
+  },
+  {
+   "english": "Almirante",
+   "lat": 9.300012,
+   "lon": -82.399968,
+   "name": "阿爾米蘭特"
+  },
+  {
+   "english": "La Palma",
+   "lat": 8.398181,
+   "lon": -78.140228,
+   "name": "拉帕尔马"
+  }
+ ],
+ "PE": [
+  {
+   "english": "Lima",
+   "lat": -12.046067,
+   "lon": -77.052008,
+   "name": "利马"
+  },
+  {
+   "english": "Callao",
+   "lat": -12.070027,
+   "lon": -77.134967,
+   "name": "卡亚俄"
+  },
+  {
+   "english": "Arequipa",
+   "lat": -16.418048,
+   "lon": -71.531957,
+   "name": "阿雷基帕"
+  },
+  {
+   "english": "Trujillo",
+   "lat": -8.120035,
+   "lon": -79.019968,
+   "name": "特鲁希略"
+  },
+  {
+   "english": "Chiclayo",
+   "lat": -6.762909,
+   "lon": -79.836585,
+   "name": "奇克拉约"
+  },
+  {
+   "english": "Iquitos",
+   "lat": -3.750018,
+   "lon": -73.25001,
+   "name": "伊基托斯"
+  },
+  {
+   "english": "Huancayo",
+   "lat": -12.08,
+   "lon": -75.20002,
+   "name": "万卡约"
+  },
+  {
+   "english": "Piura",
+   "lat": -5.210032,
+   "lon": -80.629973,
+   "name": "皮乌拉"
+  },
+  {
+   "english": "Cusco",
+   "lat": -13.525029,
+   "lon": -71.972155,
+   "name": "库斯科"
+  },
+  {
+   "english": "Chimbote",
+   "lat": -9.070003,
+   "lon": -78.569995,
+   "name": "钦博特"
+  },
+  {
+   "english": "Pucallpa",
+   "lat": -8.368909,
+   "lon": -74.534996,
+   "name": "普兰尔帕"
+  },
+  {
+   "english": "Tacna",
+   "lat": -18.000001,
+   "lon": -70.250012,
+   "name": "塔克纳"
+  }
+ ],
+ "PF": [
+  {
+   "english": "Papeete",
+   "lat": -17.533363,
+   "lon": -149.566669,
+   "name": "帕皮提"
+  }
+ ],
+ "PG": [
+  {
+   "english": "Port Moresby",
+   "lat": -9.464708,
+   "lon": 147.192504,
+   "name": "莫尔兹比港"
+  },
+  {
+   "english": "Lae",
+   "lat": -6.732988,
+   "lon": 146.990035,
+   "name": "莱城"
+  },
+  {
+   "english": "Madang",
+   "lat": -5.224812,
+   "lon": 145.785251,
+   "name": "马当"
+  },
+  {
+   "english": "Mt.  Hagen",
+   "lat": -5.863222,
+   "lon": 144.21682,
+   "name": "芒特哈根"
+  },
+  {
+   "english": "Arawa",
+   "lat": -6.228,
+   "lon": 155.565991,
+   "name": "阿拉瓦"
+  },
+  {
+   "english": "Goroka",
+   "lat": -6.083312,
+   "lon": 145.385482,
+   "name": "戈罗卡"
+  },
+  {
+   "english": "Popondetta",
+   "lat": -8.769195,
+   "lon": 148.248408,
+   "name": "波蓬德塔"
+  },
+  {
+   "english": "Mendi",
+   "lat": -6.144394,
+   "lon": 143.645227,
+   "name": "门迪"
+  },
+  {
+   "english": "Wewak",
+   "lat": -3.553492,
+   "lon": 143.6367,
+   "name": "韦瓦克"
+  },
+  {
+   "english": "Kavieng",
+   "lat": -2.581284,
+   "lon": 150.812977,
+   "name": "卡维恩"
+  },
+  {
+   "english": "Kimbe",
+   "lat": -5.550003,
+   "lon": 150.143014,
+   "name": "金贝"
+  },
+  {
+   "english": "Daru",
+   "lat": -9.109152,
+   "lon": 143.233723,
+   "name": "達魯"
+  }
+ ],
+ "PH": [
+  {
+   "english": "Manila",
+   "lat": 14.606105,
+   "lon": 120.980271,
+   "name": "马尼拉"
+  },
+  {
+   "english": "Quezon City",
+   "lat": 14.650435,
+   "lon": 121.029966,
+   "name": "奎松"
+  },
+  {
+   "english": "Davao",
+   "lat": 7.111963,
+   "lon": 125.62805,
+   "name": "达沃"
+  },
+  {
+   "english": "Cagayan de Oro",
+   "lat": 8.45084,
+   "lon": 124.685299,
+   "name": "卡加延德奥罗"
+  },
+  {
+   "english": "General Santos",
+   "lat": 6.110827,
+   "lon": 125.174726,
+   "name": "三投斯将军"
+  },
+  {
+   "english": "Bacolod",
+   "lat": 10.631688,
+   "lon": 122.981682,
+   "name": "描戈律"
+  },
+  {
+   "english": "Cebu",
+   "lat": 10.321922,
+   "lon": 123.898129,
+   "name": "宿雾"
+  },
+  {
+   "english": "Zamboanga",
+   "lat": 6.921923,
+   "lon": 122.078085,
+   "name": "三宝颜"
+  },
+  {
+   "english": "Naga",
+   "lat": 13.619155,
+   "lon": 123.181359,
+   "name": "那牙"
+  },
+  {
+   "english": "Iligan",
+   "lat": 8.171244,
+   "lon": 124.215353,
+   "name": "伊利甘"
+  },
+  {
+   "english": "Baguio",
+   "lat": 16.429991,
+   "lon": 120.569943,
+   "name": "碧瑶"
+  },
+  {
+   "english": "Batangas",
+   "lat": 13.781677,
+   "lon": 121.021698,
+   "name": "八打雁"
+  }
+ ],
+ "PK": [
+  {
+   "english": "Islamabad",
+   "lat": 33.701942,
+   "lon": 73.164689,
+   "name": "伊斯兰堡"
+  },
+  {
+   "english": "Karachi",
+   "lat": 24.871938,
+   "lon": 66.988063,
+   "name": "卡拉奇"
+  },
+  {
+   "english": "Lahore",
+   "lat": 31.561917,
+   "lon": 74.348079,
+   "name": "拉合尔"
+  },
+  {
+   "english": "Faisalabad",
+   "lat": 31.411927,
+   "lon": 73.108051,
+   "name": "费萨拉巴德"
+  },
+  {
+   "english": "Saidu",
+   "lat": 34.750035,
+   "lon": 72.349992,
+   "name": "赛杜"
+  },
+  {
+   "english": "Rawalpindi",
+   "lat": 33.601922,
+   "lon": 73.038081,
+   "name": "拉瓦尔品第"
+  },
+  {
+   "english": "Multan",
+   "lat": 30.201923,
+   "lon": 71.453062,
+   "name": "木尔坦"
+  },
+  {
+   "english": "Gujranwala",
+   "lat": 32.162372,
+   "lon": 74.183076,
+   "name": "古吉兰瓦拉"
+  },
+  {
+   "english": "Hyderabad",
+   "lat": 25.381933,
+   "lon": 68.373043,
+   "name": "海得拉巴"
+  },
+  {
+   "english": "Peshawar",
+   "lat": 34.006962,
+   "lon": 71.533057,
+   "name": "白沙瓦"
+  },
+  {
+   "english": "Abbottabad",
+   "lat": 34.149503,
+   "lon": 73.199501,
+   "name": "阿伯塔巴德"
+  },
+  {
+   "english": "Quetta",
+   "lat": 30.221948,
+   "lon": 67.023048,
+   "name": "奎达"
+  }
+ ],
+ "PL": [
+  {
+   "english": "Warsaw",
+   "lat": 52.251947,
+   "lon": 20.998054,
+   "name": "华沙"
+  },
+  {
+   "english": "Katowice",
+   "lat": 50.260381,
+   "lon": 19.020017,
+   "name": "卡托维兹"
+  },
+  {
+   "english": "Łódź",
+   "lat": 51.776937,
+   "lon": 19.449414,
+   "name": "罗兹"
+  },
+  {
+   "english": "Kraków",
+   "lat": 50.061925,
+   "lon": 19.958066,
+   "name": "克拉科夫"
+  },
+  {
+   "english": "Gdańsk",
+   "lat": 54.359975,
+   "lon": 18.64004,
+   "name": "格但斯克"
+  },
+  {
+   "english": "Bytom",
+   "lat": 50.350039,
+   "lon": 18.909998,
+   "name": "比托姆"
+  },
+  {
+   "english": "Wrocław",
+   "lat": 51.110432,
+   "lon": 17.030009,
+   "name": "弗罗茨瓦夫"
+  },
+  {
+   "english": "Poznań",
+   "lat": 52.405753,
+   "lon": 16.89994,
+   "name": "波茲南"
+  },
+  {
+   "english": "Gliwice",
+   "lat": 50.330376,
+   "lon": 18.670013,
+   "name": "格利维采"
+  },
+  {
+   "english": "Szczecin",
+   "lat": 53.420394,
+   "lon": 14.530007,
+   "name": "什切青"
+  },
+  {
+   "english": "Bydgoszcz",
+   "lat": 53.120413,
+   "lon": 18.010001,
+   "name": "比得哥什"
+  },
+  {
+   "english": "Lublin",
+   "lat": 51.250398,
+   "lon": 22.57272,
+   "name": "卢布林"
+  }
+ ],
+ "PR": [
+  {
+   "english": "San Juan",
+   "lat": 18.440023,
+   "lon": -66.129979,
+   "name": "圣胡安"
+  },
+  {
+   "english": "Mayagüez",
+   "lat": 18.20151,
+   "lon": -67.139711,
+   "name": "马亚圭斯"
+  },
+  {
+   "english": "Ponce",
+   "lat": 18.000386,
+   "lon": -66.616642,
+   "name": "庞塞"
+  },
+  {
+   "english": "Arecibo",
+   "lat": 18.440023,
+   "lon": -66.729994,
+   "name": "阿雷西沃"
+  }
+ ],
+ "PS": [
+  {
+   "english": "Gaza City",
+   "lat": 31.529999,
+   "lon": 34.445019,
+   "name": "加薩"
+  },
+  {
+   "english": "Al Khalil",
+   "lat": 31.540593,
+   "lon": 35.095573,
+   "name": "希伯仑"
+  },
+  {
+   "english": "Nablus",
+   "lat": 32.221482,
+   "lon": 35.254427,
+   "name": "纳布卢斯"
+  },
+  {
+   "english": "Ramallah",
+   "lat": 31.902945,
+   "lon": 35.206209,
+   "name": "拉姆安拉"
+  }
+ ],
+ "PT": [
+  {
+   "english": "Lisbon",
+   "lat": 38.724669,
+   "lon": -9.146812,
+   "name": "里斯本"
+  },
+  {
+   "english": "Porto",
+   "lat": 41.151952,
+   "lon": -8.621947,
+   "name": "波尔图"
+  },
+  {
+   "english": "Braga",
+   "lat": 41.554995,
+   "lon": -8.421331,
+   "name": "布拉加"
+  },
+  {
+   "english": "Funchal",
+   "lat": 32.649983,
+   "lon": -16.88004,
+   "name": "丰沙尔"
+  },
+  {
+   "english": "Setúbal",
+   "lat": 38.52996,
+   "lon": -8.90001,
+   "name": "塞图巴尔"
+  },
+  {
+   "english": "Coimbra",
+   "lat": 40.200374,
+   "lon": -8.41668,
+   "name": "科英布拉"
+  },
+  {
+   "english": "Ponta Delgada",
+   "lat": 37.748302,
+   "lon": -25.666584,
+   "name": "蓬塔德尔加达"
+  },
+  {
+   "english": "Portimão",
+   "lat": 37.13374,
+   "lon": -8.533314,
+   "name": "波尔蒂芒"
+  },
+  {
+   "english": "Évora",
+   "lat": 38.559996,
+   "lon": -7.905996,
+   "name": "埃武拉"
+  },
+  {
+   "english": "Aveiro",
+   "lat": 40.641003,
+   "lon": -8.650998,
+   "name": "阿威罗"
+  },
+  {
+   "english": "Leiria",
+   "lat": 39.738996,
+   "lon": -8.804997,
+   "name": "莱里亚"
+  },
+  {
+   "english": "Faro",
+   "lat": 37.01708,
+   "lon": -7.933273,
+   "name": "法鲁"
+  }
+ ],
+ "PW": [
+  {
+   "english": "Melekeok",
+   "lat": 7.487396,
+   "lon": 134.626549,
+   "name": "梅莱凯奥克"
+  },
+  {
+   "english": "Koror",
+   "lat": 7.345226,
+   "lon": 134.469501,
+   "name": "科罗尔"
+  }
+ ],
+ "PY": [
+  {
+   "english": "Asunción",
+   "lat": -25.294457,
+   "lon": -57.643451,
+   "name": "亚松森"
+  },
+  {
+   "english": "San Lorenzo",
+   "lat": -25.340018,
+   "lon": -57.52004,
+   "name": "圣洛伦索"
+  },
+  {
+   "english": "Encarnación",
+   "lat": -27.347185,
+   "lon": -55.873919,
+   "name": "恩卡纳西翁"
+  },
+  {
+   "english": "Ciudad del Este",
+   "lat": -25.5167,
+   "lon": -54.616057,
+   "name": "东方"
+  },
+  {
+   "english": "Pedro Juan Caballero",
+   "lat": -22.544581,
+   "lon": -55.759992,
+   "name": "佩德罗胡安卡瓦列罗"
+  },
+  {
+   "english": "Coronel Oviedo",
+   "lat": -25.449985,
+   "lon": -56.439951,
+   "name": "奥维多上校镇"
+  },
+  {
+   "english": "Concepción",
+   "lat": -23.406389,
+   "lon": -57.434412,
+   "name": "康塞普西翁"
+  },
+  {
+   "english": "Villarrica",
+   "lat": -25.750019,
+   "lon": -56.43331,
+   "name": "比亚里卡"
+  },
+  {
+   "english": "Itá",
+   "lat": -25.50962,
+   "lon": -57.360024,
+   "name": "伊塔"
+  },
+  {
+   "english": "Ypacaraí",
+   "lat": -25.409988,
+   "lon": -57.279977,
+   "name": "伊帕卡赖"
+  },
+  {
+   "english": "Pilar",
+   "lat": -26.869485,
+   "lon": -58.299992,
+   "name": "皮拉尔"
+  },
+  {
+   "english": "Caacupé",
+   "lat": -25.387002,
+   "lon": -57.140001,
+   "name": "卡库佩"
+  }
+ ],
+ "QA": [
+  {
+   "english": "Doha",
+   "lat": 25.286556,
+   "lon": 51.532968,
+   "name": "多哈"
+  }
+ ],
+ "RE": [
+  {
+   "english": "St.-Denis",
+   "lat": -20.878895,
+   "lon": 55.448078,
+   "name": "圣但尼"
+  },
+  {
+   "english": "St.-Benoit",
+   "lat": -21.033511,
+   "lon": 55.712816,
+   "name": "圣伯努瓦"
+  }
+ ],
+ "RO": [
+  {
+   "english": "Bucharest",
+   "lat": 44.435318,
+   "lon": 26.098001,
+   "name": "布加勒斯特"
+  },
+  {
+   "english": "Iași",
+   "lat": 47.168347,
+   "lon": 27.574947,
+   "name": "雅西"
+  },
+  {
+   "english": "Cluj-Napoca",
+   "lat": 46.788422,
+   "lon": 23.598446,
+   "name": "克卢日-纳波卡"
+  },
+  {
+   "english": "Timișoara",
+   "lat": 45.758821,
+   "lon": 21.223448,
+   "name": "蒂米什瓦拉"
+  },
+  {
+   "english": "Galați",
+   "lat": 45.455893,
+   "lon": 28.045874,
+   "name": "加拉茨"
+  },
+  {
+   "english": "Brașov",
+   "lat": 45.647535,
+   "lon": 25.60716,
+   "name": "布拉索夫"
+  },
+  {
+   "english": "Craiova",
+   "lat": 44.326272,
+   "lon": 23.825874,
+   "name": "克拉约瓦"
+  },
+  {
+   "english": "Constanța",
+   "lat": 44.202662,
+   "lon": 28.609974,
+   "name": "康斯坦察"
+  },
+  {
+   "english": "Ploiești",
+   "lat": 44.946906,
+   "lon": 26.036488,
+   "name": "普洛耶什蒂"
+  },
+  {
+   "english": "Oradea",
+   "lat": 47.049982,
+   "lon": 21.919995,
+   "name": "奥拉迪亚"
+  },
+  {
+   "english": "Brăila",
+   "lat": 45.291996,
+   "lon": 27.969004,
+   "name": "布勒伊拉"
+  },
+  {
+   "english": "Bacău",
+   "lat": 46.578435,
+   "lon": 26.919638,
+   "name": "巴克乌"
+  }
+ ],
+ "RS": [
+  {
+   "english": "Belgrade",
+   "lat": 44.820591,
+   "lon": 20.466045,
+   "name": "贝尔格莱德"
+  },
+  {
+   "english": "Niš",
+   "lat": 43.330416,
+   "lon": 21.899996,
+   "name": "尼什"
+  },
+  {
+   "english": "Novi Sad",
+   "lat": 45.250376,
+   "lon": 19.849941,
+   "name": "诺维萨德"
+  },
+  {
+   "english": "Kragujevac",
+   "lat": 44.01996,
+   "lon": 20.920004,
+   "name": "克拉古耶瓦茨"
+  },
+  {
+   "english": "Čačak",
+   "lat": 43.889736,
+   "lon": 20.330118,
+   "name": "查查克"
+  },
+  {
+   "english": "Subotica",
+   "lat": 46.070016,
+   "lon": 19.680028,
+   "name": "苏博蒂察"
+  },
+  {
+   "english": "Zrenjanin",
+   "lat": 45.378637,
+   "lon": 20.399468,
+   "name": "兹雷尼亚宁"
+  }
+ ],
+ "RU": [
+  {
+   "english": "Moscow",
+   "lat": 55.75411,
+   "lon": 37.613577,
+   "name": "莫斯科"
+  },
+  {
+   "english": "St.  Petersburg",
+   "lat": 59.94096,
+   "lon": 30.314074,
+   "name": "圣彼得堡"
+  },
+  {
+   "english": "Novosibirsk",
+   "lat": 55.031906,
+   "lon": 82.958096,
+   "name": "新西伯利亚"
+  },
+  {
+   "english": "Yekaterinburg",
+   "lat": 56.851976,
+   "lon": 60.598014,
+   "name": "叶卡捷琳堡"
+  },
+  {
+   "english": "Nizhny Novgorod",
+   "lat": 56.334953,
+   "lon": 43.998149,
+   "name": "下诺夫哥罗德"
+  },
+  {
+   "english": "Samara",
+   "lat": 53.196953,
+   "lon": 50.149349,
+   "name": "萨马拉"
+  },
+  {
+   "english": "Omsk",
+   "lat": 54.991934,
+   "lon": 73.398008,
+   "name": "鄂木斯克"
+  },
+  {
+   "english": "Kazan",
+   "lat": 55.751888,
+   "lon": 49.124399,
+   "name": "喀山"
+  },
+  {
+   "english": "Chelyabinsk",
+   "lat": 55.156937,
+   "lon": 61.436722,
+   "name": "车里雅宾斯克"
+  },
+  {
+   "english": "Rostov",
+   "lat": 47.236594,
+   "lon": 39.71071,
+   "name": "顿河畔罗斯托夫"
+  },
+  {
+   "english": "Ufa",
+   "lat": 54.791921,
+   "lon": 56.038085,
+   "name": "乌法"
+  },
+  {
+   "english": "Perm",
+   "lat": 58.001906,
+   "lon": 56.248047,
+   "name": "彼尔姆"
+  }
+ ],
+ "RW": [
+  {
+   "english": "Kigali",
+   "lat": -1.951644,
+   "lon": 30.058586,
+   "name": "吉佳利"
+  },
+  {
+   "english": "Nyanza",
+   "lat": -2.349587,
+   "lon": 29.740035,
+   "name": "恩延扎"
+  },
+  {
+   "english": "Gitarama",
+   "lat": -2.069604,
+   "lon": 29.759982,
+   "name": "吉塔拉马"
+  },
+  {
+   "english": "Ruhengeri",
+   "lat": -1.499613,
+   "lon": 29.630015,
+   "name": "鲁亨盖里"
+  },
+  {
+   "english": "Gisenyi",
+   "lat": -1.684666,
+   "lon": 29.262906,
+   "name": "吉塞尼"
+  },
+  {
+   "english": "Butare",
+   "lat": -2.589624,
+   "lon": 29.730009,
+   "name": "布塔雷"
+  },
+  {
+   "english": "Byumba",
+   "lat": -1.579556,
+   "lon": 30.060015,
+   "name": "比温巴"
+  },
+  {
+   "english": "Kibuye",
+   "lat": -2.050002,
+   "lon": 29.35,
+   "name": "基布耶"
+  },
+  {
+   "english": "Kibungo",
+   "lat": -2.166696,
+   "lon": 30.533302,
+   "name": "基本古"
+  },
+  {
+   "english": "Cyangugu",
+   "lat": -2.479605,
+   "lon": 28.899983,
+   "name": "尚古古"
+  },
+  {
+   "english": "Gikongoro",
+   "lat": -2.483298,
+   "lon": 29.566702,
+   "name": "吉孔戈罗"
+  }
+ ],
+ "SA": [
+  {
+   "english": "Riyadh",
+   "lat": 24.642779,
+   "lon": 46.770796,
+   "name": "利雅德"
+  },
+  {
+   "english": "Jeddah",
+   "lat": 21.518835,
+   "lon": 39.217252,
+   "name": "吉达"
+  },
+  {
+   "english": "Dammam",
+   "lat": 26.430138,
+   "lon": 50.097725,
+   "name": "达曼"
+  },
+  {
+   "english": "Makkah",
+   "lat": 21.431967,
+   "lon": 39.818094,
+   "name": "麦加"
+  },
+  {
+   "english": "Medina",
+   "lat": 24.501935,
+   "lon": 39.578057,
+   "name": "麦地那"
+  },
+  {
+   "english": "At Taif",
+   "lat": 21.262228,
+   "lon": 40.382279,
+   "name": "塔伊夫"
+  },
+  {
+   "english": "Hofuf",
+   "lat": 25.348749,
+   "lon": 49.585593,
+   "name": "胡富夫"
+  },
+  {
+   "english": "Al Hillah",
+   "lat": 23.489456,
+   "lon": 46.75636,
+   "name": "希拉"
+  },
+  {
+   "english": "Tabuk",
+   "lat": 28.383835,
+   "lon": 36.554967,
+   "name": "塔布克"
+  },
+  {
+   "english": "Buraydah",
+   "lat": 26.366387,
+   "lon": 43.962836,
+   "name": "布赖代"
+  },
+  {
+   "english": "Hail",
+   "lat": 27.523577,
+   "lon": 41.70008,
+   "name": "哈伊勒"
+  },
+  {
+   "english": "Najran",
+   "lat": 17.50654,
+   "lon": 44.131559,
+   "name": "奈季兰"
+  }
+ ],
+ "SB": [
+  {
+   "english": "Honiara",
+   "lat": -9.437994,
+   "lon": 159.949766,
+   "name": "霍尼亚拉"
+  },
+  {
+   "english": "Gizo",
+   "lat": -8.099623,
+   "lon": 156.835016,
+   "name": "吉佐"
+  },
+  {
+   "english": "Lata",
+   "lat": -10.738018,
+   "lon": 165.856735,
+   "name": "拉塔"
+  }
+ ],
+ "SC": [
+  {
+   "english": "Victoria",
+   "lat": -4.616632,
+   "lon": 55.44999,
+   "name": "維多利亞"
+  }
+ ],
+ "SD": [
+  {
+   "english": "Khartoum",
+   "lat": 15.590024,
+   "lon": 32.532233,
+   "name": "喀土穆"
+  },
+  {
+   "english": "Omdurman",
+   "lat": 15.616681,
+   "lon": 32.480022,
+   "name": "恩图曼"
+  },
+  {
+   "english": "Port Sudan",
+   "lat": 19.615791,
+   "lon": 37.216426,
+   "name": "苏丹港"
+  },
+  {
+   "english": "Kassala",
+   "lat": 15.459972,
+   "lon": 36.390016,
+   "name": "卡薩拉"
+  },
+  {
+   "english": "Al-Ubayyid",
+   "lat": 13.18329,
+   "lon": 30.216698,
+   "name": "欧拜伊德"
+  },
+  {
+   "english": "Nyala",
+   "lat": 12.059973,
+   "lon": 24.889995,
+   "name": "尼亚拉"
+  },
+  {
+   "english": "Kosti",
+   "lat": 13.169983,
+   "lon": 32.660011,
+   "name": "科斯提"
+  },
+  {
+   "english": "Medani",
+   "lat": 14.39996,
+   "lon": 33.520011,
+   "name": "瓦德迈达尼"
+  },
+  {
+   "english": "El Fasher",
+   "lat": 13.629981,
+   "lon": 25.350018,
+   "name": "法希尔"
+  },
+  {
+   "english": "Gedaref",
+   "lat": 14.039982,
+   "lon": 35.38,
+   "name": "加达里夫"
+  },
+  {
+   "english": "Shendi",
+   "lat": 16.680492,
+   "lon": 33.420017,
+   "name": "沉迪"
+  },
+  {
+   "english": "Ad Damazīn",
+   "lat": 11.770404,
+   "lon": 34.349986,
+   "name": "達馬津"
+  }
+ ],
+ "SE": [
+  {
+   "english": "Stockholm",
+   "lat": 59.352706,
+   "lon": 18.095389,
+   "name": "斯德哥尔摩"
+  },
+  {
+   "english": "Göteborg",
+   "lat": 57.750001,
+   "lon": 12.000032,
+   "name": "哥德堡"
+  },
+  {
+   "english": "Malmö",
+   "lat": 55.583337,
+   "lon": 13.033302,
+   "name": "马尔默"
+  },
+  {
+   "english": "Uppsala",
+   "lat": 59.860053,
+   "lon": 17.639998,
+   "name": "乌普萨拉"
+  },
+  {
+   "english": "Västerås",
+   "lat": 59.630015,
+   "lon": 16.540013,
+   "name": "韦斯特罗斯"
+  },
+  {
+   "english": "Örebro",
+   "lat": 59.280347,
+   "lon": 15.219991,
+   "name": "厄勒布鲁"
+  },
+  {
+   "english": "Linköping",
+   "lat": 58.410012,
+   "lon": 15.62994,
+   "name": "林雪平"
+  },
+  {
+   "english": "Helsingborg",
+   "lat": 56.050492,
+   "lon": 12.700041,
+   "name": "赫尔辛堡"
+  },
+  {
+   "english": "Jönköping",
+   "lat": 57.771343,
+   "lon": 14.165016,
+   "name": "延雪平"
+  },
+  {
+   "english": "Norrköping",
+   "lat": 58.595427,
+   "lon": 16.178692,
+   "name": "北雪平"
+  },
+  {
+   "english": "Umeå",
+   "lat": 63.829992,
+   "lon": 20.239994,
+   "name": "于默奧"
+  },
+  {
+   "english": "Karlstad",
+   "lat": 59.367137,
+   "lon": 13.499941,
+   "name": "卡尔斯塔德"
+  }
+ ],
+ "SG": [
+  {
+   "english": "Singapore",
+   "lat": 1.294979,
+   "lon": 103.853875,
+   "name": "新加坡"
+  }
+ ],
+ "SI": [
+  {
+   "english": "Ljubljana",
+   "lat": 46.055288,
+   "lon": 14.514969,
+   "name": "卢布尔雅那"
+  },
+  {
+   "english": "Maribor",
+   "lat": 46.540478,
+   "lon": 15.650042,
+   "name": "马里博尔"
+  }
+ ],
+ "SJ": [
+  {
+   "english": "Longyearbyen",
+   "lat": 78.216684,
+   "lon": 15.549996,
+   "name": "朗伊尔城"
+  }
+ ],
+ "SK": [
+  {
+   "english": "Bratislava",
+   "lat": 48.150018,
+   "lon": 17.116981,
+   "name": "布拉迪斯拉发"
+  },
+  {
+   "english": "Košice",
+   "lat": 48.730448,
+   "lon": 21.25001,
+   "name": "科希策"
+  },
+  {
+   "english": "Prešov",
+   "lat": 48.999734,
+   "lon": 21.239365,
+   "name": "普雷绍夫"
+  },
+  {
+   "english": "Žilina",
+   "lat": 49.219824,
+   "lon": 18.749388,
+   "name": "日利纳"
+  },
+  {
+   "english": "Banská Bystrica",
+   "lat": 48.73329,
+   "lon": 19.149983,
+   "name": "班斯卡-比斯特里察"
+  },
+  {
+   "english": "Trnava",
+   "lat": 48.366594,
+   "lon": 17.6,
+   "name": "特尔纳瓦"
+  },
+  {
+   "english": "Zvolen",
+   "lat": 48.583739,
+   "lon": 19.13324,
+   "name": "兹沃伦"
+  }
+ ],
+ "SL": [
+  {
+   "english": "Freetown",
+   "lat": 8.471957,
+   "lon": -13.236162,
+   "name": "弗里敦"
+  },
+  {
+   "english": "Bo",
+   "lat": 7.970016,
+   "lon": -11.740018,
+   "name": "博城"
+  },
+  {
+   "english": "Kenema",
+   "lat": 7.880409,
+   "lon": -11.189974,
+   "name": "凯内马"
+  },
+  {
+   "english": "Makeni",
+   "lat": 8.880426,
+   "lon": -12.049973,
+   "name": "馬卡尼"
+  },
+  {
+   "english": "Koidu",
+   "lat": 8.440478,
+   "lon": -10.849994,
+   "name": "考度"
+  }
+ ],
+ "SM": [
+  {
+   "english": "San Marino",
+   "lat": 43.936096,
+   "lon": 12.44177,
+   "name": "圣马力诺"
+  }
+ ],
+ "SN": [
+  {
+   "english": "Dakar",
+   "lat": 14.717778,
+   "lon": -17.475076,
+   "name": "达喀尔"
+  },
+  {
+   "english": "Thiès",
+   "lat": 14.8104,
+   "lon": -16.930011,
+   "name": "捷斯"
+  },
+  {
+   "english": "Kaolack",
+   "lat": 14.149975,
+   "lon": -16.10001,
+   "name": "考拉克"
+  },
+  {
+   "english": "Ziguinchor",
+   "lat": 12.589993,
+   "lon": -16.289998,
+   "name": "济金绍尔"
+  },
+  {
+   "english": "Diourbel",
+   "lat": 14.660383,
+   "lon": -16.240001,
+   "name": "久尔贝勒"
+  },
+  {
+   "english": "Tambacounda",
+   "lat": 13.780359,
+   "lon": -13.680028,
+   "name": "坦巴昆達"
+  },
+  {
+   "english": "Louga",
+   "lat": 15.610377,
+   "lon": -16.250001,
+   "name": "盧加"
+  },
+  {
+   "english": "Kolda",
+   "lat": 12.910438,
+   "lon": -14.950028,
+   "name": "科尔达"
+  },
+  {
+   "english": "Fatick",
+   "lat": 14.344002,
+   "lon": -16.416,
+   "name": "法蒂克"
+  },
+  {
+   "english": "Kaédi",
+   "lat": 16.150008,
+   "lon": -13.499988,
+   "name": "卡埃迪"
+  },
+  {
+   "english": "Kédougou",
+   "lat": 12.560434,
+   "lon": -12.179991,
+   "name": "凱杜古"
+  }
+ ],
+ "SO": [
+  {
+   "english": "Mogadishu",
+   "lat": 2.068627,
+   "lon": 45.364732,
+   "name": "摩加迪休"
+  },
+  {
+   "english": "Kismaayo",
+   "lat": -0.356633,
+   "lon": 42.518324,
+   "name": "基斯马尤"
+  },
+  {
+   "english": "Jamaame",
+   "lat": 0.072178,
+   "lon": 42.750558,
+   "name": "贾米拉姆"
+  },
+  {
+   "english": "Baydhabo",
+   "lat": 3.119976,
+   "lon": 43.649987,
+   "name": "拜多亚"
+  },
+  {
+   "english": "Jawhar",
+   "lat": 2.767,
+   "lon": 45.516591,
+   "name": "喬哈爾"
+  },
+  {
+   "english": "Beledweyne",
+   "lat": 4.739981,
+   "lon": 45.200021,
+   "name": "貝萊德文"
+  },
+  {
+   "english": "Gaalkacyo",
+   "lat": 6.76996,
+   "lon": 47.430014,
+   "name": "加勒卡约"
+  },
+  {
+   "english": "Mandera",
+   "lat": 3.940443,
+   "lon": 41.860018,
+   "name": "曼德拉"
+  },
+  {
+   "english": "Boosaaso",
+   "lat": 11.280021,
+   "lon": 49.179985,
+   "name": "博萨索"
+  },
+  {
+   "english": "Luuq",
+   "lat": 3.800477,
+   "lon": 42.550002,
+   "name": "卢奇"
+  },
+  {
+   "english": "Buurhakaba",
+   "lat": 2.783718,
+   "lon": 44.083293,
+   "name": "布哈卡巴"
+  },
+  {
+   "english": "Eyl",
+   "lat": 7.983349,
+   "lon": 49.833278,
+   "name": "埃爾"
+  }
+ ],
+ "SR": [
+  {
+   "english": "Paramaribo",
+   "lat": 5.83503,
+   "lon": -55.167031,
+   "name": "帕拉马里博"
+  },
+  {
+   "english": "Cottica",
+   "lat": 3.850009,
+   "lon": -54.233289,
+   "name": "科蒂卡"
+  },
+  {
+   "english": "Nieuw Nickerie",
+   "lat": 5.950424,
+   "lon": -56.989995,
+   "name": "新尼克里"
+  },
+  {
+   "english": "Brokopondo",
+   "lat": 5.040376,
+   "lon": -55.020011,
+   "name": "布罗科蓬多"
+  },
+  {
+   "english": "Moengo",
+   "lat": 5.630004,
+   "lon": -54.409997,
+   "name": "蒙戈"
+  },
+  {
+   "english": "Nieuw Amsterdam",
+   "lat": 5.909987,
+   "lon": -55.070008,
+   "name": "新阿姆斯特丹"
+  },
+  {
+   "english": "Brownsweg",
+   "lat": 5.020015,
+   "lon": -55.169951,
+   "name": "布朗斯威格"
+  },
+  {
+   "english": "Groningen",
+   "lat": 5.796999,
+   "lon": -55.481004,
+   "name": "格罗宁根"
+  },
+  {
+   "english": "Onverwacht",
+   "lat": 5.599998,
+   "lon": -55.199997,
+   "name": "翁弗瓦赫特"
+  },
+  {
+   "english": "Totness",
+   "lat": 5.890427,
+   "lon": -56.319984,
+   "name": "托特内斯"
+  }
+ ],
+ "SS": [
+  {
+   "english": "Yei",
+   "lat": 4.090382,
+   "lon": 30.680029,
+   "name": "耶伊"
+  },
+  {
+   "english": "Malakal",
+   "lat": 9.536897,
+   "lon": 31.65599,
+   "name": "马拉卡尔"
+  },
+  {
+   "english": "Wau",
+   "lat": 7.699981,
+   "lon": 27.989961,
+   "name": "瓦乌"
+  },
+  {
+   "english": "Juba",
+   "lat": 4.829975,
+   "lon": 31.580026,
+   "name": "朱巴"
+  },
+  {
+   "english": "Gogrial",
+   "lat": 8.533729,
+   "lon": 28.116671,
+   "name": "戈格里亞勒"
+  },
+  {
+   "english": "Aweil",
+   "lat": 8.766557,
+   "lon": 27.400022,
+   "name": "阿維爾"
+  },
+  {
+   "english": "Yambio",
+   "lat": 4.570534,
+   "lon": 28.416343,
+   "name": "延比奥"
+  },
+  {
+   "english": "Rumbek",
+   "lat": 6.80001,
+   "lon": 29.683294,
+   "name": "倫貝克"
+  },
+  {
+   "english": "Bor",
+   "lat": 6.207204,
+   "lon": 31.559148,
+   "name": "波爾"
+  },
+  {
+   "english": "Maridi",
+   "lat": 4.915112,
+   "lon": 29.47695,
+   "name": "马里迪"
+  },
+  {
+   "english": "Bentiu",
+   "lat": 9.233333,
+   "lon": 29.833333,
+   "name": "班提烏"
+  },
+  {
+   "english": "Kapoeta",
+   "lat": 4.772123,
+   "lon": 33.590239,
+   "name": "卡波埃塔"
+  }
+ ],
+ "ST": [
+  {
+   "english": "São Tomé",
+   "lat": 0.333402,
+   "lon": 6.733325,
+   "name": "圣多美"
+  },
+  {
+   "english": "Santo António",
+   "lat": 1.645002,
+   "lon": 7.412005,
+   "name": "聖安東尼奧"
+  }
+ ],
+ "SV": [
+  {
+   "english": "San Salvador",
+   "lat": 13.711948,
+   "lon": -89.204987,
+   "name": "圣萨尔瓦多"
+  },
+  {
+   "english": "Santa Ana",
+   "lat": 13.99461,
+   "lon": -89.559764,
+   "name": "聖安娜"
+  },
+  {
+   "english": "San Miguel",
+   "lat": 13.483349,
+   "lon": -88.183336,
+   "name": "聖米格爾"
+  },
+  {
+   "english": "Sonsonate",
+   "lat": 13.719975,
+   "lon": -89.729986,
+   "name": "松索納特"
+  },
+  {
+   "english": "Nueva San Salvador",
+   "lat": 13.673997,
+   "lon": -89.289999,
+   "name": "聖特克拉"
+  },
+  {
+   "english": "Usulután",
+   "lat": 13.346001,
+   "lon": -88.432002,
+   "name": "烏蘇盧坦"
+  },
+  {
+   "english": "Cojutepeque",
+   "lat": 13.716702,
+   "lon": -88.933302,
+   "name": "科胡特佩克"
+  },
+  {
+   "english": "Zacatecoluca",
+   "lat": 13.508001,
+   "lon": -88.867998,
+   "name": "薩卡特科盧卡"
+  },
+  {
+   "english": "San Vicente",
+   "lat": 13.641003,
+   "lon": -88.785,
+   "name": "聖維森特"
+  },
+  {
+   "english": "Ahuachapán",
+   "lat": 13.919004,
+   "lon": -89.845002,
+   "name": "阿瓦查潘"
+  },
+  {
+   "english": "Chalatenango",
+   "lat": 14.072004,
+   "lon": -89.093997,
+   "name": "查拉特南戈"
+  },
+  {
+   "english": "Sensuntepeque",
+   "lat": 13.880043,
+   "lon": -88.630001,
+   "name": "森孫特佩克"
+  }
+ ],
+ "SY": [
+  {
+   "english": "Damascus",
+   "lat": 33.50198,
+   "lon": 36.29805,
+   "name": "大马士革"
+  },
+  {
+   "english": "Aleppo",
+   "lat": 36.231917,
+   "lon": 37.168074,
+   "name": "阿勒颇"
+  },
+  {
+   "english": "Homs",
+   "lat": 34.731905,
+   "lon": 36.718076,
+   "name": "霍姆斯"
+  },
+  {
+   "english": "Latakia",
+   "lat": 35.539987,
+   "lon": 35.779976,
+   "name": "拉塔基亚"
+  },
+  {
+   "english": "Douma",
+   "lat": 33.583336,
+   "lon": 36.39999,
+   "name": "杜马"
+  },
+  {
+   "english": "Hamah",
+   "lat": 35.150347,
+   "lon": 36.729996,
+   "name": "哈马"
+  },
+  {
+   "english": "Dayr az Zawr",
+   "lat": 35.330387,
+   "lon": 40.129995,
+   "name": "代尔祖尔"
+  },
+  {
+   "english": "Ar Raqqah",
+   "lat": 35.930377,
+   "lon": 39.019985,
+   "name": "拉卡"
+  },
+  {
+   "english": "Tartus",
+   "lat": 34.884635,
+   "lon": 35.886584,
+   "name": "塔尔图斯"
+  },
+  {
+   "english": "Dar'a",
+   "lat": 32.625,
+   "lon": 36.105004,
+   "name": "德拉"
+  },
+  {
+   "english": "Idlib",
+   "lat": 35.929705,
+   "lon": 36.631655,
+   "name": "伊德利卜"
+  },
+  {
+   "english": "Al Hasakah",
+   "lat": 36.483289,
+   "lon": 40.750009,
+   "name": "哈塞克"
+  }
+ ],
+ "SZ": [
+  {
+   "english": "Mbabane",
+   "lat": -26.316651,
+   "lon": 31.133335,
+   "name": "墨巴本"
+  },
+  {
+   "english": "Manzini",
+   "lat": -26.495001,
+   "lon": 31.388005,
+   "name": "曼齐尼"
+  },
+  {
+   "english": "Lobamba",
+   "lat": -26.466668,
+   "lon": 31.199997,
+   "name": "洛班巴"
+  },
+  {
+   "english": "Siteki",
+   "lat": -26.454996,
+   "lon": 31.951999,
+   "name": "锡泰基"
+  },
+  {
+   "english": "Piggs Peak",
+   "lat": -25.961004,
+   "lon": 31.247002,
+   "name": "皮格斯皮克"
+  },
+  {
+   "english": "Golela",
+   "lat": -27.296178,
+   "lon": 31.900006,
+   "name": "戈莱拉"
+  },
+  {
+   "english": "Hlatikulu",
+   "lat": -27,
+   "lon": 31.416697,
+   "name": "赫拉蒂库卢"
+  }
+ ],
+ "TC": [
+  {
+   "english": "Grand Turk",
+   "lat": 21.466427,
+   "lon": -71.135979,
+   "name": "科伯恩城"
+  }
+ ],
+ "TD": [
+  {
+   "english": "N'Djamena",
+   "lat": 12.115042,
+   "lon": 15.047203,
+   "name": "恩贾梅纳"
+  },
+  {
+   "english": "Bongor",
+   "lat": 10.285947,
+   "lon": 15.387164,
+   "name": "邦戈爾"
+  },
+  {
+   "english": "Sarh",
+   "lat": 9.14997,
+   "lon": 18.39003,
+   "name": "萨尔"
+  },
+  {
+   "english": "Abéché",
+   "lat": 13.839994,
+   "lon": 20.829984,
+   "name": "阿贝歇"
+  },
+  {
+   "english": "Moundou",
+   "lat": 8.549981,
+   "lon": 16.090015,
+   "name": "蒙杜"
+  },
+  {
+   "english": "Kelo",
+   "lat": 9.317066,
+   "lon": 15.800007,
+   "name": "凯洛"
+  },
+  {
+   "english": "Pala",
+   "lat": 9.350423,
+   "lon": 14.966621,
+   "name": "帕拉"
+  },
+  {
+   "english": "Am Timan",
+   "lat": 11.033292,
+   "lon": 20.283299,
+   "name": "安提曼"
+  },
+  {
+   "english": "Doba",
+   "lat": 8.65044,
+   "lon": 16.85002,
+   "name": "多巴"
+  },
+  {
+   "english": "Mongo",
+   "lat": 12.183738,
+   "lon": 18.699985,
+   "name": "蒙戈"
+  },
+  {
+   "english": "Ati",
+   "lat": 13.21706,
+   "lon": 18.333289,
+   "name": "阿提"
+  },
+  {
+   "english": "Laï",
+   "lat": 9.395001,
+   "lon": 16.305004,
+   "name": "拉伊"
+  }
+ ],
+ "TG": [
+  {
+   "english": "Lomé",
+   "lat": 6.133883,
+   "lon": 1.220811,
+   "name": "洛美"
+  },
+  {
+   "english": "Sokodé",
+   "lat": 8.990471,
+   "lon": 1.149997,
+   "name": "索科德"
+  },
+  {
+   "english": "Kpalimé",
+   "lat": 6.900392,
+   "lon": 0.630028,
+   "name": "帕利梅"
+  },
+  {
+   "english": "Atakpamé",
+   "lat": 7.530043,
+   "lon": 1.120024,
+   "name": "阿塔帕梅"
+  },
+  {
+   "english": "Bassar",
+   "lat": 9.261,
+   "lon": 0.789004,
+   "name": "巴萨"
+  },
+  {
+   "english": "Mango",
+   "lat": 10.35956,
+   "lon": 0.470813,
+   "name": "曼戈"
+  },
+  {
+   "english": "Sotouboua",
+   "lat": 8.557002,
+   "lon": 0.984997,
+   "name": "索圖布阿"
+  }
+ ],
+ "TH": [
+  {
+   "english": "Bangkok",
+   "lat": 13.751945,
+   "lon": 100.514699,
+   "name": "曼谷"
+  },
+  {
+   "english": "Chiang Mai",
+   "lat": 18.799975,
+   "lon": 98.980046,
+   "name": "清迈"
+  },
+  {
+   "english": "Phuket",
+   "lat": 7.876533,
+   "lon": 98.38153,
+   "name": "普吉"
+  },
+  {
+   "english": "Pattaya",
+   "lat": 12.92356,
+   "lon": 100.88246,
+   "name": "芭提雅"
+  },
+  {
+   "english": "Chiang Rai",
+   "lat": 19.911871,
+   "lon": 99.826454,
+   "name": "清莱"
+  },
+  {
+   "english": "Krabi",
+   "lat": 8.052003,
+   "lon": 98.911999,
+   "name": "甲米"
+  },
+  {
+   "english": "Hua Hin",
+   "lat": 12.56971,
+   "lon": 99.944328,
+   "name": "华欣"
+  },
+  {
+   "english": "Hat Yai",
+   "lat": 6.996432,
+   "lon": 100.471428,
+   "name": "合艾"
+  },
+  {
+   "english": "Ayutthaya",
+   "lat": 14.358799,
+   "lon": 100.568424,
+   "name": "大城"
+  },
+  {
+   "english": "Chon Buri",
+   "lat": 13.400408,
+   "lon": 100.999974,
+   "name": "春武里"
+  },
+  {
+   "english": "Samut Prakan",
+   "lat": 13.606907,
+   "lon": 100.611471,
+   "name": "北榄府"
+  },
+  {
+   "english": "Nakhon Ratchasima",
+   "lat": 15.000026,
+   "lon": 102.100011,
+   "name": "那空叻差是玛"
+  },
+  {
+   "english": "Ubon Ratchathani",
+   "lat": 15.249959,
+   "lon": 104.830025,
+   "name": "乌汶叻差他尼"
+  },
+  {
+   "english": "Nonthaburi",
+   "lat": 13.833689,
+   "lon": 100.483313,
+   "name": "暖武里"
+  },
+  {
+   "english": "Khon Kaen",
+   "lat": 16.420043,
+   "lon": 102.830044,
+   "name": "孔敬"
+  },
+  {
+   "english": "Udon Thani",
+   "lat": 17.404763,
+   "lon": 102.789323,
+   "name": "乌隆他尼"
+  },
+  {
+   "english": "Nakhon Si Thammarat",
+   "lat": 8.39999,
+   "lon": 99.970011,
+   "name": "那空是贪玛叻"
+  },
+  {
+   "english": "Lampang",
+   "lat": 18.291557,
+   "lon": 99.481256,
+   "name": "南邦"
+  },
+  {
+   "english": "Si Racha",
+   "lat": 13.159028,
+   "lon": 100.928661,
+   "name": "是拉差"
+  },
+  {
+   "english": "Phitsanulok",
+   "lat": 16.828313,
+   "lon": 100.272887,
+   "name": "彭世洛"
+  },
+  {
+   "english": "Surat Thani",
+   "lat": 9.150099,
+   "lon": 99.340127,
+   "name": "素叻他尼"
+  },
+  {
+   "english": "Pathum Thani",
+   "lat": 14.017115,
+   "lon": 100.533336,
+   "name": "巴吞他尼"
+  },
+  {
+   "english": "Pattani",
+   "lat": 6.864003,
+   "lon": 101.250001,
+   "name": "北大年"
+  },
+  {
+   "english": "Yala",
+   "lat": 6.55049,
+   "lon": 101.285073,
+   "name": "亚拉"
+  },
+  {
+   "english": "Trang",
+   "lat": 7.5634,
+   "lon": 99.608018,
+   "name": "董里"
+  },
+  {
+   "english": "Nakhon Pathom",
+   "lat": 13.817997,
+   "lon": 100.063999,
+   "name": "佛统"
+  },
+  {
+   "english": "Nakhon Sawan",
+   "lat": 15.700035,
+   "lon": 100.070005,
+   "name": "那空沙旺"
+  },
+  {
+   "english": "Ratchaburi",
+   "lat": 13.541898,
+   "lon": 99.821545,
+   "name": "叻武里"
+  },
+  {
+   "english": "Nong Khai",
+   "lat": 17.873262,
+   "lon": 102.747878,
+   "name": "廊开"
+  },
+  {
+   "english": "Chanthaburi",
+   "lat": 12.613273,
+   "lon": 102.097892,
+   "name": "庄他武里"
+  },
+  {
+   "english": "Phetchaburi",
+   "lat": 13.113294,
+   "lon": 99.941176,
+   "name": "佛丕"
+  },
+  {
+   "english": "Chumphon",
+   "lat": 10.512677,
+   "lon": 99.187217,
+   "name": "春蓬"
+  },
+  {
+   "english": "Nan",
+   "lat": 18.786849,
+   "lon": 100.771461,
+   "name": "楠府"
+  },
+  {
+   "english": "Prachin Buri",
+   "lat": 14.057216,
+   "lon": 101.376799,
+   "name": "巴真武里"
+  },
+  {
+   "english": "Uttaradit",
+   "lat": 17.631623,
+   "lon": 100.097187,
+   "name": "程逸"
+  },
+  {
+   "english": "Sakhon Nakhon",
+   "lat": 17.167904,
+   "lon": 104.147896,
+   "name": "色軍"
+  },
+  {
+   "english": "Saraburi",
+   "lat": 14.530365,
+   "lon": 100.879982,
+   "name": "沙拉武里"
+  },
+  {
+   "english": "Narathiwat",
+   "lat": 6.431841,
+   "lon": 101.821423,
+   "name": "那拉提瓦"
+  },
+  {
+   "english": "Kanchanaburi",
+   "lat": 14.017425,
+   "lon": 99.522028,
+   "name": "北碧府"
+  },
+  {
+   "english": "Samut Sakhon",
+   "lat": 13.536,
+   "lon": 100.274005,
+   "name": "龙仔厝"
+  },
+  {
+   "english": "Surin",
+   "lat": 14.886829,
+   "lon": 103.49145,
+   "name": "素林"
+  },
+  {
+   "english": "Kamphaeng Phet",
+   "lat": 16.472997,
+   "lon": 99.529003,
+   "name": "甘烹碧"
+  },
+  {
+   "english": "Chaiyaphum",
+   "lat": 15.804008,
+   "lon": 102.038619,
+   "name": "猜也蓬"
+  },
+  {
+   "english": "Lop Buri",
+   "lat": 14.804018,
+   "lon": 100.618602,
+   "name": "華富里"
+  },
+  {
+   "english": "Nakhon Phanom",
+   "lat": 17.39448,
+   "lon": 104.76946,
+   "name": "那空拍儂"
+  },
+  {
+   "english": "Kalasin",
+   "lat": 16.427997,
+   "lon": 103.509001,
+   "name": "加拉信"
+  },
+  {
+   "english": "Supham Buri",
+   "lat": 14.471001,
+   "lon": 100.128997,
+   "name": "素攀布里"
+  },
+  {
+   "english": "Maha Sarakham",
+   "lat": 16.183998,
+   "lon": 103.298005,
+   "name": "馬哈沙拉堪"
+  },
+  {
+   "english": "Phetchabun",
+   "lat": 16.418997,
+   "lon": 101.159002,
+   "name": "碧差汶"
+  },
+  {
+   "english": "Chachoengsao",
+   "lat": 13.679001,
+   "lon": 101.076004,
+   "name": "差春骚"
+  },
+  {
+   "english": "Songkhla",
+   "lat": 7.209959,
+   "lon": 100.560001,
+   "name": "宋卡"
+  },
+  {
+   "english": "Buriram",
+   "lat": 15.00044,
+   "lon": 103.116641,
+   "name": "武里南"
+  },
+  {
+   "english": "Mae Sot",
+   "lat": 16.716175,
+   "lon": 98.570769,
+   "name": "湄索"
+  },
+  {
+   "english": "Sisaket",
+   "lat": 15.120252,
+   "lon": 104.329849,
+   "name": "西萨菊"
+  },
+  {
+   "english": "Phatthalung",
+   "lat": 7.614999,
+   "lon": 100.081,
+   "name": "博他仑"
+  },
+  {
+   "english": "Roi Et",
+   "lat": 16.050996,
+   "lon": 103.654999,
+   "name": "黎逸"
+  },
+  {
+   "english": "Phrae",
+   "lat": 18.153296,
+   "lon": 100.16292,
+   "name": "帕府"
+  },
+  {
+   "english": "Rayong",
+   "lat": 12.671848,
+   "lon": 101.281456,
+   "name": "羅勇"
+  },
+  {
+   "english": "Phichit",
+   "lat": 16.439004,
+   "lon": 100.349002,
+   "name": "披集"
+  },
+  {
+   "english": "Loei",
+   "lat": 17.49189,
+   "lon": 101.731506,
+   "name": "黎府"
+  },
+  {
+   "english": "Samut Songkhram",
+   "lat": 13.412997,
+   "lon": 100.000999,
+   "name": "沙没颂堪"
+  },
+  {
+   "english": "Satun",
+   "lat": 6.616701,
+   "lon": 100.066699,
+   "name": "沙敦"
+  },
+  {
+   "english": "Prachuap Khiri Khan",
+   "lat": 11.802996,
+   "lon": 99.800002,
+   "name": "班武里"
+  },
+  {
+   "english": "Tak",
+   "lat": 16.884743,
+   "lon": 99.129339,
+   "name": "来兴镇"
+  },
+  {
+   "english": "Thung Song",
+   "lat": 8.153958,
+   "lon": 99.728631,
+   "name": "童颂"
+  },
+  {
+   "english": "Ranong",
+   "lat": 9.962001,
+   "lon": 98.638003,
+   "name": "拉廊"
+  },
+  {
+   "english": "Aranyaprathet",
+   "lat": 13.682355,
+   "lon": 102.496937,
+   "name": "亞蘭"
+  },
+  {
+   "english": "Uthai Thani",
+   "lat": 15.381863,
+   "lon": 100.026442,
+   "name": "烏泰他尼"
+  },
+  {
+   "english": "Yasothon",
+   "lat": 15.787998,
+   "lon": 104.150998,
+   "name": "益梭通"
+  },
+  {
+   "english": "Trat",
+   "lat": 12.237003,
+   "lon": 102.509002,
+   "name": "達叻"
+  },
+  {
+   "english": "Nakhon Nayok",
+   "lat": 14.200002,
+   "lon": 101.215999,
+   "name": "那空那育"
+  },
+  {
+   "english": "Phayao",
+   "lat": 19.170702,
+   "lon": 99.90831,
+   "name": "帕夭"
+  },
+  {
+   "english": "Sing Buri",
+   "lat": 14.886999,
+   "lon": 100.401004,
+   "name": "信武里"
+  },
+  {
+   "english": "Bua Yai",
+   "lat": 15.584022,
+   "lon": 102.418596,
+   "name": "波艾县"
+  },
+  {
+   "english": "Chainat",
+   "lat": 15.179004,
+   "lon": 100.126,
+   "name": "猜納特"
+  },
+  {
+   "english": "Lamphun",
+   "lat": 18.503001,
+   "lon": 99.073999,
+   "name": "南奔"
+  },
+  {
+   "english": "Ang Thong",
+   "lat": 14.583303,
+   "lon": 100.45,
+   "name": "红统"
+  },
+  {
+   "english": "Sukhothai",
+   "lat": 17.011867,
+   "lon": 99.751523,
+   "name": "素可泰"
+  },
+  {
+   "english": "Phangnga",
+   "lat": 8.451,
+   "lon": 98.533999,
+   "name": "攀牙"
+  },
+  {
+   "english": "Mae Hong Son",
+   "lat": 19.301004,
+   "lon": 97.968997,
+   "name": "湄宏順"
+  }
+ ],
+ "TJ": [
+  {
+   "english": "Dushanbe",
+   "lat": 38.560035,
+   "lon": 68.773879,
+   "name": "杜尚别"
+  },
+  {
+   "english": "Khujand",
+   "lat": 40.289981,
+   "lon": 69.619926,
+   "name": "苦盏"
+  },
+  {
+   "english": "Qurghonteppa",
+   "lat": 37.837315,
+   "lon": 68.771347,
+   "name": "库尔干秋别"
+  },
+  {
+   "english": "Konibodom",
+   "lat": 40.292152,
+   "lon": 70.427164,
+   "name": "科尼博多姆"
+  },
+  {
+   "english": "Uroteppa",
+   "lat": 39.921916,
+   "lon": 69.001462,
+   "name": "伊斯塔拉夫尚"
+  },
+  {
+   "english": "Kulob",
+   "lat": 37.92116,
+   "lon": 69.77573,
+   "name": "库洛布"
+  },
+  {
+   "english": "Khorugh",
+   "lat": 37.487517,
+   "lon": 71.54756,
+   "name": "霍罗格"
+  },
+  {
+   "english": "Leninobod",
+   "lat": 39.750003,
+   "lon": 69.000004,
+   "name": "索格特州"
+  },
+  {
+   "english": "Kuybyshevskiy",
+   "lat": 37.979399,
+   "lon": 68.688975,
+   "name": "古比雪夫斯基"
+  }
+ ],
+ "TL": [
+  {
+   "english": "Dili",
+   "lat": -8.559388,
+   "lon": 125.579456,
+   "name": "帝力"
+  }
+ ],
+ "TM": [
+  {
+   "english": "Ashgabat",
+   "lat": 37.949995,
+   "lon": 58.383299,
+   "name": "阿什哈巴德"
+  },
+  {
+   "english": "Türkmenabat",
+   "lat": 39.110002,
+   "lon": 63.580036,
+   "name": "土库曼纳巴德"
+  },
+  {
+   "english": "Daşoguz",
+   "lat": 41.83999,
+   "lon": 59.96496,
+   "name": "达沙古兹"
+  },
+  {
+   "english": "Mary",
+   "lat": 37.600016,
+   "lon": 61.833321,
+   "name": "马雷"
+  },
+  {
+   "english": "Balkanabat",
+   "lat": 39.51238,
+   "lon": 54.36494,
+   "name": "巴尔坎纳巴德"
+  },
+  {
+   "english": "Türkmenbaşy",
+   "lat": 40.023047,
+   "lon": 52.969676,
+   "name": "土库曼巴希"
+  },
+  {
+   "english": "Tejen",
+   "lat": 37.378609,
+   "lon": 60.496038,
+   "name": "捷詹"
+  },
+  {
+   "english": "Serdar",
+   "lat": 38.97554,
+   "lon": 56.277795,
+   "name": "克孜勒阿尔瓦特"
+  },
+  {
+   "english": "Buzmeyin",
+   "lat": 38.051668,
+   "lon": 58.210028,
+   "name": "阿巴丹"
+  },
+  {
+   "english": "Kaka",
+   "lat": 37.350342,
+   "lon": 59.600021,
+   "name": "卡赫卡"
+  },
+  {
+   "english": "Atamyrat",
+   "lat": 37.824809,
+   "lon": 65.199731,
+   "name": "阿塔穆拉特"
+  },
+  {
+   "english": "Koneurgench",
+   "lat": 42.316654,
+   "lon": 59.166662,
+   "name": "库尼亚乌尔根奇"
+  }
+ ],
+ "TN": [
+  {
+   "english": "Tunis",
+   "lat": 36.802778,
+   "lon": 10.179678,
+   "name": "突尼斯"
+  },
+  {
+   "english": "Sfax",
+   "lat": 34.750035,
+   "lon": 10.720007,
+   "name": "斯法克斯"
+  },
+  {
+   "english": "Sousse",
+   "lat": 35.829995,
+   "lon": 10.625026,
+   "name": "苏塞"
+  },
+  {
+   "english": "Gabès",
+   "lat": 33.900423,
+   "lon": 10.099993,
+   "name": "加贝斯"
+  },
+  {
+   "english": "Zarzis",
+   "lat": 33.510395,
+   "lon": 11.099984,
+   "name": "傑爾吉斯"
+  },
+  {
+   "english": "Qairouan",
+   "lat": 35.680392,
+   "lon": 10.099993,
+   "name": "凯鲁万"
+  },
+  {
+   "english": "Bizerte",
+   "lat": 37.290423,
+   "lon": 9.854995,
+   "name": "比塞大"
+  },
+  {
+   "english": "Gafsa",
+   "lat": 34.420443,
+   "lon": 8.780022,
+   "name": "加夫萨"
+  },
+  {
+   "english": "Nabeul",
+   "lat": 36.460344,
+   "lon": 10.730032,
+   "name": "纳布勒"
+  },
+  {
+   "english": "L'Ariana",
+   "lat": 36.866673,
+   "lon": 10.199998,
+   "name": "艾尔亚奈"
+  },
+  {
+   "english": "Qasserine",
+   "lat": 35.180397,
+   "lon": 8.829993,
+   "name": "卡塞林"
+  },
+  {
+   "english": "Kasserine",
+   "lat": 35.216703,
+   "lon": 8.716699,
+   "name": "卡塞林"
+  }
+ ],
+ "TO": [
+  {
+   "english": "Nuku'alofa",
+   "lat": -21.138512,
+   "lon": -175.220565,
+   "name": "努库阿洛法"
+  },
+  {
+   "english": "Neiafu",
+   "lat": -18.649574,
+   "lon": -173.983293,
+   "name": "内亚富"
+  }
+ ],
+ "TR": [
+  {
+   "english": "Ankara",
+   "lat": 39.929184,
+   "lon": 32.862446,
+   "name": "安卡拉"
+  },
+  {
+   "english": "Istanbul",
+   "lat": 41.106942,
+   "lon": 29.008056,
+   "name": "伊斯坦布尔"
+  },
+  {
+   "english": "İzmir",
+   "lat": 38.438096,
+   "lon": 27.149848,
+   "name": "伊兹密尔"
+  },
+  {
+   "english": "Bursa",
+   "lat": 40.201933,
+   "lon": 29.068052,
+   "name": "布尔萨"
+  },
+  {
+   "english": "Adana",
+   "lat": 36.996935,
+   "lon": 35.318058,
+   "name": "阿达纳"
+  },
+  {
+   "english": "Gaziantep",
+   "lat": 37.07693,
+   "lon": 37.383048,
+   "name": "加济安泰普"
+  },
+  {
+   "english": "Konya",
+   "lat": 37.876958,
+   "lon": 32.473064,
+   "name": "科尼亚"
+  },
+  {
+   "english": "Tarsus",
+   "lat": 36.920394,
+   "lon": 34.879979,
+   "name": "塔尔苏斯"
+  },
+  {
+   "english": "Antalya",
+   "lat": 36.891928,
+   "lon": 30.69803,
+   "name": "安塔利亚"
+  },
+  {
+   "english": "Trabzon",
+   "lat": 40.979991,
+   "lon": 39.719994,
+   "name": "特拉布宗"
+  },
+  {
+   "english": "Diyarbakır",
+   "lat": 37.920436,
+   "lon": 40.23004,
+   "name": "迪亚巴克尔"
+  },
+  {
+   "english": "Icel",
+   "lat": 36.799988,
+   "lon": 34.619995,
+   "name": "梅尔辛"
+  }
+ ],
+ "TT": [
+  {
+   "english": "Port-of-Spain",
+   "lat": 10.651997,
+   "lon": -61.517031,
+   "name": "西班牙港"
+  },
+  {
+   "english": "San Fernando",
+   "lat": 10.280462,
+   "lon": -61.459377,
+   "name": "圣费尔南多"
+  }
+ ],
+ "TV": [
+  {
+   "english": "Funafuti",
+   "lat": -8.516652,
+   "lon": 179.216647,
+   "name": "富纳富提"
+  }
+ ],
+ "TW": [
+  {
+   "english": "Taipei",
+   "lat": 25.035833,
+   "lon": 121.568333,
+   "name": "台北"
+  },
+  {
+   "english": "New Taipei",
+   "lat": 25.012778,
+   "lon": 121.465,
+   "name": "新北"
+  },
+  {
+   "english": "Kaohsiung",
+   "lat": 22.633307,
+   "lon": 120.266602,
+   "name": "高雄"
+  },
+  {
+   "english": "Taichung",
+   "lat": 24.152078,
+   "lon": 120.681667,
+   "name": "台中"
+  },
+  {
+   "english": "Tainan",
+   "lat": 23.000003,
+   "lon": 120.200043,
+   "name": "台南"
+  },
+  {
+   "english": "Zhongli",
+   "lat": 24.965025,
+   "lon": 121.216777,
+   "name": "中坜区"
+  },
+  {
+   "english": "Changhua",
+   "lat": 24.0734,
+   "lon": 120.513409,
+   "name": "彰化"
+  },
+  {
+   "english": "Hsinchu",
+   "lat": 24.816791,
+   "lon": 120.97674,
+   "name": "新竹"
+  },
+  {
+   "english": "Pingtung",
+   "lat": 22.681702,
+   "lon": 120.481679,
+   "name": "屏东"
+  },
+  {
+   "english": "Taoyuan",
+   "lat": 24.988889,
+   "lon": 121.311111,
+   "name": "桃园区"
+  },
+  {
+   "english": "Keelung",
+   "lat": 25.133258,
+   "lon": 121.733282,
+   "name": "基隆"
+  },
+  {
+   "english": "Chiayi",
+   "lat": 23.475452,
+   "lon": 120.435067,
+   "name": "嘉义"
+  }
+ ],
+ "TZ": [
+  {
+   "english": "Dar es Salaam",
+   "lat": -6.798067,
+   "lon": 39.266396,
+   "name": "三蘭港"
+  },
+  {
+   "english": "Moshi",
+   "lat": -3.339604,
+   "lon": 37.339984,
+   "name": "莫希"
+  },
+  {
+   "english": "Mwanza",
+   "lat": -2.520015,
+   "lon": 32.930021,
+   "name": "姆万扎"
+  },
+  {
+   "english": "Zanzibar",
+   "lat": -6.16,
+   "lon": 39.200026,
+   "name": "桑给巴尔"
+  },
+  {
+   "english": "Arusha",
+   "lat": -3.360016,
+   "lon": 36.669999,
+   "name": "阿鲁沙"
+  },
+  {
+   "english": "Mbeya",
+   "lat": -8.890014,
+   "lon": 33.430042,
+   "name": "姆贝亚"
+  },
+  {
+   "english": "Morogoro",
+   "lat": -6.820011,
+   "lon": 37.660016,
+   "name": "莫罗戈罗"
+  },
+  {
+   "english": "Tanga",
+   "lat": -5.070041,
+   "lon": 39.090007,
+   "name": "坦噶"
+  },
+  {
+   "english": "Dodoma",
+   "lat": -6.183306,
+   "lon": 35.750004,
+   "name": "多多马"
+  },
+  {
+   "english": "Kigoma",
+   "lat": -4.879613,
+   "lon": 29.610017,
+   "name": "基戈马"
+  },
+  {
+   "english": "Tabora",
+   "lat": -5.020018,
+   "lon": 32.800003,
+   "name": "塔波拉"
+  },
+  {
+   "english": "Musoma",
+   "lat": -1.489587,
+   "lon": 33.799993,
+   "name": "穆索马"
+  }
+ ],
+ "UA": [
+  {
+   "english": "Kyiv",
+   "lat": 50.435313,
+   "lon": 30.514682,
+   "name": "基辅"
+  },
+  {
+   "english": "Kharkiv",
+   "lat": 50.001929,
+   "lon": 36.248079,
+   "name": "哈尔科夫"
+  },
+  {
+   "english": "Dnipro",
+   "lat": 48.481918,
+   "lon": 34.998078,
+   "name": "第聂伯罗"
+  },
+  {
+   "english": "Odessa",
+   "lat": 46.491962,
+   "lon": 30.708055,
+   "name": "敖德萨"
+  },
+  {
+   "english": "Donetsk",
+   "lat": 48.001948,
+   "lon": 37.828034,
+   "name": "顿涅茨克"
+  },
+  {
+   "english": "Lviv",
+   "lat": 49.83498,
+   "lon": 24.029996,
+   "name": "利沃夫"
+  },
+  {
+   "english": "Zaporizhzhya",
+   "lat": 47.859243,
+   "lon": 35.174863,
+   "name": "扎波罗热"
+  },
+  {
+   "english": "Kryvyy Rih",
+   "lat": 47.928326,
+   "lon": 33.344983,
+   "name": "克里沃罗格"
+  },
+  {
+   "english": "Mykolayiv",
+   "lat": 46.967739,
+   "lon": 31.984342,
+   "name": "尼古拉耶夫"
+  },
+  {
+   "english": "Mariupol",
+   "lat": 47.096181,
+   "lon": 37.556198,
+   "name": "马里乌波尔"
+  },
+  {
+   "english": "Luhansk",
+   "lat": 48.56976,
+   "lon": 39.334384,
+   "name": "卢甘斯克"
+  },
+  {
+   "english": "Khmelnytskyy",
+   "lat": 49.424928,
+   "lon": 27.001545,
+   "name": "赫梅利尼茨基"
+  }
+ ],
+ "UG": [
+  {
+   "english": "Kampala",
+   "lat": 0.318605,
+   "lon": 32.581378,
+   "name": "坎帕拉"
+  },
+  {
+   "english": "Mbale",
+   "lat": 1.09041,
+   "lon": 34.169997,
+   "name": "姆巴莱"
+  },
+  {
+   "english": "Jinja",
+   "lat": 0.440424,
+   "lon": 33.199927,
+   "name": "金贾"
+  },
+  {
+   "english": "Arua",
+   "lat": 3.02037,
+   "lon": 30.900015,
+   "name": "阿鲁阿"
+  },
+  {
+   "english": "Entebbe",
+   "lat": 0.060396,
+   "lon": 32.460024,
+   "name": "恩德培"
+  },
+  {
+   "english": "Tororo",
+   "lat": 0.710382,
+   "lon": 34.169997,
+   "name": "托罗罗"
+  },
+  {
+   "english": "Gulu",
+   "lat": 2.779997,
+   "lon": 32.280035,
+   "name": "古盧"
+  },
+  {
+   "english": "Lira",
+   "lat": 2.26039,
+   "lon": 32.890023,
+   "name": "里拉"
+  },
+  {
+   "english": "Mbarara",
+   "lat": -0.599616,
+   "lon": 30.650005,
+   "name": "姆巴拉拉"
+  },
+  {
+   "english": "Bombo",
+   "lat": 0.583299,
+   "lon": 32.5333,
+   "name": "邦博"
+  },
+  {
+   "english": "Kasese",
+   "lat": 0.232478,
+   "lon": 29.988288,
+   "name": "卡塞塞"
+  },
+  {
+   "english": "Masaka",
+   "lat": -0.329607,
+   "lon": 31.729991,
+   "name": "马萨卡"
+  }
+ ],
+ "US": [
+  {
+   "english": "Washington,  D.C.",
+   "lat": 38.901495,
+   "lon": -77.011364,
+   "name": "华盛顿哥伦比亚特区"
+  },
+  {
+   "english": "New York",
+   "lat": 40.751925,
+   "lon": -73.981963,
+   "name": "纽约"
+  },
+  {
+   "english": "Los Angeles",
+   "lat": 33.991924,
+   "lon": -118.181926,
+   "name": "洛杉矶"
+  },
+  {
+   "english": "Chicago",
+   "lat": 41.831937,
+   "lon": -87.752001,
+   "name": "芝加哥"
+  },
+  {
+   "english": "Miami",
+   "lat": 25.789557,
+   "lon": -80.226052,
+   "name": "迈阿密"
+  },
+  {
+   "english": "Philadelphia",
+   "lat": 40.001919,
+   "lon": -75.171942,
+   "name": "费城"
+  },
+  {
+   "english": "Dallas",
+   "lat": 32.82197,
+   "lon": -96.841963,
+   "name": "达拉斯"
+  },
+  {
+   "english": "Atlanta",
+   "lat": 33.83196,
+   "lon": -84.401895,
+   "name": "亚特兰大"
+  },
+  {
+   "english": "Boston",
+   "lat": 42.331906,
+   "lon": -71.07196,
+   "name": "波士顿"
+  },
+  {
+   "english": "Houston",
+   "lat": 29.82192,
+   "lon": -95.341925,
+   "name": "休斯敦"
+  },
+  {
+   "english": "Detroit",
+   "lat": 42.331906,
+   "lon": -83.082002,
+   "name": "底特律"
+  },
+  {
+   "english": "Phoenix",
+   "lat": 33.541926,
+   "lon": -112.071938,
+   "name": "菲尼克斯"
+  }
+ ],
+ "UY": [
+  {
+   "english": "Montevideo",
+   "lat": -34.856096,
+   "lon": -56.172998,
+   "name": "蒙得维的亚"
+  },
+  {
+   "english": "Rivera",
+   "lat": -30.899575,
+   "lon": -55.560004,
+   "name": "里韦拉"
+  },
+  {
+   "english": "Punta del Este",
+   "lat": -34.969973,
+   "lon": -54.94999,
+   "name": "埃斯特角城"
+  },
+  {
+   "english": "Salto",
+   "lat": -31.390346,
+   "lon": -57.968695,
+   "name": "萨尔托"
+  },
+  {
+   "english": "Paysandú",
+   "lat": -32.329979,
+   "lon": -58.07998,
+   "name": "派桑杜"
+  },
+  {
+   "english": "Melo",
+   "lat": -32.359486,
+   "lon": -54.179985,
+   "name": "梅洛"
+  },
+  {
+   "english": "Maldonado",
+   "lat": -34.910028,
+   "lon": -54.959989,
+   "name": "馬爾多納多"
+  },
+  {
+   "english": "Tacuarembó",
+   "lat": -31.709965,
+   "lon": -55.980005,
+   "name": "塔夸伦博"
+  },
+  {
+   "english": "Mercedes",
+   "lat": -33.259535,
+   "lon": -58.029983,
+   "name": "梅塞德斯"
+  },
+  {
+   "english": "Artigas",
+   "lat": -30.415987,
+   "lon": -56.48602,
+   "name": "阿蒂加斯"
+  },
+  {
+   "english": "Minas",
+   "lat": -34.370009,
+   "lon": -55.230025,
+   "name": "米纳斯"
+  },
+  {
+   "english": "San José de Mayo",
+   "lat": -34.349959,
+   "lon": -56.709986,
+   "name": "圣何塞德马约"
+  }
+ ],
+ "UZ": [
+  {
+   "english": "Tashkent",
+   "lat": 41.313648,
+   "lon": 69.292987,
+   "name": "塔什干"
+  },
+  {
+   "english": "Fargona",
+   "lat": 40.389975,
+   "lon": 71.780001,
+   "name": "费尔干纳"
+  },
+  {
+   "english": "Namangan",
+   "lat": 41.000016,
+   "lon": 71.669982,
+   "name": "纳曼干"
+  },
+  {
+   "english": "Samarkand",
+   "lat": 39.670019,
+   "lon": 66.944999,
+   "name": "撒马尔罕"
+  },
+  {
+   "english": "Andijan",
+   "lat": 40.790003,
+   "lon": 72.339967,
+   "name": "安集延"
+  },
+  {
+   "english": "Shahrisabz",
+   "lat": 39.061788,
+   "lon": 66.831466,
+   "name": "沙赫里薩布茲"
+  },
+  {
+   "english": "Qarshi",
+   "lat": 38.87043,
+   "lon": 65.800004,
+   "name": "卡尔希"
+  },
+  {
+   "english": "Qoqon",
+   "lat": 40.540405,
+   "lon": 70.94,
+   "name": "浩罕"
+  },
+  {
+   "english": "Bukhara",
+   "lat": 39.780012,
+   "lon": 64.43001,
+   "name": "布哈拉"
+  },
+  {
+   "english": "Kattaqorgon",
+   "lat": 39.900703,
+   "lon": 66.260751,
+   "name": "卡塔库尔干"
+  },
+  {
+   "english": "Jizzax",
+   "lat": 40.100381,
+   "lon": 67.830009,
+   "name": "吉扎克"
+  },
+  {
+   "english": "Nukus",
+   "lat": 42.470003,
+   "lon": 59.615007,
+   "name": "努库斯"
+  }
+ ],
+ "VA": [
+  {
+   "english": "Vatican City",
+   "lat": 41.903282,
+   "lon": 12.453387,
+   "name": "梵蒂冈"
+  }
+ ],
+ "VC": [
+  {
+   "english": "Kingstown",
+   "lat": 13.148279,
+   "lon": -61.212062,
+   "name": "金斯敦"
+  }
+ ],
+ "VE": [
+  {
+   "english": "Caracas",
+   "lat": 10.502944,
+   "lon": -66.918983,
+   "name": "加拉加斯"
+  },
+  {
+   "english": "Maracaibo",
+   "lat": 10.731923,
+   "lon": -71.661924,
+   "name": "马拉开波"
+  },
+  {
+   "english": "Valencia",
+   "lat": 10.231927,
+   "lon": -67.981967,
+   "name": "巴伦西亚"
+  },
+  {
+   "english": "Barquisimeto",
+   "lat": 10.051938,
+   "lon": -69.301913,
+   "name": "巴基西梅托"
+  },
+  {
+   "english": "Maracay",
+   "lat": 10.248826,
+   "lon": -67.597753,
+   "name": "马拉凯"
+  },
+  {
+   "english": "Ciudad Guayana",
+   "lat": 8.370018,
+   "lon": -62.619987,
+   "name": "圭亚那城"
+  },
+  {
+   "english": "Barcelona",
+   "lat": 10.130375,
+   "lon": -64.720014,
+   "name": "巴塞罗那"
+  },
+  {
+   "english": "Puerto la Cruz",
+   "lat": 10.169959,
+   "lon": -64.680016,
+   "name": "拉克魯斯港"
+  },
+  {
+   "english": "Cabimas",
+   "lat": 10.429995,
+   "lon": -71.449991,
+   "name": "卡维马斯"
+  },
+  {
+   "english": "San Cristóbal",
+   "lat": 7.770003,
+   "lon": -72.249968,
+   "name": "圣克里斯托瓦尔"
+  },
+  {
+   "english": "Maturín",
+   "lat": 9.749959,
+   "lon": -63.170031,
+   "name": "马图林"
+  },
+  {
+   "english": "Mérida",
+   "lat": 8.39999,
+   "lon": -71.13001,
+   "name": "梅里達"
+  }
+ ],
+ "VI": [
+  {
+   "english": "Christiansted",
+   "lat": 17.750375,
+   "lon": -64.749986,
+   "name": "克里斯琴斯特德"
+  }
+ ],
+ "VN": [
+  {
+   "english": "Hanoi",
+   "lat": 21.035273,
+   "lon": 105.848068,
+   "name": "河内"
+  },
+  {
+   "english": "Ho Chi Minh City",
+   "lat": 10.781971,
+   "lon": 106.693081,
+   "name": "胡志明"
+  },
+  {
+   "english": "Haiphong",
+   "lat": 20.831952,
+   "lon": 106.678147,
+   "name": "海防"
+  },
+  {
+   "english": "Can Tho",
+   "lat": 10.049993,
+   "lon": 105.770019,
+   "name": "芹苴"
+  },
+  {
+   "english": "Da Nang",
+   "lat": 16.060039,
+   "lon": 108.249971,
+   "name": "岘港"
+  },
+  {
+   "english": "Hue",
+   "lat": 16.469988,
+   "lon": 107.580038,
+   "name": "順化市社"
+  },
+  {
+   "english": "Qui Nhon",
+   "lat": 13.779972,
+   "lon": 109.180044,
+   "name": "归仁"
+  },
+  {
+   "english": "Biên Hòa",
+   "lat": 10.970014,
+   "lon": 106.830058,
+   "name": "边和"
+  },
+  {
+   "english": "Vinh",
+   "lat": 18.699981,
+   "lon": 105.679999,
+   "name": "荣"
+  },
+  {
+   "english": "Thái Nguyên",
+   "lat": 21.599959,
+   "lon": 105.830015,
+   "name": "太原"
+  },
+  {
+   "english": "Nha Trang",
+   "lat": 12.250039,
+   "lon": 109.170018,
+   "name": "芽庄"
+  },
+  {
+   "english": "Cà Mau",
+   "lat": 9.177358,
+   "lon": 105.150005,
+   "name": "金瓯"
+  }
+ ],
+ "VU": [
+  {
+   "english": "Port Vila",
+   "lat": -17.73335,
+   "lon": 168.316641,
+   "name": "维拉港"
+  },
+  {
+   "english": "Luganville",
+   "lat": -15.512556,
+   "lon": 167.176607,
+   "name": "卢甘维尔"
+  }
+ ],
+ "WS": [
+  {
+   "english": "Apia",
+   "lat": -13.841545,
+   "lon": -171.738642,
+   "name": "阿皮亚"
+  }
+ ],
+ "YE": [
+  {
+   "english": "Sanaa",
+   "lat": 15.356679,
+   "lon": 44.204648,
+   "name": "萨那"
+  },
+  {
+   "english": "Aden",
+   "lat": 12.779723,
+   "lon": 45.00949,
+   "name": "亚丁"
+  },
+  {
+   "english": "Al Hudaydah",
+   "lat": 14.799891,
+   "lon": 42.951029,
+   "name": "荷台达"
+  },
+  {
+   "english": "Taizz",
+   "lat": 13.606398,
+   "lon": 44.037474,
+   "name": "塔伊兹"
+  },
+  {
+   "english": "Al Mukalla",
+   "lat": 14.541165,
+   "lon": 49.125931,
+   "name": "穆卡拉"
+  },
+  {
+   "english": "Ibb",
+   "lat": 13.975851,
+   "lon": 44.170885,
+   "name": "伊卜"
+  },
+  {
+   "english": "Hajjah",
+   "lat": 15.691741,
+   "lon": 43.602134,
+   "name": "哈杰"
+  },
+  {
+   "english": "Dhamar",
+   "lat": 14.557469,
+   "lon": 44.387461,
+   "name": "扎马尔"
+  },
+  {
+   "english": "Zabīd",
+   "lat": 14.195088,
+   "lon": 43.315537,
+   "name": "扎比德"
+  },
+  {
+   "english": "Sadah",
+   "lat": 16.939779,
+   "lon": 43.849768,
+   "name": "萨达"
+  },
+  {
+   "english": "Saywun",
+   "lat": 15.942992,
+   "lon": 48.787347,
+   "name": "赛文"
+  },
+  {
+   "english": "Lahij",
+   "lat": 13.058181,
+   "lon": 44.883761,
+   "name": "拉赫季"
+  }
+ ],
+ "YT": [
+  {
+   "english": "Dzaoudzi",
+   "lat": -12.787089,
+   "lon": 45.275004,
+   "name": "藻德济"
+  }
+ ],
+ "ZA": [
+  {
+   "english": "Cape Town",
+   "lat": -33.918065,
+   "lon": 18.433042,
+   "name": "开普敦"
+  },
+  {
+   "english": "Pretoria",
+   "lat": -25.704975,
+   "lon": 28.227483,
+   "name": "比勒陀利亚"
+  },
+  {
+   "english": "Bloemfontein",
+   "lat": -29.119994,
+   "lon": 26.229913,
+   "name": "布隆方丹"
+  },
+  {
+   "english": "Johannesburg",
+   "lat": -26.168099,
+   "lon": 28.028064,
+   "name": "约翰内斯堡"
+  },
+  {
+   "english": "Benoni",
+   "lat": -26.147635,
+   "lon": 28.327994,
+   "name": "伯诺尼"
+  },
+  {
+   "english": "Durban",
+   "lat": -29.863067,
+   "lon": 30.978065,
+   "name": "德班"
+  },
+  {
+   "english": "Vereeniging",
+   "lat": -26.647656,
+   "lon": 27.958042,
+   "name": "弗里尼欣"
+  },
+  {
+   "english": "Port Elizabeth",
+   "lat": -33.968088,
+   "lon": 25.598083,
+   "name": "伊莉莎白港"
+  },
+  {
+   "english": "Pietermaritzburg",
+   "lat": -29.610042,
+   "lon": 30.390021,
+   "name": "彼得马里茨堡"
+  },
+  {
+   "english": "Welkom",
+   "lat": -27.969987,
+   "lon": 26.729986,
+   "name": "韦尔科姆"
+  },
+  {
+   "english": "Mbombela",
+   "lat": -25.469622,
+   "lon": 30.980011,
+   "name": "内尔斯普雷特"
+  },
+  {
+   "english": "East London",
+   "lat": -32.970043,
+   "lon": 27.87002,
+   "name": "东伦敦"
+  }
+ ],
+ "ZM": [
+  {
+   "english": "Lusaka",
+   "lat": -15.414698,
+   "lon": 28.281382,
+   "name": "卢萨卡"
+  },
+  {
+   "english": "Kitwe",
+   "lat": -12.810033,
+   "lon": 28.220024,
+   "name": "基特韦"
+  },
+  {
+   "english": "Ndola",
+   "lat": -12.999944,
+   "lon": 28.650024,
+   "name": "恩多拉"
+  },
+  {
+   "english": "Kasama",
+   "lat": -10.199598,
+   "lon": 31.179947,
+   "name": "卡薩馬"
+  },
+  {
+   "english": "Kabwe",
+   "lat": -14.440011,
+   "lon": 28.449984,
+   "name": "卡布韦"
+  },
+  {
+   "english": "Chingola",
+   "lat": -12.539611,
+   "lon": 27.850021,
+   "name": "欽戈拉"
+  },
+  {
+   "english": "Livingstone",
+   "lat": -17.860009,
+   "lon": 25.860013,
+   "name": "利文斯顿"
+  },
+  {
+   "english": "Mufulira",
+   "lat": -12.549998,
+   "lon": 28.25997,
+   "name": "穆富利拉"
+  },
+  {
+   "english": "Luanshya",
+   "lat": -13.133321,
+   "lon": 28.400013,
+   "name": "卢安夏"
+  },
+  {
+   "english": "Chipata",
+   "lat": -13.62957,
+   "lon": 32.640013,
+   "name": "奇帕塔"
+  },
+  {
+   "english": "Chililabombwe",
+   "lat": -12.369595,
+   "lon": 27.819997,
+   "name": "奇利拉邦布韦"
+  },
+  {
+   "english": "Solwezi",
+   "lat": -12.179581,
+   "lon": 26.39998,
+   "name": "索卢韦齐"
+  }
+ ],
+ "ZW": [
+  {
+   "english": "Harare",
+   "lat": -17.815844,
+   "lon": 31.042764,
+   "name": "哈拉雷"
+  },
+  {
+   "english": "Bulawayo",
+   "lat": -20.169998,
+   "lon": 28.580002,
+   "name": "布拉瓦约"
+  },
+  {
+   "english": "Chitungwiza",
+   "lat": -18.000001,
+   "lon": 31.100003,
+   "name": "奇通圭扎"
+  },
+  {
+   "english": "Mutare",
+   "lat": -18.970019,
+   "lon": 32.650038,
+   "name": "穆塔雷"
+  },
+  {
+   "english": "Gweru",
+   "lat": -19.450042,
+   "lon": 29.82003,
+   "name": "圭洛"
+  },
+  {
+   "english": "Kwekwe",
+   "lat": -18.929608,
+   "lon": 29.799979,
+   "name": "奎奎"
+  },
+  {
+   "english": "Kadoma",
+   "lat": -18.330007,
+   "lon": 29.909947,
+   "name": "卡多马"
+  },
+  {
+   "english": "Masvingo",
+   "lat": -20.059617,
+   "lon": 30.82002,
+   "name": "馬斯溫戈"
+  },
+  {
+   "english": "Chinhoyi",
+   "lat": -17.359626,
+   "lon": 30.180008,
+   "name": "奇諾伊"
+  },
+  {
+   "english": "Zvishavane",
+   "lat": -20.329574,
+   "lon": 30.04999,
+   "name": "兹维沙瓦内"
+  },
+  {
+   "english": "Victoria Falls",
+   "lat": -17.929618,
+   "lon": 25.840014,
+   "name": "維多利亞瀑布（津巴布韋）"
+  },
+  {
+   "english": "Hwange",
+   "lat": -18.370004,
+   "lon": 26.500026,
+   "name": "万基"
+  }
+ ]
+}

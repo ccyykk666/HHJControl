@@ -26,6 +26,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         }
     }
     @Published private(set) var completions: [MKLocalSearchCompletion] = []
+    @Published private(set) var cities: [SearchResolvedPlace] = []
     @Published private(set) var results: [SearchResolvedPlace] = []
     @Published private(set) var errorMessage: String?
     @Published private(set) var isSearching = false
@@ -89,6 +90,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         completions = []
         errorMessage = nil
         let text = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        cities = isVisible && mode == .international && !text.isEmpty ? CountryCities.matches(text) : []
         guard isVisible, !text.isEmpty else { return }
         isSearching = true
         if mode == .domestic {

@@ -4,6 +4,7 @@ import SwiftUI
 struct SearchView: View {
     @EnvironmentObject private var model: AppModel
     @StateObject private var search = SearchService()
+    @State private var showAllCities = false
     @State private var regionMode: SearchRegionMode = .domestic
 
     var body: some View {
@@ -21,10 +22,26 @@ struct SearchView: View {
                 Group {
                     if search.query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                         ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text(regionMode == .international ? "输入地址或地标，按搜索键可补充 Apple 地图结果。" : "输入地址、地标或商户名称。"))
-                    } else if !search.results.isEmpty {
-                        List(search.results) { result in
-                            PlaceListButton(title: result.title, subtitle: result.subtitle) {
-                                choose(result)
+                    } else if !search.cities.isEmpty || !search.results.isEmpty {
+                        List {
+                            if !search.cities.isEmpty {
+                                Section("主要城市") {
+                                    ForEach(search.cities.prefix(showAllCities ? search.cities.count : 10)) { city in
+                                        placeButton(city)
+                                    }
+                                    if search.cities.count > 10 {
+                                        Button(showAllCities ? "收起城市" : "更多城市") {
+                                            showAllCities.toggle()
+                                        }
+                                    }
+                                }
+                            }
+                            if !search.results.isEmpty {
+                                Section {
+                                    ForEach(search.results) { place in placeButton(place) }
+                                } header: {
+                                    if !search.cities.isEmpty { Text("其他搜索结果") }
+                                }
                             }
                         }
                     } else if search.completions.isEmpty {
@@ -58,9 +75,14 @@ struct SearchView: View {
             .searchable(text: $search.query, placement: .navigationBarDrawer(displayMode: .always), prompt: "地址或地点")
             .onSubmit(of: .search) { search.submit() }
             .onAppear { configureSearch() }
+            .onChange(of: search.query) { showAllCities = false }
             .onChange(of: regionMode) { _, _ in configureSearch() }
             .onDisappear { search.stop() }
         }
+    }
+
+    private func placeButton(_ place: SearchResolvedPlace) -> some View {
+        PlaceListButton(title: place.title, subtitle: place.subtitle) { choose(place) }
     }
 
     private func configureSearch() {
