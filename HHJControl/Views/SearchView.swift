@@ -45,6 +45,11 @@ struct SearchView: View {
                         }
                         else { ContentUnavailableView("暂无结果", systemImage: "magnifyingglass") }
                     } else {
+                        if search.isSearching {
+                            ProgressView("正在获取位置…")
+                        } else if let error = search.errorMessage {
+                            Text(error).font(.callout).foregroundStyle(.secondary)
+                        }
                         List(search.completions, id: \.self) { result in
                             Button { choose(result) } label: {
                                 VStack(alignment: .leading, spacing: 4) {
@@ -62,7 +67,7 @@ struct SearchView: View {
             .onSubmit(of: .search) { search.submit() }
             .onAppear { configureSearch() }
             .onChange(of: regionMode) { _, _ in configureSearch() }
-            .onReceive(model.$searchRegion) { _ in configureSearch() }
+            .onDisappear { search.stop() }
         }
     }
 
@@ -84,14 +89,9 @@ struct SearchView: View {
     }
 
     private func choose(_ completion: MKLocalSearchCompletion) {
-        search.resolve(completion) { result in
-            Task { @MainActor in
-                switch result {
-                case .success(let value):
-                    choose(value)
-                case .failure(let error): model.notice = error.localizedDescription
-                }
-            }
+        search.resolve(completion) { place in
+            guard model.selectedTab == .search else { return }
+            choose(place)
         }
     }
 }

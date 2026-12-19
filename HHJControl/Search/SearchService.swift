@@ -21,14 +21,8 @@ enum SearchRegionMode: String, CaseIterable, Identifiable {
 final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSearchCompleterDelegate {
     @Published var query = "" {
         didSet {
-            searchTask?.cancel()
-            activeSearch?.cancel()
-            activeSearch = nil
-            isSearching = false
-            results = []
-            errorMessage = nil
-            completer.queryFragment = acceptsCompletions ? query : ""
-            if !acceptsCompletions { scheduleSearch() }
+            guard query != oldValue else { return }
+            refresh()
         }
     }
     @Published private(set) var completions: [MKLocalSearchCompletion] = []
@@ -43,7 +37,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
     )
     private var regionPriority: MKLocalSearchRegionPriority = .default
     private var mode: SearchRegionMode = .domestic
-    private var acceptsCompletions = true
+    private var isVisible = false
     private var activeSearch: MKLocalSearch?
     private var searchTask: Task<Void, Never>?
     private let geoapify = GeoapifyService()
@@ -56,13 +50,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
 
     func configure(region mapRegion: MKCoordinateRegion, mode: SearchRegionMode) {
         self.mode = mode
-        searchTask?.cancel()
-        activeSearch?.cancel()
-        activeSearch = nil
-        isSearching = false
-        results = []
-        errorMessage = nil
-
+        isVisible = true
         switch mode {
         case .domestic:
             region = MKCoordinateRegion(
@@ -70,32 +58,64 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
                 span: .init(latitudeDelta: 58, longitudeDelta: 68)
             )
             regionPriority = .required
-            acceptsCompletions = true
         case .international:
             region = mapRegion
             regionPriority = .default
-            acceptsCompletions = false
         }
 
-        completions = []
-        completer.region = self.region
+        completer.region = region
         completer.regionPriority = regionPriority
-        let fragment = query
+        refresh()
+    }
+
+    func stop() {
+        isVisible = false
+        cancelPending()
+    }
+
+    private func cancelPending() {
+        searchTask?.cancel()
+        searchTask = nil
+        activeSearch?.cancel()
+        activeSearch = nil
+        completer.cancel()
         completer.queryFragment = ""
-        if acceptsCompletions {
-            completer.queryFragment = fragment
+        isSearching = false
+    }
+
+    private func refresh() {
+        cancelPending()
+        results = []
+        completions = []
+        errorMessage = nil
+        let text = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard isVisible, !text.isEmpty else { return }
+        isSearching = true
+        if mode == .domestic {
+            completer.queryFragment = text
         } else {
             scheduleSearch()
         }
     }
 
     func completerDidUpdateResults(_ completer: MKLocalSearchCompleter) {
-        completions = acceptsCompletions ? completer.results : []
+        guard !completer.queryFragment.isEmpty else { return }
+        isSearching = false
+        errorMessage = nil
+        completions = completer.results
     }
-    func completer(_ completer: MKLocalSearchCompleter, didFailWithError error: Error) { errorMessage = error.localizedDescription }
+
+    func completer(_ completer: MKLocalSearchCompleter, didFailWithError error: Error) {
+        guard !completer.queryFragment.isEmpty else { return }
+        isSearching = false
+        errorMessage = error.localizedDescription
+    }
 
     func submit() {
-        searchTask?.cancel()
+        guard isVisible else { return }
+        cancelPending()
+        completions = []
+        results = []
         if mode == .domestic { performDomesticSearch() }
         else { performInternationalSearch() }
     }
@@ -128,6 +148,7 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         search.start { [weak self] response, error in
             Task { @MainActor in
                 guard let self, self.activeSearch === search else { return }
+                self.activeSearch = nil
                 self.isSearching = false
                 if let error {
                     self.errorMessage = error.localizedDescription
@@ -174,24 +195,33 @@ final class SearchService: NSObject, ObservableObject, @preconcurrency MKLocalSe
         isSearching = false
     }
 
-    func resolve(_ completion: MKLocalSearchCompletion, completionHandler: @escaping (Result<SearchResolvedPlace, Error>) -> Void) {
+    func resolve(_ completion: MKLocalSearchCompletion, onSelect: @escaping @MainActor (SearchResolvedPlace) -> Void) {
+        cancelPending()
+        errorMessage = nil
+        isSearching = true
         let request = MKLocalSearch.Request(completion: completion)
         request.region = region
         request.regionPriority = regionPriority
-        MKLocalSearch(request: request).start { response, error in
-            if let error { completionHandler(.failure(error)); return }
-            guard let item = response?.mapItems.first else {
-                completionHandler(.failure(NSError(domain: "HHJSearch", code: 404, userInfo: [NSLocalizedDescriptionKey: "未找到该地点"])))
-                return
+        let search = MKLocalSearch(request: request)
+        activeSearch = search
+        search.start { [weak self] response, error in
+            Task { @MainActor in
+                guard let self, self.activeSearch === search else { return }
+                self.activeSearch = nil
+                self.isSearching = false
+                guard let item = response?.mapItems.first else {
+                    self.errorMessage = error?.localizedDescription ?? "未找到该地点"
+                    return
+                }
+                onSelect(SearchResolvedPlace(
+                    id: UUID().uuidString,
+                    mapItem: item,
+                    coordinate: item.location.coordinate,
+                    title: item.name.flatMap { $0.isEmpty ? nil : $0 } ?? completion.title,
+                    subtitle: completion.subtitle,
+                    administrativeArea: nil
+                ))
             }
-            completionHandler(.success(SearchResolvedPlace(
-                id: UUID().uuidString,
-                mapItem: item,
-                coordinate: item.location.coordinate,
-                title: item.name.flatMap { $0.isEmpty ? nil : $0 } ?? completion.title,
-                subtitle: completion.subtitle,
-                administrativeArea: nil
-            )))
         }
     }
 
