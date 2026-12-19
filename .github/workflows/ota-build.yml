@@ -60,6 +60,22 @@ jobs:
             scripts/CoordinateChecks.swift scripts/StreamChecks.swift -o "$RUNNER_TEMP/coordinate-tests/check"
           TZ=Asia/Shanghai "$RUNNER_TEMP/coordinate-tests/check"
 
+      - name: Render iOS icon appearances
+        run: |
+          set -euo pipefail
+          ICTOOL="$(xcode-select -p)/../Applications/Icon Composer.app/Contents/Executables/ictool"
+          mkdir -p icon-previews
+          for appearance in Default Dark ClearLight ClearDark; do
+            "$ICTOOL" Motus.icon --export-image --output-file "$PWD/icon-previews/$appearance.png" \
+              --platform iOS --rendition "$appearance" --width 1024 --height 1024 --scale 1
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Motus-icon-previews
+          path: icon-previews/*.png
+          if-no-files-found: error
+
       - name: Install XcodeGen
         run: brew install xcodegen
 
@@ -207,6 +223,8 @@ jobs:
           [[ "$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$APP/Info.plist")" == '26.0' ]]
           [[ -n "$(/usr/libexec/PlistBuddy -c 'Print :GEOAPIFY_API_KEY' "$APP/Info.plist")" ]] || { echo 'Geoapify API key missing from app configuration'; exit 1; }
           cmp HHJControl/Protocol/GCJRegion.json "$APP/GCJRegion.json"
+          [[ "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconName' "$APP/Info.plist")" == Motus ]]
+          [[ -s "$APP/Assets.car" && ! -d "$APP/Motus.icon" ]]
           [[ -f "$APP/PrivacyInfo.xcprivacy" ]] || { echo 'PrivacyInfo.xcprivacy missing'; exit 1; }
           if find "$APP/Frameworks" -maxdepth 1 -type d -name '*.framework' 2>/dev/null | grep -q .; then
             echo 'Third-party or unexpected .framework bundle found:'
