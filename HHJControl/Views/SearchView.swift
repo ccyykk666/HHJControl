@@ -23,13 +23,8 @@ struct SearchView: View {
                         ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text(regionMode == .international ? "输入地址或地标，按搜索键可补充 Apple 地图结果。" : "输入地址、地标或商户名称。"))
                     } else if !search.results.isEmpty {
                         List(search.results) { result in
-                            Button { choose(result) } label: {
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text(result.title).foregroundStyle(.primary)
-                                    if !result.subtitle.isEmpty {
-                                        Text(result.subtitle).font(.caption).foregroundStyle(.secondary)
-                                    }
-                                }
+                            PlaceListButton(title: result.title, subtitle: result.subtitle) {
+                                choose(result)
                             }
                         }
                     } else if search.completions.isEmpty {
@@ -51,11 +46,8 @@ struct SearchView: View {
                             Text(error).font(.callout).foregroundStyle(.secondary)
                         }
                         List(search.completions, id: \.self) { result in
-                            Button { choose(result) } label: {
-                                VStack(alignment: .leading, spacing: 4) {
-                                    Text(result.title).foregroundStyle(.primary)
-                                    if !result.subtitle.isEmpty { Text(result.subtitle).font(.caption).foregroundStyle(.secondary) }
-                                }
+                            PlaceListButton(title: result.title, subtitle: result.subtitle) {
+                                choose(result)
                             }
                         }
                     }

@@ -25,9 +25,10 @@ struct FavoritesView: View {
             else {
                 List {
                     ForEach(store.favorites) { place in
-                        Button { model.load(place.selection) } label: {
-                            PlaceRow(title: place.name, selection: place.selection, trailing: nil)
-                        }.swipeActions(edge: .leading) {
+                        PlaceListButton(title: place.name, subtitle: coordinates(place.selection), showsChevron: true) {
+                            model.load(place.selection)
+                        }
+                        .swipeActions(edge: .leading) {
                             Button("编辑") { editingPlace = place }.tint(.blue)
                         }
                     }.onDelete(perform: store.removeFavorite)
@@ -42,31 +43,22 @@ struct FavoritesView: View {
             else {
                 List {
                     ForEach(store.records) { record in
-                        Button { model.load(record.selection) } label: {
-                            PlaceRow(title: record.selection.address, selection: record.selection, trailing: record.result == .success ? "成功" : "失败")
+                        PlaceListButton(
+                            title: record.selection.address,
+                            subtitle: coordinates(record.selection),
+                            status: record.result == .success ? "成功" : "失败",
+                            showsChevron: true
+                        ) {
+                            model.load(record.selection)
                         }
                     }.onDelete(perform: store.removeRecord)
                 }
             }
         }
     }
-}
 
-private struct PlaceRow: View {
-    var title: String
-    var selection: LocationSelection
-    var trailing: String?
-    var body: some View {
-        HStack {
-            VStack(alignment: .leading, spacing: 4) {
-                Text(title).foregroundStyle(.primary)
-                Text(String(format: "%.6f, %.6f · %.1f m", selection.wgs84Latitude, selection.wgs84Longitude, selection.altitude))
-                    .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
-            }
-            Spacer()
-            if let trailing { Text(trailing).font(.caption).foregroundStyle(.secondary) }
-            Image(systemName: "chevron.right").font(.caption).foregroundStyle(.tertiary)
-        }
+    private func coordinates(_ selection: LocationSelection) -> String {
+        String(format: "%.6f, %.6f · %.1f m", selection.wgs84Latitude, selection.wgs84Longitude, selection.altitude)
     }
 }
 
