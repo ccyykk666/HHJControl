@@ -2,16 +2,10 @@ import SwiftUI
 import UIKit
 
 struct LocationView: View {
-    private enum SendButtonState: Equatable {
-        case idle, sending, success, failure
-    }
-
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var bluetooth: HHJBluetoothController
     @EnvironmentObject private var store: AppDataStore
     @State private var showDevices = false
-    @State private var sendButtonState: SendButtonState = .idle
-    @State private var sendFeedbackTask: Task<Void, Never>?
     @State private var favoriteAnimationTrigger = 0
     @State private var showConnectionNotice = false
     @State private var connectionNoticeTask: Task<Void, Never>?
@@ -111,31 +105,21 @@ struct LocationView: View {
                             .contentShape(Rectangle())
                             .buttonStyle(.plain)
                         }
-                        Button(action: sendLocation) {
-                            HStack(spacing: 8) {
-                                switch sendButtonState {
-                                case .idle:
-                                    Image(systemName: "location.circle.fill")
-                                    Text("设置定位")
-                                case .sending:
-                                    ProgressView()
-                                        .controlSize(.small)
-                                        .tint(.white)
-                                    Text("设置中…")
-                                case .success:
-                                    Image(systemName: "checkmark.circle.fill")
-                                    Text("已设置")
-                                case .failure:
-                                    Image(systemName: "exclamationmark.circle.fill")
-                                    Text("设置失败")
-                                }
-                            }
-                            .frame(maxWidth: .infinity)
-                            .font(.headline)
+                        if let status = transmissionStatus {
+                            Text(status)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        Button {
+                            model.sendSelection()
+                        } label: {
+                            Label("设置定位", systemImage: "location.circle.fill")
+                                .frame(maxWidth: .infinity)
+                                .font(.headline)
                         }
                         .buttonStyle(.glassProminent).controlSize(.large)
                         .disabled(!bluetooth.canSendLocation || !model.selection.isValid)
-                        .animation(.easeInOut(duration: 0.2), value: sendButtonState)
                     }
                     .padding(18)
                     .glassEffect(
@@ -176,21 +160,15 @@ struct LocationView: View {
         }
     }
 
-    private func sendLocation() {
-        guard sendButtonState == .idle else { return }
-        sendFeedbackTask?.cancel()
-        sendButtonState = .sending
-        let succeeded = model.sendSelection()
-        sendFeedbackTask = Task { @MainActor in
-            do {
-                try await Task.sleep(for: .milliseconds(450))
-                sendButtonState = succeeded ? .success : .failure
-                try await Task.sleep(for: .seconds(1))
-                sendButtonState = .idle
-            } catch {
-                sendButtonState = .idle
-            }
+    private var transmissionStatus: String? {
+        guard let target = bluetooth.streamingTarget else { return nil }
+        let current = model.selection
+        guard current.wgs84Latitude == target.wgs84Latitude,
+              current.wgs84Longitude == target.wgs84Longitude,
+              current.altitude == target.altitude else {
+            return "当前选点尚未发送"
         }
+        return bluetooth.delivery.message
     }
 }
 

@@ -46,7 +46,7 @@ struct FavoritesView: View {
                         PlaceListButton(
                             title: record.selection.address,
                             subtitle: coordinates(record.selection),
-                            status: record.result == .success ? "成功" : "失败",
+                            status: record.result == .success ? "已请求" : "失败",
                             showsChevron: true
                         ) {
                             model.load(record.selection)

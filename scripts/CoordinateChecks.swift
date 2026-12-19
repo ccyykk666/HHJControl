@@ -3,6 +3,7 @@ import Foundation
 
 @main
 struct CoordinateChecks {
+    @MainActor
     static func main() throws {
         let overseas = [(37.5665, 126.9780), (13.7563, 100.5018), (1.3521, 103.8198),
                         (21.0285, 105.8542), (34.6937, 135.5023), (22.3193, 114.1694),
@@ -34,6 +35,20 @@ struct CoordinateChecks {
         let packet = try HHJPacketEncoder.locationPayload(selection: LocationSelection(mapCoordinate: point), date: Date())
         precondition(String(decoding: packet, as: UTF8.self).contains("0115.000000,S,00007.500000,W"))
         precondition(HHJPacketEncoder.degreeMinutes(9.9999999999) == "1000.000000")
-        print("Coordinate and GPS packet checks passed")
+        let instant = ISO8601DateFormatter().date(from: "2026-01-31T23:04:05Z")!
+        let data = try HHJPacketEncoder.locationPayload(selection: LocationSelection(mapCoordinate: point), date: instant)
+        let sentence = String(decoding: data, as: UTF8.self)
+        precondition(sentence.contains("$GPGGA,230405.0,") && sentence.contains("$GPRMC,230405.0,A,"))
+        precondition(sentence.contains(",310126,"))
+        let target = CLLocation(latitude: 22, longitude: 113)
+        func sample(_ offset: Double, _ accuracy: Double) -> Double? {
+            let fix = CLLocation(coordinate: target.coordinate, altitude: 0, horizontalAccuracy: accuracy,
+                                 verticalAccuracy: 5, timestamp: instant.addingTimeInterval(offset))
+            return LocationVerifier.distance(fix, to: target, since: instant, now: instant.addingTimeInterval(8))
+        }
+        precondition(sample(-1, 5) == nil && sample(1, 5) == nil)
+        precondition(sample(7, 100) == nil && sample(7, 5) == 0)
+        try runStreamChecks()
+        print("Coordinate, UTC, verification and BLE stream checks passed")
     }
 }

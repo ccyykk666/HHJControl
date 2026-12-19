@@ -143,54 +143,177 @@ final class HHJBluetoothController: ObservableObject {
             fail("认证特征尚未就绪")
             return
         }
+        pauseStreaming()
         authenticated = false
         state = .authenticating
         log(.info, "重新订阅认证通知")
         transport.setNotify(true, characteristicUUID: HHJProtocolConstants.authNotify, identifier: identifier)
     }
 
-    func sendLocation(_ selection: LocationSelection, date: Date = Date()) throws {
-        try writeLocation(selection, date: date, logSubmission: true)
-    }
+    enum Delivery: Equatable {
+        case idle, waiting, submitted, checking, paused, retrying
+        case verified(LocationVerifier.Result)
 
-    private func writeLocation(_ selection: LocationSelection, date: Date, logSubmission: Bool) throws {
-        guard canSendLocation, let identifier = activeIdentifier else { throw ControllerError.notReady }
-        let payload = try HHJPacketEncoder.locationPayload(selection: selection, date: date)
-        try transport.write(payload, characteristicUUID: HHJProtocolConstants.locationWrite, withResponse: false, identifier: identifier)
-        if logSubmission {
-            log(.info, "定位指令 \(payload.count) 字节已进入发送流程 → 32E1")
-        }
-    }
-
-    func startLocationStreaming(_ selection: LocationSelection) throws {
-        locationStreamingTask?.cancel()
-        try sendLocation(selection)
-        log(.success, "已开始持续发送定位数据")
-        locationStreamingTask = Task { @MainActor [weak self] in
-            while !Task.isCancelled {
-                do {
-                    try await Task.sleep(for: .seconds(1))
-                } catch {
-                    return
-                }
-                guard let self else { return }
-                guard self.canSendLocation else { continue }
-                do {
-                    try self.writeLocation(selection, date: Date(), logSubmission: false)
-                } catch {
-                    self.log(.warning, "持续发送暂未完成：\(error.localizedDescription)")
-                }
+        var message: String? {
+            switch self {
+            case .idle: nil
+            case .waiting: "等待蓝牙写入…"
+            case .submitted: "已提交至蓝牙"
+            case .checking: "已提交 · 正在核对系统位置…"
+            case .verified(.matched(let meters)): "系统位置匹配 · 相距约 \(meters) 米"
+            case .verified(.timedOut(let meters?)): "核对超时 · 系统位置仍相距约 \(meters) 米"
+            case .verified(.timedOut(nil)): "核对超时 · 未获得足够精确的新位置"
+            case .verified(.unavailable): "已提交 · 无法获取系统位置"
+            case .paused: "发送已暂停 · 等待设备就绪"
+            case .retrying: "蓝牙写入失败 · 正在重试"
             }
         }
     }
 
-    private func stopLocationStreaming() {
+    @Published private(set) var delivery: Delivery = .idle
+    private(set) var streamingTarget: LocationSelection?
+    private var streamDevice: UUID?
+    private var foreground = true
+    private var verifier: LocationVerifier?
+    private var awaitingSubmission = false
+    private var supportsWriteResponse = false
+    @Published private(set) var writeReceipt = "尚未检测"
+    @Published private(set) var channelDetails = ""
+    private var requestID = UUID()
+    private var pendingResponseID: UUID?
+
+    func startLocationStreaming(_ selection: LocationSelection) throws {
+        guard canSendLocation, let identifier = activeIdentifier else { throw ControllerError.notReady }
+        stopLocationStreaming()
+        streamingTarget = selection
+        streamDevice = identifier
+        delivery = .waiting
+        do {
+            try submitCurrentTarget()
+        } catch {
+            stopLocationStreaming()
+            log(.error, "定位写入失败：\(error.localizedDescription)")
+            throw error
+        }
+        startTimer()
+    }
+
+    private func submitCurrentTarget() throws {
+        guard canSendLocation, let identifier = activeIdentifier, identifier == streamDevice,
+              let selection = streamingTarget else { throw ControllerError.notReady }
+        let payload = try HHJPacketEncoder.locationPayload(selection: selection, date: Date())
+        let awaitingRetry = awaitingSubmission
+        awaitingSubmission = true
+        // Ask for one ATT response per target/resume. Periodic updates keep
+        // the established unacknowledged mode and never queue extra requests.
+        if supportsWriteResponse && pendingResponseID == nil && delivery == .waiting && !awaitingRetry {
+            pendingResponseID = requestID
+            writeReceipt = "等待蓝牙回执"
+            do {
+                try transport.write(payload, characteristicUUID: HHJProtocolConstants.locationWrite,
+                                    withResponse: true, identifier: identifier)
+                didSubmitLocation()
+                return
+            } catch {
+                pendingResponseID = nil
+                writeReceipt = "已回退到无响应写入"
+                supportsWriteResponse = false
+                log(.warning, "带响应写入不可用，本次连接改用无响应写入")
+            }
+        }
+        try transport.write(payload, characteristicUUID: HHJProtocolConstants.locationWrite,
+                            withResponse: false, identifier: identifier)
+        if awaitingSubmission && delivery != .waiting {
+            verifier?.cancel()
+            delivery = .waiting
+        }
+    }
+
+    private func didSubmitLocation() {
+        guard awaitingSubmission, let selection = streamingTarget else { return }
+        awaitingSubmission = false
+        guard delivery == .waiting || delivery == .retrying else { return }
+        log(.info, "定位数据已提交至蓝牙 32E1")
+        guard foreground else { delivery = .submitted; return }
+        delivery = .checking
+        if verifier == nil { verifier = LocationVerifier() }
+        verifier?.start(selection) { [weak self] result in
+            guard let self else { return }
+            self.delivery = .verified(result)
+            if let message = self.delivery.message { self.log(.info, message) }
+        }
+    }
+
+    private func sendTick() {
+        guard canSendLocation, streamingTarget != nil, activeIdentifier == streamDevice else { return }
+        do {
+            try submitCurrentTarget()
+        } catch {
+            awaitingSubmission = false
+            verifier?.cancel()
+            if delivery != .retrying { log(.warning, "持续发送暂未完成：\(error.localizedDescription)") }
+            delivery = .retrying
+        }
+    }
+
+    private func startTimer() {
+        locationStreamingTask?.cancel()
+        locationStreamingTask = Task { @MainActor [weak self] in
+            while !Task.isCancelled {
+                try? await Task.sleep(for: .seconds(1))
+                guard !Task.isCancelled, let self else { return }
+                self.sendTick()
+            }
+        }
+    }
+
+    private func pauseStreaming() {
         locationStreamingTask?.cancel()
         locationStreamingTask = nil
+        requestID = UUID()
+        if supportsWriteResponse { writeReceipt = pendingResponseID == nil ? "支持，尚未发送" : "本次未请求回执" }
+        verifier?.cancel()
+        awaitingSubmission = false
+        if streamingTarget != nil { delivery = .paused }
+    }
+
+    private func resumeStreaming() {
+        guard canSendLocation, streamingTarget != nil, activeIdentifier == streamDevice else { return }
+        pauseStreaming()
+        delivery = .waiting
+        sendTick()
+        startTimer()
+    }
+
+    private func stopLocationStreaming() {
+        pauseStreaming()
+        streamingTarget = nil
+        streamDevice = nil
+        delivery = .idle
     }
 
     func setForeground(_ value: Bool) {
-        if value, activeIdentifier == nil, let raw = defaults.string(forKey: "lastPeripheralIdentifier"), let identifier = UUID(uuidString: raw), !manualDisconnect {
+        let returning = value && !foreground
+        foreground = value
+        if !value {
+            verifier?.cancel()
+            if delivery == .checking { delivery = .submitted }
+            // Keep Bluetooth running while iOS grants execution time.
+            sendTick()
+            return
+        }
+        if returning {
+            resumeStreaming()
+            if case .reconnecting = state, let identifier = activeIdentifier {
+                // A suspended timer may already be past its original deadline.
+                clearReconnectTimeout()
+                startReconnectTimeout(identifier)
+                state = .connecting
+                transport.connect(identifier: identifier)
+            }
+        }
+        if activeIdentifier == nil, let raw = defaults.string(forKey: "lastPeripheralIdentifier"),
+           let identifier = UUID(uuidString: raw), !manualDisconnect, (state == .idle || returning && streamDevice == identifier) {
             reconnectAttempt = 0
             startReconnectTimeout(identifier)
             scheduleReconnect(identifier)
@@ -251,7 +374,11 @@ final class HHJBluetoothController: ObservableObject {
                     fail("定位特征 32E1 缺失或不支持无响应写入"); return
                 }
                 locationCharacteristicFound = true
-                log(.info, "定位特征 32E1 已就绪")
+                supportsWriteResponse = location.canWriteWithResponse
+                writeReceipt = supportsWriteResponse ? "支持，尚未发送" : "仅支持无响应写入"
+                channelDetails = [location.canRead ? "可读" : "不可读", location.canNotify ? "支持通知" : "无通知"].joined(separator: " · ")
+                log(.info, supportsWriteResponse ? "32E1 支持写入回执" : "32E1 仅支持无响应写入")
+                log(.info, "32E1 可读：\(location.canRead)，支持通知：\(location.canNotify)")
             }
             beginAuthenticationIfPossible(identifier)
         case .notificationState(let identifier, let characteristic, let enabled, let error):
@@ -277,11 +404,30 @@ final class HHJBluetoothController: ObservableObject {
             if locationCharacteristicFound {
                 state = .ready
                 log(.success, "认证成功；定位发送已启用")
+                resumeStreaming()
             }
-        case .writeSubmitted(let identifier, _):
-            guard identifier == activeIdentifier else { return }
+        case .readyForWrite(let identifier):
+            guard identifier == activeIdentifier, awaitingSubmission else { return }
+            sendTick()
+        case .writeSubmitted(let identifier, let characteristic):
+            guard identifier == activeIdentifier, normalize(characteristic) == normalize(HHJProtocolConstants.locationWrite) else { return }
+            didSubmitLocation()
         case .writeCompleted(let identifier, let characteristic, let error):
             guard identifier == activeIdentifier else { return }
+            if normalize(characteristic) == normalize(HHJProtocolConstants.locationWrite) {
+                guard let responseID = pendingResponseID else { return }
+                pendingResponseID = nil
+                if let error {
+                    writeReceipt = "写入报错，已改用无响应写入"
+                    supportsWriteResponse = false
+                    log(.warning, "32E1 写入回执报错：\(error)，改用无响应写入")
+                    sendTick()
+                } else {
+                    if responseID == requestID { writeReceipt = "蓝牙写入已确认" }
+                    log(.info, "32E1 蓝牙写入已确认，定位结果由系统位置单独核对")
+                }
+                return
+            }
             if let error { fail("写入 \(shortUUID(characteristic)) 失败：\(error)") }
             else { log(.info, "写入 \(shortUUID(characteristic)) 已确认") }
         }
@@ -307,9 +453,23 @@ final class HHJBluetoothController: ObservableObject {
 
     private func handleAvailability(_ availability: BluetoothAvailability) {
         self.availability = availability
+        if availability != .poweredOn {
+            pauseStreaming()
+            if activeIdentifier != nil {
+                resetSession(keepingIdentifier: true)
+                clearReconnectTimeout()
+            }
+        }
         switch availability {
         case .poweredOn:
-            if case .bluetoothUnavailable = state { state = .idle }
+            if case .bluetoothUnavailable = state {
+                state = .idle
+                if let identifier = activeIdentifier, !manualDisconnect {
+                    reconnectAttempt = 0
+                    startReconnectTimeout(identifier)
+                    scheduleReconnect(identifier)
+                }
+            }
             log(.info, "蓝牙已开启")
         case .poweredOff: state = .bluetoothUnavailable("请在系统设置中开启蓝牙")
         case .unauthorized: state = .bluetoothUnavailable("未获得蓝牙权限，请前往设置授权")
@@ -321,6 +481,7 @@ final class HHJBluetoothController: ObservableObject {
     private func reconnectOrFail(_ identifier: UUID) {
         resetSession(keepingIdentifier: true)
         guard !manualDisconnect else { fail("连接已断开"); return }
+        guard availability == .poweredOn || availability == .unknown else { return }
         startReconnectTimeout(identifier)
         scheduleReconnect(identifier)
     }
@@ -335,7 +496,8 @@ final class HHJBluetoothController: ObservableObject {
                   self.reconnectTimeoutToken == token,
                   self.reconnectTimeoutIdentifier == identifier,
                   self.activeIdentifier == identifier else { return }
-            self.resetSession(keepingIdentifier: false)
+            self.resetSession(keepingIdentifier: self.streamDevice == identifier)
+            self.activeIdentifier = nil
             self.clearReconnectTimeout()
             self.state = .failed("连接失败")
         }
@@ -354,14 +516,20 @@ final class HHJBluetoothController: ObservableObject {
         state = .reconnecting(attempt: reconnectAttempt)
         log(.info, "将在 \(delay) 秒后重连")
         reconnectScheduler(duration) { [weak self] in
-            guard let self, !self.manualDisconnect, self.activeIdentifier == identifier else { return }
+            guard let self, !self.manualDisconnect, self.activeIdentifier == identifier,
+                  self.state == .reconnecting(attempt: delay) else { return }
             self.state = .connecting
             self.transport.connect(identifier: identifier)
         }
     }
 
     private func resetSession(keepingIdentifier: Bool) {
+        if keepingIdentifier { pauseStreaming() } else { stopLocationStreaming() }
         authenticationToken = UUID()
+        supportsWriteResponse = false
+        pendingResponseID = nil
+        writeReceipt = "尚未检测"
+        channelDetails = ""
         servicesFound.removeAll()
         characteristicsFound.removeAll()
         locationCharacteristicFound = false
@@ -372,6 +540,7 @@ final class HHJBluetoothController: ObservableObject {
     }
 
     private func fail(_ message: String) {
+        pauseStreaming()
         authenticationToken = UUID()
         authenticated = false
         state = .failed(message)

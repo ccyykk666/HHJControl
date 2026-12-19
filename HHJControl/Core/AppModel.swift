@@ -181,6 +181,7 @@ final class AppModel: ObservableObject {
             store.addRecord(.init(selection: value, result: .success, message: "持续发送已启动"))
             return true
         } catch {
+            notice = "定位发送失败：" + error.localizedDescription
             store.addRecord(.init(selection: value, result: .failure, message: error.localizedDescription))
             return false
         }

@@ -23,6 +23,7 @@ struct BluetoothCharacteristic: Equatable, Sendable {
     var canWriteWithResponse: Bool
     var canWriteWithoutResponse: Bool
     var canNotify: Bool
+    var canRead: Bool = false
 }
 
 enum BluetoothTransportEvent: Sendable {
@@ -35,6 +36,7 @@ enum BluetoothTransportEvent: Sendable {
     case characteristics(UUID, service: String, values: [BluetoothCharacteristic], error: String?)
     case notificationState(UUID, characteristic: String, enabled: Bool, error: String?)
     case received(UUID, characteristic: String, data: Data)
+    case readyForWrite(UUID)
     case writeSubmitted(UUID, characteristic: String)
     case writeCompleted(UUID, characteristic: String, error: String?)
 }

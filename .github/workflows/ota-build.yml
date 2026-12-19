@@ -54,8 +54,11 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/coordinate-tests"
           cp HHJControl/Protocol/GCJRegion.json "$RUNNER_TEMP/coordinate-tests/"
-          xcrun swiftc HHJControl/Models/Models.swift HHJControl/Protocol/HHJProtocol.swift scripts/CoordinateChecks.swift -o "$RUNNER_TEMP/coordinate-tests/check"
-          "$RUNNER_TEMP/coordinate-tests/check"
+          xcrun swiftc -target "$(uname -m)-apple-macosx14.0" \
+            HHJControl/Models/Models.swift HHJControl/Protocol/HHJProtocol.swift \
+            HHJControl/Bluetooth/*.swift HHJControl/Location/LocationVerifier.swift \
+            scripts/CoordinateChecks.swift scripts/StreamChecks.swift -o "$RUNNER_TEMP/coordinate-tests/check"
+          TZ=Asia/Shanghai "$RUNNER_TEMP/coordinate-tests/check"
 
       - name: Install XcodeGen
         run: brew install xcodegen
