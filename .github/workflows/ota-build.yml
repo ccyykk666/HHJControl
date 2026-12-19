@@ -56,7 +56,7 @@ jobs:
           cp HHJControl/Protocol/GCJRegion.json "$RUNNER_TEMP/coordinate-tests/"
           xcrun swiftc -target "$(uname -m)-apple-macosx14.0" \
             HHJControl/Models/Models.swift HHJControl/Protocol/HHJProtocol.swift \
-            HHJControl/Bluetooth/*.swift HHJControl/Location/LocationVerifier.swift \
+            HHJControl/Bluetooth/*.swift \
             scripts/CoordinateChecks.swift scripts/StreamChecks.swift -o "$RUNNER_TEMP/coordinate-tests/check"
           TZ=Asia/Shanghai "$RUNNER_TEMP/coordinate-tests/check"
 

@@ -151,19 +151,13 @@ final class HHJBluetoothController: ObservableObject {
     }
 
     enum Delivery: Equatable {
-        case idle, waiting, submitted, checking, paused, retrying
-        case verified(LocationVerifier.Result)
+        case idle, waiting, submitted, paused, retrying
 
         var message: String? {
             switch self {
             case .idle: nil
             case .waiting: "等待蓝牙写入…"
             case .submitted: "已提交至蓝牙"
-            case .checking: "已提交 · 正在核对系统位置…"
-            case .verified(.matched(let meters)): "系统位置匹配 · 相距约 \(meters) 米"
-            case .verified(.timedOut(let meters?)): "核对超时 · 系统位置仍相距约 \(meters) 米"
-            case .verified(.timedOut(nil)): "核对超时 · 未获得足够精确的新位置"
-            case .verified(.unavailable): "已提交 · 无法获取系统位置"
             case .paused: "发送已暂停 · 等待设备就绪"
             case .retrying: "蓝牙写入失败 · 正在重试"
             }
@@ -174,7 +168,6 @@ final class HHJBluetoothController: ObservableObject {
     private(set) var streamingTarget: LocationSelection?
     private var streamDevice: UUID?
     private var foreground = true
-    private var verifier: LocationVerifier?
     private var awaitingSubmission = false
     private var supportsWriteResponse = false
     @Published private(set) var writeReceipt = "尚未检测"
@@ -224,24 +217,16 @@ final class HHJBluetoothController: ObservableObject {
         try transport.write(payload, characteristicUUID: HHJProtocolConstants.locationWrite,
                             withResponse: false, identifier: identifier)
         if awaitingSubmission && delivery != .waiting {
-            verifier?.cancel()
             delivery = .waiting
         }
     }
 
     private func didSubmitLocation() {
-        guard awaitingSubmission, let selection = streamingTarget else { return }
+        guard awaitingSubmission, streamingTarget != nil else { return }
         awaitingSubmission = false
         guard delivery == .waiting || delivery == .retrying else { return }
         log(.info, "定位数据已提交至蓝牙 32E1")
-        guard foreground else { delivery = .submitted; return }
-        delivery = .checking
-        if verifier == nil { verifier = LocationVerifier() }
-        verifier?.start(selection) { [weak self] result in
-            guard let self else { return }
-            self.delivery = .verified(result)
-            if let message = self.delivery.message { self.log(.info, message) }
-        }
+        delivery = .submitted
     }
 
     private func sendTick() {
@@ -250,7 +235,6 @@ final class HHJBluetoothController: ObservableObject {
             try submitCurrentTarget()
         } catch {
             awaitingSubmission = false
-            verifier?.cancel()
             if delivery != .retrying { log(.warning, "持续发送暂未完成：\(error.localizedDescription)") }
             delivery = .retrying
         }
@@ -272,7 +256,6 @@ final class HHJBluetoothController: ObservableObject {
         locationStreamingTask = nil
         requestID = UUID()
         if supportsWriteResponse { writeReceipt = pendingResponseID == nil ? "支持，尚未发送" : "本次未请求回执" }
-        verifier?.cancel()
         awaitingSubmission = false
         if streamingTarget != nil { delivery = .paused }
     }
@@ -296,8 +279,6 @@ final class HHJBluetoothController: ObservableObject {
         let returning = value && !foreground
         foreground = value
         if !value {
-            verifier?.cancel()
-            if delivery == .checking { delivery = .submitted }
             // Keep Bluetooth running while iOS grants execution time.
             sendTick()
             return
@@ -424,7 +405,7 @@ final class HHJBluetoothController: ObservableObject {
                     sendTick()
                 } else {
                     if responseID == requestID { writeReceipt = "蓝牙写入已确认" }
-                    log(.info, "32E1 蓝牙写入已确认，定位结果由系统位置单独核对")
+                    log(.info, "32E1 蓝牙写入已确认")
                 }
                 return
             }

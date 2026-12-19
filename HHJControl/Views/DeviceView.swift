@@ -136,16 +136,21 @@ struct AdvancedView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section("当前位置") {
+                Section("当前选点") {
                     LabeledContent("纬度", value: String(format: "%.6f", model.selection.wgs84Latitude))
                     LabeledContent("经度", value: String(format: "%.6f", model.selection.wgs84Longitude))
                     LabeledContent("海拔", value: String(format: "%.1f", model.selection.altitude))
                     Button("手动设置") { showEditor = true }
                 }
 
+                LocationSourceSection()
+
                 Section("设备") {
                     LabeledContent("连接状态", value: bluetooth.canSendLocation ? "已连接" : bluetooth.state.title)
                     if bluetooth.canSendLocation {
+                        if let message = bluetooth.delivery.message {
+                            LabeledContent("发送状态", value: message)
+                        }
                         LabeledContent("定位写入回执", value: bluetooth.writeReceipt)
                         LabeledContent("定位通道", value: bluetooth.channelDetails)
                     }

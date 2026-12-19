@@ -105,14 +105,8 @@ struct LocationView: View {
                             .contentShape(Rectangle())
                             .buttonStyle(.plain)
                         }
-                        if let status = transmissionStatus {
-                            Text(status)
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
                         Button {
-                            model.sendSelection()
+                            if model.sendSelection() { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
                         } label: {
                             Label("设置定位", systemImage: "location.circle.fill")
                                 .frame(maxWidth: .infinity)
@@ -158,17 +152,6 @@ struct LocationView: View {
                 showConnectionNotice = false
             }
         }
-    }
-
-    private var transmissionStatus: String? {
-        guard let target = bluetooth.streamingTarget else { return nil }
-        let current = model.selection
-        guard current.wgs84Latitude == target.wgs84Latitude,
-              current.wgs84Longitude == target.wgs84Longitude,
-              current.altitude == target.altitude else {
-            return "当前选点尚未发送"
-        }
-        return bluetooth.delivery.message
     }
 }
 

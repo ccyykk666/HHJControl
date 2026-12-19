@@ -40,15 +40,7 @@ struct CoordinateChecks {
         let sentence = String(decoding: data, as: UTF8.self)
         precondition(sentence.contains("$GPGGA,230405.0,") && sentence.contains("$GPRMC,230405.0,A,"))
         precondition(sentence.contains(",310126,"))
-        let target = CLLocation(latitude: 22, longitude: 113)
-        func sample(_ offset: Double, _ accuracy: Double) -> Double? {
-            let fix = CLLocation(coordinate: target.coordinate, altitude: 0, horizontalAccuracy: accuracy,
-                                 verticalAccuracy: 5, timestamp: instant.addingTimeInterval(offset))
-            return LocationVerifier.distance(fix, to: target, since: instant, now: instant.addingTimeInterval(8))
-        }
-        precondition(sample(-1, 5) == nil && sample(1, 5) == nil)
-        precondition(sample(7, 100) == nil && sample(7, 5) == 0)
         try runStreamChecks()
-        print("Coordinate, UTC, verification and BLE stream checks passed")
+        print("Coordinate, UTC and BLE stream checks passed")
     }
 }
