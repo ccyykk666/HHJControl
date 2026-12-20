@@ -4,11 +4,13 @@ import UIKit
 struct LocationView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var bluetooth: HHJBluetoothController
-    let ready: Bool
-    @State private var panelVisible = false
-    @State private var nextTab: AppModel.Tab?
-    @State private var detent = MapPanel.expanded
+    @EnvironmentObject private var store: AppDataStore
+    @State private var collapsed = false
+    @State private var cardWidth: CGFloat = 0
+    @State private var detailsHeight: CGFloat = 0
+    @GestureState(resetTransaction: Transaction(animation: .snappy)) private var dragY: CGFloat = 0
     @State private var showDevices = false
+    @State private var favoriteAnimationTrigger = 0
     @State private var showConnectionNotice = false
     @State private var connectionNoticeTask: Task<Void, Never>?
 
@@ -82,129 +84,72 @@ struct LocationView: View {
                         .fixedSize()
                         .glassEffect(.regular, in: .capsule)
                     }
+
+                    locationCard
+                        .frame(maxWidth: .infinity)
+                        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { cardWidth = $0 }
                 }
-                .safeAreaPadding(.horizontal)
-                .padding(.bottom, (detent == MapPanel.collapsed ? MapPanel.smallHeight : MapPanel.fullHeight) + 12)
-                .animation(.snappy, value: detent)
+                .safeAreaPadding(.horizontal).padding(.top, 8).padding(.bottom, 6)
             }
             .toolbar(.hidden, for: .navigationBar)
-            .onAppear { presentPanelIfReady() }
-            .onChange(of: ready) { _, _ in presentPanelIfReady() }
-            .sheet(isPresented: $panelVisible, onDismiss: {
-                if let target = nextTab {
-                    nextTab = nil
-                    model.selectedTab = target
-                }
-            }) {
-                MapPanel(detent: $detent) { target in
-                    nextTab = target
-                    panelVisible = false
-                }
-                    .presentationDetents([MapPanel.collapsed, MapPanel.expanded], selection: $detent)
-                    .presentationDragIndicator(.visible)
-                    .presentationBackgroundInteraction(.enabled)
-                    .presentationCompactAdaptation(.none)
-                    .interactiveDismissDisabled()
-                    .sheet(isPresented: $showDevices) { DeviceView() }
-                    .alert("提示", isPresented: Binding(
-                        get: { model.notice != nil },
-                        set: { if !$0 { model.notice = nil } }
-                    )) {
-                        Button("好", role: .cancel) { model.notice = nil }
-                    } message: { Text(model.notice ?? "") }
-            }
+            .sheet(isPresented: $showDevices) { DeviceView() }
             .onChange(of: bluetooth.state) { _, state in
                 guard state == .ready, !showDevices else { return }
                 showConnectedNotice()
             }
+            .onAppear { collapsed = false }
             .onDisappear {
                 connectionNoticeTask?.cancel()
             }
         }
     }
 
-    private func presentPanelIfReady() {
-        guard ready, model.selectedTab == .location, nextTab == nil, !panelVisible else { return }
-        detent = MapPanel.expanded
-        panelVisible = true
-    }
-
-    private func showConnectedNotice() {
-        connectionNoticeTask?.cancel()
-        withAnimation(.easeOut(duration: 0.2)) {
-            showConnectionNotice = true
-        }
-        connectionNoticeTask = Task { @MainActor in
-            try? await Task.sleep(for: .milliseconds(1_500))
-            guard !Task.isCancelled else { return }
-            withAnimation(.easeIn(duration: 0.2)) {
-                showConnectionNotice = false
+    private var locationCard: some View {
+        let height = max(detailsHeight, 1)
+        let progress = min(1, max(0, (collapsed ? 0 : 1) - dragY / height))
+        return VStack(spacing: 0) {
+            Button {
+                withAnimation(.snappy) { collapsed.toggle() }
+            } label: {
+                Capsule()
+                    .fill(.secondary.opacity(0.55))
+                    .frame(width: 38, height: 5)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: 44 - 18 * progress)
+                    .contentShape(Rectangle())
             }
+            .buttonStyle(.plain)
+            .accessibilityLabel(collapsed ? "展开地点信息" : "收起地点信息")
+            details
+                .padding(.horizontal, 18)
+                .padding(.bottom, 16)
+                .frame(width: cardWidth > 0 ? cardWidth : nil)
+                .fixedSize(horizontal: false, vertical: true)
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { detailsHeight = $0 }
+                .frame(height: detailsHeight > 0 ? detailsHeight * progress : nil, alignment: .top)
+                .opacity(progress)
+                .clipped()
+                .allowsHitTesting(!collapsed && dragY == 0)
+                .accessibilityHidden(collapsed)
         }
-    }
-}
-
-private struct MapPanel: View {
-    static let smallHeight: CGFloat = 82
-    static let fullHeight: CGFloat = 248
-    static let collapsed = PresentationDetent.height(smallHeight)
-    static let expanded = PresentationDetent.height(fullHeight)
-
-    @EnvironmentObject private var model: AppModel
-    @EnvironmentObject private var bluetooth: HHJBluetoothController
-    @EnvironmentObject private var store: AppDataStore
-    @Binding var detent: PresentationDetent
-    let switchTab: (AppModel.Tab) -> Void
-    @State private var favoriteAnimationTrigger = 0
-
-    var body: some View {
-        GeometryReader { proxy in
-            let space = max(0, proxy.size.height - Self.smallHeight)
-            VStack(spacing: 0) {
-                details
-                    .padding(.horizontal, 20)
-                    .dynamicTypeSize(...DynamicTypeSize.xLarge)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(height: space, alignment: .bottom)
-                    .opacity(min(1, space / 120))
-                    .clipped()
-                    .allowsHitTesting(detent == Self.expanded)
-                    .accessibilityHidden(detent == Self.collapsed)
-                HStack(spacing: 0) {
-                    tab(.location, "定位", "location.fill")
-                    tab(.favorites, "收藏", "star.fill")
-                    tab(.advanced, "高级", "slider.horizontal.3")
-                    tab(.search, "搜索", "magnifyingglass")
+        .frame(width: cardWidth > 0 ? min(cardWidth, 88 + max(0, cardWidth - 88) * progress) : nil)
+        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .glassEffect(.regular, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .contentShape(Rectangle())
+        .highPriorityGesture(
+            DragGesture(minimumDistance: 10, coordinateSpace: .global)
+                .updating($dragY) { value, offset, _ in
+                    if abs(value.translation.height) > abs(value.translation.width) {
+                        offset = value.translation.height
+                    }
                 }
-                .padding(.horizontal, 10)
-                .padding(.top, 12)
-                .frame(height: Self.smallHeight)
-                .dynamicTypeSize(...DynamicTypeSize.xxLarge)
-            }
-        }
-    }
-
-    private func tab(_ tab: AppModel.Tab, _ title: String, _ symbol: String) -> some View {
-        let selected = tab == model.selectedTab
-        return Button {
-            if selected {
-                withAnimation { detent = Self.expanded }
-            } else {
-                switchTab(tab)
-            }
-        } label: {
-            VStack(spacing: 3) {
-                Image(systemName: symbol).font(.system(size: 21, weight: .medium))
-                Text(title).font(.caption2.weight(.medium))
-            }
-            .frame(maxWidth: .infinity, minHeight: 54)
-            .foregroundStyle(selected ? Color.accentColor : Color.primary)
-            .background(selected ? Color.primary.opacity(0.08) : Color.clear, in: Capsule())
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-        .accessibilityLabel(title)
-        .accessibilityAddTraits(selected ? .isSelected : [])
+                .onEnded { value in
+                    guard abs(value.translation.height) > abs(value.translation.width) else { return }
+                    let travel = value.predictedEndTranslation.height
+                    guard abs(travel) > height * 0.35 else { return }
+                    withAnimation(.snappy) { collapsed = travel > 0 }
+                }
+        )
     }
 
     private var details: some View {
@@ -241,6 +186,20 @@ private struct MapPanel: View {
             }
             .buttonStyle(.glassProminent).controlSize(.large)
             .disabled(!bluetooth.canSendLocation || !model.selection.isValid)
+        }
+    }
+
+    private func showConnectedNotice() {
+        connectionNoticeTask?.cancel()
+        withAnimation(.easeOut(duration: 0.2)) {
+            showConnectionNotice = true
+        }
+        connectionNoticeTask = Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(1_500))
+            guard !Task.isCancelled else { return }
+            withAnimation(.easeIn(duration: 0.2)) {
+                showConnectionNotice = false
+            }
         }
     }
 }
