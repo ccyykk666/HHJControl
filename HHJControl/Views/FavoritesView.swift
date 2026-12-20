@@ -11,62 +11,58 @@ struct FavoritesView: View {
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
-                Picker("内容", selection: $segment) { ForEach(Segment.allCases) { Text($0.rawValue).tag($0) } }
-                    .pickerStyle(.segmented).padding()
-                if segment == .favorites { favoritesList } else { recordsList }
+                Picker("内容", selection: $segment) {
+                    ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
+                }
+                .pickerStyle(.segmented)
+                .padding(.horizontal, 16)
+                .padding(.top, 8)
+
+                List {
+                    if segment == .favorites {
+                        ForEach(store.favorites) { place in
+                            placeRow(place.name, selection: place.selection)
+                                .swipeActions(edge: .leading) {
+                                    Button("编辑") { editingPlace = place }.tint(.blue)
+                                }
+                        }
+                        .onDelete(perform: store.removeFavorite)
+                    } else {
+                        ForEach(store.records) { record in
+                            placeRow(record.selection.address, selection: record.selection)
+                        }
+                        .onDelete(perform: store.removeRecord)
+                    }
+                }
+                .listStyle(.insetGrouped)
+                .contentMargins(.top, 12, for: .scrollContent)
+                .scrollContentBackground(.hidden)
+                .overlay {
+                    if segment == .favorites && store.favorites.isEmpty {
+                        ContentUnavailableView("暂无收藏", systemImage: "star")
+                    } else if segment == .recent && store.records.isEmpty {
+                        ContentUnavailableView("暂无记录", systemImage: "clock")
+                    }
+                }
             }
+            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("地点")
             .sheet(item: $editingPlace) { place in FavoriteEditor(place: place) }
         }
     }
 
-    private var favoritesList: some View {
-        Group {
-            if store.favorites.isEmpty { ContentUnavailableView("暂无收藏", systemImage: "star") }
-            else {
-                List {
-                    ForEach(store.favorites) { place in
-                        PlaceListButton(
-                            title: place.name,
-                            subtitle: coordinates(place.selection),
-                            distanceText: distance(to: place.selection),
-                            showsChevron: true
-                        ) {
-                            model.load(place.selection)
-                        }
-                        .swipeActions(edge: .leading) {
-                            Button("编辑") { editingPlace = place }.tint(.blue)
-                        }
-                    }.onDelete(perform: store.removeFavorite)
-                }
-            }
-        }
-    }
-
-    private var recordsList: some View {
-        Group {
-            if store.records.isEmpty { ContentUnavailableView("暂无记录", systemImage: "clock") }
-            else {
-                List {
-                    ForEach(store.records) { record in
-                        PlaceListButton(
-                            title: record.selection.address,
-                            subtitle: coordinates(record.selection),
-                            distanceText: distance(to: record.selection),
-                            showsChevron: true
-                        ) {
-                            model.load(record.selection)
-                        }
-                    }.onDelete(perform: store.removeRecord)
-                }
-            }
-        }
-    }
-
-    private func coordinates(_ selection: LocationSelection) -> String {
+    private func placeRow(_ title: String, selection: LocationSelection) -> some View {
         let latitude = CoordinateLabel.latitude(selection.wgs84Latitude)
         let longitude = CoordinateLabel.longitude(selection.wgs84Longitude)
-        return "\(latitude)  \(longitude)\n" + String(format: "海拔 %.1f 米", selection.altitude)
+        return PlaceListButton(
+            title: title,
+            subtitle: latitude + "  " + longitude,
+            altitudeText: String(format: "海拔 %.1f 米", selection.altitude),
+            distanceText: distance(to: selection),
+            showsChevron: true
+        ) {
+            model.load(selection)
+        }
     }
 
     private func distance(to selection: LocationSelection) -> String? {

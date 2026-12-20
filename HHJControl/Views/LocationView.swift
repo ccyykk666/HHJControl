@@ -5,10 +5,6 @@ struct LocationView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var bluetooth: HHJBluetoothController
     @EnvironmentObject private var store: AppDataStore
-    @State private var collapsed = false
-    @State private var cardWidth: CGFloat = 0
-    @State private var detailsHeight: CGFloat = 0
-    @GestureState(resetTransaction: Transaction(animation: .snappy)) private var dragY: CGFloat = 0
     @State private var showDevices = false
     @State private var favoriteAnimationTrigger = 0
     @State private var showConnectionNotice = false
@@ -85,9 +81,50 @@ struct LocationView: View {
                         .glassEffect(.regular, in: .capsule)
                     }
 
-                    locationCard
-                        .frame(maxWidth: .infinity)
-                        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { cardWidth = $0 }
+                    VStack(alignment: .leading, spacing: 13) {
+                        HStack(alignment: .top) {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(model.selection.address).font(.headline).lineLimit(2)
+                                Text(model.administrativeArea)
+                                    .font(.caption)
+                                    .foregroundStyle(.secondary)
+                                    .lineLimit(2)
+                            }
+                            Spacer()
+                            Button {
+                                store.toggleFavorite(model.selection)
+                                UIImpactFeedbackGenerator(style: .light).impactOccurred()
+                                favoriteAnimationTrigger += 1
+                            } label: {
+                                Image(systemName: store.isFavorite(model.selection) ? "star.fill" : "star")
+                                    .font(.title3)
+                                    .symbolEffect(.bounce, value: favoriteAnimationTrigger)
+                                    .foregroundStyle(store.isFavorite(model.selection) ? .orange : .primary)
+                            }
+                            .frame(width: 44, height: 44)
+                            .contentShape(Rectangle())
+                            .buttonStyle(.plain)
+                        }
+                        Button {
+                            if model.sendSelection() { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
+                        } label: {
+                            Label("设置定位", systemImage: "location.circle.fill")
+                                .frame(maxWidth: .infinity)
+                                .font(.headline)
+                        }
+                        .buttonStyle(.glassProminent).controlSize(.large)
+                        .disabled(!bluetooth.canSendLocation || !model.selection.isValid)
+                    }
+                    .padding(18)
+                    .glassEffect(
+                        .regular,
+                        in: ConcentricRectangle(
+                            topLeadingCorner: .concentric(minimum: 28),
+                            topTrailingCorner: .concentric(minimum: 28),
+                            bottomLeadingCorner: .concentric(minimum: 28),
+                            bottomTrailingCorner: .concentric(minimum: 28)
+                        )
+                    )
                 }
                 .safeAreaPadding(.horizontal).padding(.top, 8).padding(.bottom, 6)
             }
@@ -97,95 +134,9 @@ struct LocationView: View {
                 guard state == .ready, !showDevices else { return }
                 showConnectedNotice()
             }
-            .onAppear { collapsed = false }
             .onDisappear {
                 connectionNoticeTask?.cancel()
             }
-        }
-    }
-
-    private var locationCard: some View {
-        let height = max(detailsHeight, 1)
-        let progress = min(1, max(0, (collapsed ? 0 : 1) - dragY / height))
-        return VStack(spacing: 0) {
-            Button {
-                withAnimation(.snappy) { collapsed.toggle() }
-            } label: {
-                Capsule()
-                    .fill(.secondary.opacity(0.55))
-                    .frame(width: 38, height: 5)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: 44 - 18 * progress)
-                    .contentShape(Rectangle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel(collapsed ? "展开地点信息" : "收起地点信息")
-            details
-                .padding(.horizontal, 18)
-                .padding(.bottom, 16)
-                .frame(width: cardWidth > 0 ? cardWidth : nil)
-                .fixedSize(horizontal: false, vertical: true)
-                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { detailsHeight = $0 }
-                .frame(height: detailsHeight > 0 ? detailsHeight * progress : nil, alignment: .top)
-                .opacity(progress)
-                .clipped()
-                .allowsHitTesting(!collapsed && dragY == 0)
-                .accessibilityHidden(collapsed)
-        }
-        .frame(width: cardWidth > 0 ? min(cardWidth, 88 + max(0, cardWidth - 88) * progress) : nil)
-        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
-        .glassEffect(.regular, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
-        .contentShape(Rectangle())
-        .highPriorityGesture(
-            DragGesture(minimumDistance: 10, coordinateSpace: .global)
-                .updating($dragY) { value, offset, _ in
-                    if abs(value.translation.height) > abs(value.translation.width) {
-                        offset = value.translation.height
-                    }
-                }
-                .onEnded { value in
-                    guard abs(value.translation.height) > abs(value.translation.width) else { return }
-                    let travel = value.predictedEndTranslation.height
-                    guard abs(travel) > height * 0.35 else { return }
-                    withAnimation(.snappy) { collapsed = travel > 0 }
-                }
-        )
-    }
-
-    private var details: some View {
-        VStack(alignment: .leading, spacing: 13) {
-            HStack(alignment: .top) {
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(model.selection.address).font(.headline).lineLimit(2)
-                    Text(model.administrativeArea)
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(2)
-                }
-                Spacer()
-                Button {
-                    store.toggleFavorite(model.selection)
-                    UIImpactFeedbackGenerator(style: .light).impactOccurred()
-                    favoriteAnimationTrigger += 1
-                } label: {
-                    Image(systemName: store.isFavorite(model.selection) ? "star.fill" : "star")
-                        .font(.title3)
-                        .symbolEffect(.bounce, value: favoriteAnimationTrigger)
-                        .foregroundStyle(store.isFavorite(model.selection) ? .orange : .primary)
-                }
-                .frame(width: 44, height: 44)
-                .contentShape(Rectangle())
-                .buttonStyle(.plain)
-            }
-            Button {
-                if model.sendSelection() { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
-            } label: {
-                Label("设置定位", systemImage: "location.circle.fill")
-                    .frame(maxWidth: .infinity)
-                    .font(.headline)
-            }
-            .buttonStyle(.glassProminent).controlSize(.large)
-            .disabled(!bluetooth.canSendLocation || !model.selection.isValid)
         }
     }
 
