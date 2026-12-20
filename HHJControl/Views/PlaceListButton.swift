@@ -3,7 +3,7 @@ import SwiftUI
 struct PlaceListButton: View {
     let title: String
     let subtitle: String
-    var status: String? = nil
+    var distanceText: String? = nil
     var showsChevron = false
     let action: () -> Void
 
@@ -21,10 +21,10 @@ struct PlaceListButton: View {
                             .font(.subheadline.monospacedDigit())
                             .foregroundStyle(Color(uiColor: .secondaryLabel))
                     }
-                    if typeSize.isAccessibilitySize { statusLabel }
+                    if typeSize.isAccessibilitySize { distanceLabel }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                if !typeSize.isAccessibilitySize { statusLabel }
+                if !typeSize.isAccessibilitySize { distanceLabel }
                 if showsChevron {
                     Image(systemName: "chevron.forward")
                         .font(.footnote.weight(.semibold))
@@ -39,9 +39,9 @@ struct PlaceListButton: View {
         .buttonStyle(.plain)
     }
 
-    @ViewBuilder private var statusLabel: some View {
-        if let status {
-            Text(status)
+    @ViewBuilder private var distanceLabel: some View {
+        if let distanceText {
+            Text(distanceText)
                 .font(.footnote)
                 .foregroundStyle(Color(uiColor: .secondaryLabel))
                 .fixedSize(horizontal: true, vertical: false)

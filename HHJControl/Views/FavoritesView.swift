@@ -29,7 +29,7 @@ struct FavoritesView: View {
                         PlaceListButton(
                             title: place.name,
                             subtitle: coordinates(place.selection),
-                            status: distance(to: place.selection),
+                            distanceText: distance(to: place.selection),
                             showsChevron: true
                         ) {
                             model.load(place.selection)
@@ -52,7 +52,7 @@ struct FavoritesView: View {
                         PlaceListButton(
                             title: record.selection.address,
                             subtitle: coordinates(record.selection),
-                            status: record.result == .success ? "已请求" : "失败",
+                            distanceText: distance(to: record.selection),
                             showsChevron: true
                         ) {
                             model.load(record.selection)
