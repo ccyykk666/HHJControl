@@ -34,6 +34,7 @@ struct FavoritesView: View {
                     ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
                 }
                 .pickerStyle(.segmented)
+                .glassEffect(.regular.interactive(), in: .capsule)
                 .padding(.horizontal, 20)
                 .padding(.top, 6)
                 .padding(.bottom, 10)
