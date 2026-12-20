@@ -65,7 +65,7 @@ func runStreamChecks() throws {
     precondition(controller.delivery == .waiting && radio.packets.isEmpty)
     radio.writable = true
     radio.eventHandler?(.readyForWrite(device))
-    precondition(controller.delivery == .submitted && radio.packets.count == 1)
+    precondition(controller.delivery == .submitted && radio.packets.count == 1 && controller.deliveryConfirmationCount == 1)
     precondition(String(decoding: radio.packets[0], as: UTF8.self).contains("3000.000000,N,04000.000000,E"))
 
     // Pacing defers a rapid target switch within minimumWriteInterval.
@@ -79,8 +79,9 @@ func runStreamChecks() throws {
     precondition(controller.delivery == .paused)
     radio.authenticate(device, responses: true)
     precondition(radio.modes == [false, true])
+    precondition(controller.deliveryConfirmationCount == 1)
     radio.eventHandler?(.writeCompleted(device, characteristic: HHJProtocolConstants.locationWrite, error: nil))
-    precondition(controller.writeReceipt == "蓝牙写入已确认" && controller.delivery == .submitted)
+    precondition(controller.writeReceipt == "蓝牙写入已确认" && controller.delivery == .submitted && controller.deliveryConfirmationCount == 2)
 
     // Write-response rejection falls back to unacknowledged writes.
     clock = clock.addingTimeInterval(1.0)

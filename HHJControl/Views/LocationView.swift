@@ -5,10 +5,18 @@ struct LocationView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var bluetooth: HHJBluetoothController
     @EnvironmentObject private var store: AppDataStore
+    private enum SendFeedback: Equatable {
+        case idle, sending, sent
+    }
+
     @State private var showDevices = false
     @State private var favoriteAnimationTrigger = 0
     @State private var showConnectionNotice = false
     @State private var connectionNoticeTask: Task<Void, Never>?
+    @State private var sendFeedback: SendFeedback = .idle
+    @State private var sendFeedbackTask: Task<Void, Never>?
+    @State private var sendBaselineConfirmation = 0
+    @State private var sendStartedAt: Date?
 
     var body: some View {
         NavigationStack {
@@ -108,14 +116,30 @@ struct LocationView: View {
                             .buttonStyle(.plain)
                         }
                         Button {
-                            if model.sendSelection() { UIImpactFeedbackGenerator(style: .light).impactOccurred() }
+                            triggerSendLocation()
                         } label: {
-                            Label("设置定位", systemImage: "location.circle.fill")
-                                .frame(maxWidth: .infinity)
-                                .font(.headline)
+                            ZStack {
+                                Label("设置定位", systemImage: "location.circle.fill")
+                                    .opacity(0)
+                                switch sendFeedback {
+                                case .idle:
+                                    Label("设置定位", systemImage: "location.circle.fill")
+                                case .sending:
+                                    HStack(spacing: 8) {
+                                        ProgressView()
+                                            .controlSize(.small)
+                                            .tint(.white)
+                                        Text("正在发送")
+                                    }
+                                case .sent:
+                                    Label("已发送", systemImage: "checkmark.circle.fill")
+                                }
+                            }
+                            .frame(maxWidth: .infinity)
+                            .font(.headline)
                         }
                         .buttonStyle(.glassProminent).controlSize(.large)
-                        .disabled(!bluetooth.canSendLocation || !model.selection.isValid || model.isSettlingMapSelection)
+                        .disabled(!bluetooth.canSendLocation || !model.selection.isValid || model.isSettlingMapSelection || sendFeedback == .sending)
                     }
                     .padding(18)
                     .glassEffect(
@@ -136,9 +160,80 @@ struct LocationView: View {
                 guard state == .ready, !showDevices else { return }
                 showConnectedNotice()
             }
+            .onChange(of: bluetooth.deliveryConfirmationCount) { _, count in
+                guard sendFeedback == .sending, count > sendBaselineConfirmation else { return }
+                completeSendFeedback()
+            }
+            .onChange(of: bluetooth.canSendLocation) { _, canSend in
+                if !canSend { resetSendFeedback() }
+            }
+            .onChange(of: model.selection.id) { _, _ in
+                resetSendFeedback()
+            }
+            .onChange(of: model.isSettlingMapSelection) { _, settling in
+                if settling { resetSendFeedback() }
+            }
             .onDisappear {
                 connectionNoticeTask?.cancel()
+                sendFeedbackTask?.cancel()
             }
+        }
+    }
+
+    private func triggerSendLocation() {
+        guard sendFeedback != .sending else { return }
+        let baseline = bluetooth.deliveryConfirmationCount
+        guard model.sendSelection() else { return }
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        sendFeedbackTask?.cancel()
+        sendBaselineConfirmation = baseline
+        sendStartedAt = Date()
+        withAnimation(.easeInOut(duration: 0.18)) {
+            sendFeedback = .sending
+        }
+        if bluetooth.deliveryConfirmationCount > baseline {
+            completeSendFeedback()
+            return
+        }
+        sendFeedbackTask = Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(2_500))
+            guard !Task.isCancelled, sendFeedback == .sending else { return }
+            if bluetooth.delivery == .submitted {
+                completeSendFeedback()
+            } else {
+                resetSendFeedback()
+            }
+        }
+    }
+
+    private func completeSendFeedback() {
+        sendFeedbackTask?.cancel()
+        let elapsed = Date().timeIntervalSince(sendStartedAt ?? Date())
+        let remainingSpinnerMs = max(0, Int(((0.35 - elapsed) * 1_000).rounded(.up)))
+        sendFeedbackTask = Task { @MainActor in
+            if remainingSpinnerMs > 0 {
+                try? await Task.sleep(for: .milliseconds(remainingSpinnerMs))
+                guard !Task.isCancelled, sendFeedback == .sending else { return }
+            }
+            withAnimation(.easeInOut(duration: 0.18)) {
+                sendFeedback = .sent
+            }
+            UINotificationFeedbackGenerator().notificationOccurred(.success)
+            try? await Task.sleep(for: .milliseconds(1_800))
+            guard !Task.isCancelled, sendFeedback == .sent else { return }
+            withAnimation(.easeInOut(duration: 0.2)) {
+                sendFeedback = .idle
+            }
+        }
+    }
+
+    private func resetSendFeedback() {
+        sendFeedbackTask?.cancel()
+        sendFeedbackTask = nil
+        sendStartedAt = nil
+        guard sendFeedback != .idle else { return }
+        withAnimation(.easeInOut(duration: 0.15)) {
+            sendFeedback = .idle
         }
     }
 

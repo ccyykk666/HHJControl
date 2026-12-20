@@ -193,6 +193,7 @@ final class HHJBluetoothController: ObservableObject {
     private var supportsWriteResponse = false
     @Published private(set) var writeReceipt = "尚未检测"
     @Published private(set) var channelDetails = ""
+    @Published private(set) var deliveryConfirmationCount = 0
     private var requestID = UUID()
     private var pendingResponseID: UUID?
 
@@ -275,6 +276,9 @@ final class HHJBluetoothController: ObservableObject {
         guard delivery == .waiting || delivery == .retrying else { return }
         log(.info, "定位数据已提交至蓝牙 32E1")
         delivery = .submitted
+        if pendingResponseID != requestID {
+            deliveryConfirmationCount += 1
+        }
     }
 
     private func sendTick() {
@@ -609,7 +613,10 @@ final class HHJBluetoothController: ObservableObject {
                     log(.warning, "32E1 写入回执报错：\(error)，改用无响应写入")
                     if foreground { sendTick() }
                 } else {
-                    if responseID == requestID { writeReceipt = "蓝牙写入已确认" }
+                    if responseID == requestID {
+                        writeReceipt = "蓝牙写入已确认"
+                        deliveryConfirmationCount += 1
+                    }
                     log(.info, "32E1 蓝牙写入已确认")
                 }
                 if backgroundHandoffPending && !foreground && writesForCurrentTarget >= 2 {
