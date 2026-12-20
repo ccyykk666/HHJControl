@@ -146,13 +146,6 @@ struct AdvancedView: View {
 
                 Section("设备") {
                     LabeledContent("连接状态", value: bluetooth.canSendLocation ? "已连接" : bluetooth.state.title)
-                    if bluetooth.canSendLocation {
-                        if let message = bluetooth.delivery.message {
-                            LabeledContent("发送状态", value: message)
-                        }
-                        LabeledContent("定位写入回执", value: bluetooth.writeReceipt)
-                        LabeledContent("定位通道", value: bluetooth.channelDetails)
-                    }
                     if bluetooth.connectedIdentifier != nil {
                         Button("断开连接", role: .destructive) { bluetooth.disconnect() }
                         if !bluetooth.canSendLocation {
