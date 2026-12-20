@@ -2,19 +2,25 @@ import SwiftUI
 import UIKit
 
 struct SoftHeaderBackdrop: View {
+    var active: Bool = true
+
     var body: some View {
         ZStack {
             VariableBlurBackdropView()
             LinearGradient(
                 stops: [
-                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.68), location: 0),
-                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.58), location: 0.62),
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.72), location: 0),
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.68), location: 0.66),
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.28), location: 0.84),
                     .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
                 ],
                 startPoint: .top,
                 endPoint: .bottom
             )
         }
+        .padding(.top, -180)
+        .padding(.bottom, -6)
+        .opacity(active ? 1 : 0)
         .allowsHitTesting(false)
     }
 }
@@ -30,7 +36,7 @@ private struct VariableBlurBackdropView: UIViewRepresentable {
 }
 
 private final class VariableBlurContainerView: UIView {
-    private let backdrop = MotusMapBlurLayer()
+    private let backdrop = MotusSoftTopBlurLayer() ?? MotusMapBlurLayer()
 
     override init(frame: CGRect) {
         super.init(frame: frame)

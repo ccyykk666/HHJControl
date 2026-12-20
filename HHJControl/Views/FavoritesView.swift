@@ -7,6 +7,7 @@ struct FavoritesView: View {
     @EnvironmentObject private var store: AppDataStore
     @State private var segment: Segment = .favorites
     @State private var editingPlace: SavedPlace?
+    @State private var isScrolled = false
 
     var body: some View {
         NavigationStack {
@@ -44,7 +45,7 @@ struct FavoritesView: View {
                     .padding(.horizontal, 20)
                     .padding(.top, 4)
                     .padding(.bottom, 18)
-                    .background(SoftHeaderBackdrop())
+                    .background(SoftHeaderBackdrop(active: isScrolled))
                     .textCase(nil)
                     .listRowInsets(EdgeInsets())
                 }
@@ -55,7 +56,17 @@ struct FavoritesView: View {
                 Color(uiColor: .systemGroupedBackground)
                     .ignoresSafeArea()
             }
-            .scrollEdgeEffectStyle(.soft, for: .all)
+            .scrollEdgeEffectHidden(true, for: .top)
+            .scrollEdgeEffectStyle(.soft, for: .bottom)
+            .onScrollGeometryChange(for: Bool.self) { geometry in
+                geometry.contentOffset.y + geometry.contentInsets.top > 44
+            } action: { _, scrolled in
+                if isScrolled != scrolled {
+                    withAnimation(.easeOut(duration: 0.16)) {
+                        isScrolled = scrolled
+                    }
+                }
+            }
             .overlay {
                 if segment == .favorites && store.favorites.isEmpty {
                     ContentUnavailableView("暂无收藏", systemImage: "star")

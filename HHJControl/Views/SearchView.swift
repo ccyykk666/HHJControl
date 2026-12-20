@@ -6,6 +6,7 @@ struct SearchView: View {
     @StateObject private var search = SearchService()
     @State private var showAllCities = false
     @State private var regionMode: SearchRegionMode = .domestic
+    @State private var isScrolled = false
 
     var body: some View {
         NavigationStack {
@@ -96,7 +97,7 @@ struct SearchView: View {
                     .padding(.horizontal, 20)
                     .padding(.top, 4)
                     .padding(.bottom, 18)
-                    .background(SoftHeaderBackdrop())
+                    .background(SoftHeaderBackdrop(active: isScrolled))
                     .textCase(nil)
                     .listRowInsets(EdgeInsets())
                 }
@@ -107,8 +108,18 @@ struct SearchView: View {
                 Color(uiColor: .systemGroupedBackground)
                     .ignoresSafeArea()
             }
-            .scrollEdgeEffectStyle(.soft, for: .all)
+            .scrollEdgeEffectHidden(true, for: .top)
+            .scrollEdgeEffectStyle(.soft, for: .bottom)
             .scrollDismissesKeyboard(.interactively)
+            .onScrollGeometryChange(for: Bool.self) { geometry in
+                geometry.contentOffset.y + geometry.contentInsets.top > 4
+            } action: { _, scrolled in
+                if isScrolled != scrolled {
+                    withAnimation(.easeOut(duration: 0.16)) {
+                        isScrolled = scrolled
+                    }
+                }
+            }
             .overlay { emptyStateOverlay }
             .navigationTitle("搜索")
             .searchable(text: $search.query, placement: .navigationBarDrawer(displayMode: .always), prompt: "地址或地点")
