@@ -54,6 +54,7 @@ struct CoordinateEditorView: View {
                     Text("纬度正为 N、负为 S，经度正为 E、负为 W。")
                 }
             }
+            .scrollEdgeEffectStyle(.soft, for: .all)
             .navigationTitle("经纬度与海拔")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

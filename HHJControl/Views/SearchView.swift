@@ -44,6 +44,7 @@ struct SearchView: View {
                                 }
                             }
                         }
+                        .scrollEdgeEffectStyle(.soft, for: .all)
                     } else if search.completions.isEmpty {
                         if let error = search.errorMessage { ContentUnavailableView("搜索失败", systemImage: "exclamationmark.magnifyingglass", description: Text(error)) }
                         else if search.isSearching {
@@ -67,6 +68,7 @@ struct SearchView: View {
                                 choose(result)
                             }
                         }
+                        .scrollEdgeEffectStyle(.soft, for: .all)
                     }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)

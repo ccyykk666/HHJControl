@@ -18,7 +18,9 @@ struct SettingsView: View {
                 LabeledContent("版本", value: version)
                 Link("国外地址来源:Geoapify", destination: URL(string: "https://www.geoapify.com/")!)
             }
-        }.navigationTitle("设置")
+        }
+        .scrollEdgeEffectStyle(.soft, for: .all)
+        .navigationTitle("设置")
     }
 
     private var bluetoothStatus: String {

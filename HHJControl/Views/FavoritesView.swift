@@ -28,7 +28,7 @@ struct FavoritesView: View {
             }
             .listStyle(.insetGrouped)
             .contentMargins(.top, 10, for: .scrollContent)
-            .scrollEdgeEffectStyle(.soft, for: .top)
+            .scrollEdgeEffectStyle(.soft, for: .all)
             .safeAreaBar(edge: .top) {
                 Picker("内容", selection: $segment) {
                     ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
@@ -87,6 +87,7 @@ private struct FavoriteEditor: View {
                 TextField("名称", text: $place.name)
                 TextField("海拔 -500...9000", text: $altitude).keyboardType(.numbersAndPunctuation)
             }
+            .scrollEdgeEffectStyle(.soft, for: .all)
             .navigationTitle("编辑收藏")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

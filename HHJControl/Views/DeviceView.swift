@@ -83,6 +83,7 @@ struct DeviceView: View {
                                 }
                             }
                         }
+                        .scrollEdgeEffectStyle(.soft, for: .all)
                         .frame(maxHeight: 280)
                         .padding(.top, 12)
                     }
@@ -170,6 +171,7 @@ struct AdvancedView: View {
                     }
                 }
             }
+            .scrollEdgeEffectStyle(.soft, for: .all)
             .navigationTitle("高级")
             .sheet(isPresented: $showEditor, onDismiss: {
                 if returnToMap {
