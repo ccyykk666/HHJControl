@@ -46,7 +46,7 @@ struct DeviceView: View {
                 .padding(.vertical, 14)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .background(
-                    Color(uiColor: .secondarySystemGroupedBackground),
+                    Color.primary.opacity(0.05),
                     in: RoundedRectangle(cornerRadius: 20, style: .continuous)
                 )
 
@@ -73,7 +73,7 @@ struct DeviceView: View {
                             .padding(.horizontal, 16)
                             .padding(.vertical, 14)
                             .background(
-                                Color(uiColor: .secondarySystemGroupedBackground),
+                                Color.primary.opacity(0.05),
                                 in: RoundedRectangle(cornerRadius: 20, style: .continuous)
                             )
                         } else {
@@ -112,7 +112,7 @@ struct DeviceView: View {
                             .scrollEdgeEffectStyle(.soft, for: .all)
                             .frame(maxHeight: 280)
                             .background(
-                                Color(uiColor: .secondarySystemGroupedBackground),
+                                Color.primary.opacity(0.05),
                                 in: RoundedRectangle(cornerRadius: 20, style: .continuous)
                             )
                         }
@@ -124,7 +124,6 @@ struct DeviceView: View {
             .padding(.bottom, 20)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-        .background(Color(uiColor: .systemGroupedBackground).ignoresSafeArea())
         .presentationDetents([.height(presentationHeight)])
         .onAppear(perform: beginScanningIfNeeded)
         .onChange(of: bluetooth.state) { _, state in
