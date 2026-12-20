@@ -9,70 +9,115 @@ struct SearchView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 0) {
-                Picker("搜索区域", selection: $regionMode) {
-                    ForEach(SearchRegionMode.allCases) { mode in
-                        Text(mode.rawValue).tag(mode)
-                    }
-                }
-                .pickerStyle(.segmented)
-                .padding(.horizontal, 16)
-                .padding(.vertical, 10)
-
-                Group {
-                    if search.query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                        ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text("输入地址、地标或商户名称。"))
-                    } else if !search.cities.isEmpty || !search.results.isEmpty {
-                        List {
+            List {
+                Section {
+                    if !trimmedQuery.isEmpty {
+                        if !search.cities.isEmpty || !search.results.isEmpty {
                             if !search.cities.isEmpty {
-                                Section("主要城市") {
-                                    ForEach(search.cities.prefix(showAllCities ? search.cities.count : 10)) { city in
+                                sectionTitleRow("主要城市", topPadding: 0)
+                                let visibleCities = Array(search.cities.prefix(showAllCities ? search.cities.count : 10))
+                                let hasToggle = search.cities.count > 10
+                                let totalRows = visibleCities.count + (hasToggle ? 1 : 0)
+
+                                ForEach(Array(visibleCities.enumerated()), id: \.element.id) { index, city in
+                                    groupedCardRow(index: index, total: totalRows) {
                                         placeButton(city)
                                     }
-                                    if search.cities.count > 10 {
-                                        Button(showAllCities ? "收起城市" : "更多城市") {
-                                            showAllCities.toggle()
+                                }
+                                if hasToggle {
+                                    groupedCardRow(index: visibleCities.count, total: totalRows) {
+                                        Button {
+                                            withAnimation(.snappy(duration: 0.2)) {
+                                                showAllCities.toggle()
+                                            }
+                                        } label: {
+                                            Text(showAllCities ? "收起城市" : "更多城市")
+                                                .frame(maxWidth: .infinity, minHeight: 36, alignment: .leading)
+                                                .contentShape(Rectangle())
                                         }
+                                        .buttonStyle(.plain)
+                                        .foregroundStyle(.tint)
                                     }
                                 }
                             }
+
                             if !search.results.isEmpty {
-                                Section {
-                                    ForEach(search.results) { place in placeButton(place) }
-                                } header: {
-                                    if !search.cities.isEmpty { Text("其他搜索结果") }
+                                if !search.cities.isEmpty {
+                                    sectionTitleRow("其他搜索结果", topPadding: 18)
+                                }
+                                ForEach(Array(search.results.enumerated()), id: \.element.id) { index, place in
+                                    groupedCardRow(index: index, total: search.results.count) {
+                                        placeButton(place)
+                                    }
+                                }
+                            }
+                        } else if !search.completions.isEmpty {
+                            if search.isSearching {
+                                HStack(spacing: 8) {
+                                    ProgressView()
+                                    Text("正在获取位置…")
+                                        .font(.subheadline)
+                                        .foregroundStyle(.secondary)
+                                }
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .padding(.horizontal, 24)
+                                .padding(.bottom, 8)
+                                .listRowInsets(EdgeInsets())
+                                .listRowSeparator(.hidden)
+                                .listRowBackground(Color.clear)
+                            } else if let error = search.errorMessage {
+                                Text(error)
+                                    .font(.callout)
+                                    .foregroundStyle(.secondary)
+                                    .frame(maxWidth: .infinity, alignment: .leading)
+                                    .padding(.horizontal, 24)
+                                    .padding(.bottom, 8)
+                                    .listRowInsets(EdgeInsets())
+                                    .listRowSeparator(.hidden)
+                                    .listRowBackground(Color.clear)
+                            }
+
+                            ForEach(Array(search.completions.enumerated()), id: \.element) { index, result in
+                                groupedCardRow(index: index, total: search.completions.count) {
+                                    PlaceListButton(title: result.title, subtitle: result.subtitle) {
+                                        choose(result)
+                                    }
                                 }
                             }
                         }
-                        .scrollEdgeEffectStyle(.soft, for: .all)
-                    } else if search.completions.isEmpty {
-                        if let error = search.errorMessage { ContentUnavailableView("搜索失败", systemImage: "exclamationmark.magnifyingglass", description: Text(error)) }
-                        else if search.isSearching {
-                            VStack(spacing: 12) {
-                                ProgressView()
-                                Text("正在搜索…")
-                                    .foregroundStyle(.secondary)
-                            }
-                            .frame(maxWidth: .infinity)
-                            .padding(.top, 32)
-                        }
-                        else { ContentUnavailableView("暂无结果", systemImage: "magnifyingglass") }
-                    } else {
-                        if search.isSearching {
-                            ProgressView("正在获取位置…")
-                        } else if let error = search.errorMessage {
-                            Text(error).font(.callout).foregroundStyle(.secondary)
-                        }
-                        List(search.completions, id: \.self) { result in
-                            PlaceListButton(title: result.title, subtitle: result.subtitle) {
-                                choose(result)
-                            }
-                        }
-                        .scrollEdgeEffectStyle(.soft, for: .all)
                     }
+                } header: {
+                    Picker("搜索区域", selection: $regionMode) {
+                        ForEach(SearchRegionMode.allCases) { mode in
+                            Text(mode.rawValue).tag(mode)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+                    .padding(.horizontal, 20)
+                    .padding(.top, 6)
+                    .padding(.bottom, 16)
+                    .background(
+                        LinearGradient(
+                            stops: [
+                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 0),
+                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.16),
+                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.70),
+                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
+                            ],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    )
+                    .textCase(nil)
+                    .listRowInsets(EdgeInsets())
                 }
-                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
             }
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .background(Color(uiColor: .systemGroupedBackground))
+            .scrollEdgeEffectStyle(.soft, for: .all)
+            .scrollDismissesKeyboard(.interactively)
+            .overlay { emptyStateOverlay }
             .navigationTitle("搜索")
             .searchable(text: $search.query, placement: .navigationBarDrawer(displayMode: .always), prompt: "地址或地点")
             .onSubmit(of: .search) { search.submit() }
@@ -81,6 +126,78 @@ struct SearchView: View {
             .onChange(of: regionMode) { _, _ in configureSearch() }
             .onDisappear { search.stop() }
         }
+    }
+
+    private var trimmedQuery: String {
+        search.query.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    @ViewBuilder
+    private var emptyStateOverlay: some View {
+        if trimmedQuery.isEmpty {
+            ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text("输入地址、地标或商户名称。"))
+                .allowsHitTesting(false)
+        } else if search.cities.isEmpty && search.results.isEmpty && search.completions.isEmpty {
+            if let error = search.errorMessage {
+                ContentUnavailableView("搜索失败", systemImage: "exclamationmark.magnifyingglass", description: Text(error))
+                    .allowsHitTesting(false)
+            } else if search.isSearching {
+                VStack(spacing: 12) {
+                    ProgressView()
+                    Text("正在搜索…")
+                        .foregroundStyle(.secondary)
+                }
+                .allowsHitTesting(false)
+            } else {
+                ContentUnavailableView("暂无结果", systemImage: "magnifyingglass")
+                    .allowsHitTesting(false)
+            }
+        }
+    }
+
+    private func sectionTitleRow(_ title: String, topPadding: CGFloat) -> some View {
+        Text(title)
+            .font(.subheadline)
+            .foregroundStyle(.secondary)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 36)
+            .padding(.top, topPadding)
+            .padding(.bottom, 8)
+            .listRowInsets(EdgeInsets())
+            .listRowSeparator(.hidden)
+            .listRowBackground(Color.clear)
+    }
+
+    private func groupedCardRow<Content: View>(
+        index: Int,
+        total: Int,
+        @ViewBuilder content: () -> Content
+    ) -> some View {
+        let isFirst = index == 0
+        let isLast = index == total - 1
+        let radius: CGFloat = 26
+        let shape = UnevenRoundedRectangle(
+            topLeadingRadius: isFirst ? radius : 0,
+            bottomLeadingRadius: isLast ? radius : 0,
+            bottomTrailingRadius: isLast ? radius : 0,
+            topTrailingRadius: isFirst ? radius : 0,
+            style: .continuous
+        )
+
+        return VStack(spacing: 0) {
+            content()
+                .padding(.horizontal, 16)
+                .padding(.vertical, 8)
+            if !isLast {
+                Divider()
+                    .padding(.leading, 16)
+            }
+        }
+        .background(Color(uiColor: .secondarySystemGroupedBackground), in: shape)
+        .padding(.horizontal, 20)
+        .listRowInsets(EdgeInsets())
+        .listRowSeparator(.hidden)
+        .listRowBackground(Color.clear)
     }
 
     private func placeButton(_ place: SearchResolvedPlace) -> some View {
