@@ -161,6 +161,9 @@ final class AppModel: ObservableObject {
     private func rememberLocation(_ location: CLLocation) {
         guard location.horizontalAccuracy >= 0,
               location.timestamp > (latestLocation?.timestamp ?? .distantPast) else { return }
+        if let previous = latestLocation, location.distance(from: previous) < 10 {
+            return
+        }
         latestLocation = location
     }
 
