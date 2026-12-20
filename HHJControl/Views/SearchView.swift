@@ -21,7 +21,7 @@ struct SearchView: View {
 
                 Group {
                     if search.query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-                        ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text(regionMode == .international ? "输入地址或地标，按搜索键可补充 Apple 地图结果。" : "输入地址、地标或商户名称。"))
+                        ContentUnavailableView("搜索地点", systemImage: "magnifyingglass", description: Text("输入地址、地标或商户名称。"))
                     } else if !search.cities.isEmpty || !search.results.isEmpty {
                         List {
                             if !search.cities.isEmpty {
