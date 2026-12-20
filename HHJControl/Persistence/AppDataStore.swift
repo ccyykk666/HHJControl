@@ -17,7 +17,12 @@ final class AppDataStore: ObservableObject {
         directory = applicationSupport.appendingPathComponent("HHJControl", isDirectory: true)
         try? fileManager.createDirectory(at: directory, withIntermediateDirectories: true)
         favorites = (try? load([SavedPlace].self, from: favoritesURL)) ?? []
-        records = (try? load([LocationRecord].self, from: recordsURL)) ?? []
+        let loadedRecords = (try? load([LocationRecord].self, from: recordsURL)) ?? []
+        let cleanedRecords = deduplicatedRecords(loadedRecords)
+        records = cleanedRecords
+        if cleanedRecords.count != loadedRecords.count {
+            persist(cleanedRecords, to: recordsURL)
+        }
     }
 
     func addFavorite(_ selection: LocationSelection, name: String? = nil) {
@@ -54,14 +59,59 @@ final class AppDataStore: ObservableObject {
     }
 
     func addRecord(_ record: LocationRecord) {
-        records.insert(record, at: 0)
+        var next = record
+        if isPlaceholderAddress(next.selection.address),
+           let existingNamed = records.first(where: { sameLocation($0.selection, next.selection) && !isPlaceholderAddress($0.selection.address) }) {
+            next.selection.address = existingNamed.selection.address
+        }
+        records.removeAll { sameLocation($0.selection, next.selection) }
+        records.insert(next, at: 0)
         if records.count > 100 { records.removeLast(records.count - 100) }
         persist(records, to: recordsURL)
+    }
+
+    func updateRecordAddress(for selection: LocationSelection, address: String) {
+        let trimmed = address.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty, !isPlaceholderAddress(trimmed) else { return }
+        var changed = false
+        for index in records.indices where sameLocation(records[index].selection, selection) {
+            if isPlaceholderAddress(records[index].selection.address) {
+                records[index].selection.address = trimmed
+                changed = true
+            }
+        }
+        if changed {
+            persist(records, to: recordsURL)
+        }
     }
 
     func removeRecord(at offsets: IndexSet) {
         records.remove(atOffsets: offsets)
         persist(records, to: recordsURL)
+    }
+
+    private func deduplicatedRecords(_ items: [LocationRecord]) -> [LocationRecord] {
+        var result: [LocationRecord] = []
+        for item in items {
+            if let existingIndex = result.firstIndex(where: { sameLocation($0.selection, item.selection) }) {
+                if isPlaceholderAddress(result[existingIndex].selection.address) && !isPlaceholderAddress(item.selection.address) {
+                    result[existingIndex].selection.address = item.selection.address
+                }
+            } else {
+                result.append(item)
+            }
+        }
+        return result
+    }
+
+    private func isPlaceholderAddress(_ address: String) -> Bool {
+        let trimmed = address.trimmingCharacters(in: .whitespacesAndNewlines)
+        return trimmed.isEmpty
+            || trimmed == "正在获取地址…"
+            || trimmed == "正在获取地址..."
+            || trimmed == "拖动地图或搜索地点"
+            || trimmed == "已选择的位置"
+            || trimmed == "地图选点"
     }
 
     private func load<T: Decodable>(_ type: T.Type, from url: URL) throws -> T {

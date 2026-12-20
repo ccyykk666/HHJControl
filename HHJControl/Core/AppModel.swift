@@ -241,7 +241,10 @@ final class AppModel: ObservableObject {
                     guard !Task.isCancelled,
                           self.isCurrentReverseGeocodingRequest(requestID, coordinate: coordinate) else { return }
                     if let area = place.administrativeArea.nilIfEmpty ?? place.subtitle.nilIfEmpty {
-                        if updateName { self.selection.address = place.title }
+                        if updateName {
+                            self.selection.address = place.title
+                            self.store.updateRecordAddress(for: self.selection, address: place.title)
+                        }
                         self.administrativeArea = area
                         return
                     }
@@ -276,10 +279,12 @@ final class AppModel: ObservableObject {
             guard !Task.isCancelled,
                   self.isCurrentReverseGeocodingRequest(requestID, coordinate: coordinate) else { return }
             if updateName {
-                self.selection.address = item?.name?.nilIfEmpty
+                let resolved = item?.name?.nilIfEmpty
                     ?? item?.address?.shortAddress?.nilIfEmpty
                     ?? item?.addressRepresentations?.cityName?.nilIfEmpty
                     ?? "已选择的位置"
+                self.selection.address = resolved
+                self.store.updateRecordAddress(for: self.selection, address: resolved)
             }
             if let area = item.flatMap(self.administrativeArea(for:)) {
                 self.administrativeArea = area

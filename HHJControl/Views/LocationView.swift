@@ -94,12 +94,30 @@ struct LocationView: View {
                     VStack(alignment: .leading, spacing: 13) {
                         HStack(alignment: .top) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Text(model.selection.address).font(.headline).lineLimit(2)
-                                Text(model.administrativeArea)
-                                    .font(.caption)
-                                    .foregroundStyle(.secondary)
+                                Text(model.selection.address)
+                                    .font(.headline)
                                     .lineLimit(2)
+                                    .contentTransition(.opacity)
+                                    .opacity(model.isSettlingMapSelection ? 0.55 : 1)
+                                Group {
+                                    if model.isSettlingMapSelection {
+                                        HStack(spacing: 5) {
+                                            ProgressView()
+                                                .controlSize(.mini)
+                                            Text("正在定位选点…")
+                                        }
+                                    } else {
+                                        Text(model.administrativeArea)
+                                    }
+                                }
+                                .font(.caption)
+                                .foregroundStyle(.secondary)
+                                .lineLimit(2)
+                                .contentTransition(.opacity)
                             }
+                            .animation(.easeInOut(duration: 0.22), value: model.selection.address)
+                            .animation(.easeInOut(duration: 0.22), value: model.administrativeArea)
+                            .animation(.easeInOut(duration: 0.18), value: model.isSettlingMapSelection)
                             Spacer()
                             Button {
                                 store.toggleFavorite(model.selection)

@@ -7,64 +7,70 @@ struct FavoritesView: View {
     @EnvironmentObject private var store: AppDataStore
     @State private var segment: Segment = .favorites
     @State private var editingPlace: SavedPlace?
-    @State private var isScrolled = false
+    @State private var isHeaderPinned = false
 
     var body: some View {
         NavigationStack {
             List {
                 Section {
-                    if segment == .favorites {
-                        ForEach(Array(store.favorites.enumerated()), id: \.element.id) { index, place in
-                            groupedRow(
-                                place.name,
-                                selection: place.selection,
-                                index: index,
-                                total: store.favorites.count
-                            )
-                            .swipeActions(edge: .leading) {
-                                Button("编辑") { editingPlace = place }.tint(.blue)
+                    segmentPicker
+                        .padding(.vertical, 2)
+                        .opacity(isHeaderPinned ? 0 : 1)
+                        .allowsHitTesting(!isHeaderPinned)
+                        .onGeometryChange(for: Bool.self) { proxy in
+                            proxy.frame(in: .scrollView).minY <= 4
+                        } action: { _, pinned in
+                            if isHeaderPinned != pinned {
+                                isHeaderPinned = pinned
                             }
                         }
-                        .onDelete(perform: store.removeFavorite)
-                    } else {
-                        ForEach(Array(store.records.enumerated()), id: \.element.id) { index, record in
-                            groupedRow(
-                                record.selection.address,
-                                selection: record.selection,
-                                index: index,
-                                total: store.records.count
-                            )
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                }
+
+                if segment == .favorites {
+                    if !store.favorites.isEmpty {
+                        Section {
+                            ForEach(store.favorites) { place in
+                                placeRow(place.name, selection: place.selection)
+                                    .swipeActions(edge: .leading) {
+                                        Button("编辑") { editingPlace = place }.tint(.blue)
+                                    }
+                            }
+                            .onDelete(perform: store.removeFavorite)
                         }
-                        .onDelete(perform: store.removeRecord)
                     }
-                } header: {
-                    Picker("内容", selection: $segment) {
-                        ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
+                } else {
+                    if !store.records.isEmpty {
+                        Section {
+                            ForEach(store.records) { record in
+                                placeRow(record.selection.address, selection: record.selection)
+                            }
+                            .onDelete(perform: store.removeRecord)
+                        }
                     }
-                    .pickerStyle(.segmented)
-                    .padding(.horizontal, 20)
-                    .padding(.top, 4)
-                    .padding(.bottom, 18)
-                    .background(SoftHeaderBackdrop(active: isScrolled))
-                    .textCase(nil)
-                    .listRowInsets(EdgeInsets())
                 }
             }
-            .listStyle(.plain)
-            .scrollContentBackground(.hidden)
-            .background {
-                Color(uiColor: .systemGroupedBackground)
-                    .ignoresSafeArea()
-            }
+            .listStyle(.insetGrouped)
+            .listSectionSpacing(14)
+            .contentMargins(.top, 4, for: .scrollContent)
             .scrollEdgeEffectHidden(true, for: .top)
             .scrollEdgeEffectStyle(.soft, for: .bottom)
             .onScrollGeometryChange(for: Bool.self) { geometry in
-                geometry.contentOffset.y + geometry.contentInsets.top > 44
-            } action: { _, scrolled in
-                if isScrolled != scrolled {
-                    withAnimation(.easeOut(duration: 0.16)) {
-                        isScrolled = scrolled
-                    }
+                geometry.contentOffset.y + geometry.contentInsets.top <= 4
+            } action: { _, atTop in
+                if atTop && isHeaderPinned {
+                    isHeaderPinned = false
+                }
+            }
+            .overlay(alignment: .top) {
+                if isHeaderPinned {
+                    segmentPicker
+                        .padding(.horizontal, 20)
+                        .padding(.top, 4)
+                        .padding(.bottom, 18)
+                        .background(SoftHeaderBackdrop(active: true))
                 }
             }
             .overlay {
@@ -81,32 +87,11 @@ struct FavoritesView: View {
         }
     }
 
-    private func groupedRow(_ title: String, selection: LocationSelection, index: Int, total: Int) -> some View {
-        let isFirst = index == 0
-        let isLast = index == total - 1
-        let radius: CGFloat = 26
-        let shape = UnevenRoundedRectangle(
-            topLeadingRadius: isFirst ? radius : 0,
-            bottomLeadingRadius: isLast ? radius : 0,
-            bottomTrailingRadius: isLast ? radius : 0,
-            topTrailingRadius: isFirst ? radius : 0,
-            style: .continuous
-        )
-
-        return VStack(spacing: 0) {
-            placeRow(title, selection: selection)
-                .padding(.horizontal, 16)
-                .padding(.vertical, 8)
-            if !isLast {
-                Divider()
-                    .padding(.leading, 16)
-            }
+    private var segmentPicker: some View {
+        Picker("内容", selection: $segment) {
+            ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
         }
-        .background(Color(uiColor: .secondarySystemGroupedBackground), in: shape)
-        .padding(.horizontal, 20)
-        .listRowInsets(EdgeInsets())
-        .listRowSeparator(.hidden)
-        .listRowBackground(Color.clear)
+        .pickerStyle(.segmented)
     }
 
     private func placeRow(_ title: String, selection: LocationSelection) -> some View {
