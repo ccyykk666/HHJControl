@@ -10,42 +10,40 @@ struct FavoritesView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 0) {
+            List {
+                if segment == .favorites {
+                    ForEach(store.favorites) { place in
+                        placeRow(place.name, selection: place.selection)
+                            .swipeActions(edge: .leading) {
+                                Button("编辑") { editingPlace = place }.tint(.blue)
+                            }
+                    }
+                    .onDelete(perform: store.removeFavorite)
+                } else {
+                    ForEach(store.records) { record in
+                        placeRow(record.selection.address, selection: record.selection)
+                    }
+                    .onDelete(perform: store.removeRecord)
+                }
+            }
+            .listStyle(.insetGrouped)
+            .contentMargins(.top, 8, for: .scrollContent)
+            .safeAreaBar(edge: .top) {
                 Picker("内容", selection: $segment) {
                     ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
                 }
                 .pickerStyle(.segmented)
                 .padding(.horizontal, 16)
-                .padding(.top, 8)
-
-                List {
-                    if segment == .favorites {
-                        ForEach(store.favorites) { place in
-                            placeRow(place.name, selection: place.selection)
-                                .swipeActions(edge: .leading) {
-                                    Button("编辑") { editingPlace = place }.tint(.blue)
-                                }
-                        }
-                        .onDelete(perform: store.removeFavorite)
-                    } else {
-                        ForEach(store.records) { record in
-                            placeRow(record.selection.address, selection: record.selection)
-                        }
-                        .onDelete(perform: store.removeRecord)
-                    }
-                }
-                .listStyle(.insetGrouped)
-                .contentMargins(.top, 12, for: .scrollContent)
-                .scrollContentBackground(.hidden)
-                .overlay {
-                    if segment == .favorites && store.favorites.isEmpty {
-                        ContentUnavailableView("暂无收藏", systemImage: "star")
-                    } else if segment == .recent && store.records.isEmpty {
-                        ContentUnavailableView("暂无记录", systemImage: "clock")
-                    }
+                .padding(.top, 4)
+                .padding(.bottom, 10)
+            }
+            .overlay {
+                if segment == .favorites && store.favorites.isEmpty {
+                    ContentUnavailableView("暂无收藏", systemImage: "star")
+                } else if segment == .recent && store.records.isEmpty {
+                    ContentUnavailableView("暂无记录", systemImage: "clock")
                 }
             }
-            .background(Color(uiColor: .systemGroupedBackground))
             .navigationTitle("地点")
             .sheet(item: $editingPlace) { place in FavoriteEditor(place: place) }
         }
