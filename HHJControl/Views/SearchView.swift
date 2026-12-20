@@ -6,7 +6,6 @@ struct SearchView: View {
     @StateObject private var search = SearchService()
     @State private var showAllCities = false
     @State private var regionMode: SearchRegionMode = .domestic
-    @State private var isScrolled = false
 
     var body: some View {
         NavigationStack {
@@ -96,43 +95,20 @@ struct SearchView: View {
                     .pickerStyle(.segmented)
                     .padding(.horizontal, 20)
                     .padding(.top, 4)
-                    .padding(.bottom, 16)
-                    .background(
-                        LinearGradient(
-                            stops: [
-                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0),
-                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.72),
-                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
-                            ],
-                            startPoint: .top,
-                            endPoint: .bottom
-                        )
-                    )
+                    .padding(.bottom, 18)
+                    .background(SoftHeaderBackdrop())
                     .textCase(nil)
                     .listRowInsets(EdgeInsets())
                 }
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .background(Color(uiColor: .systemGroupedBackground))
+            .background {
+                Color(uiColor: .systemGroupedBackground)
+                    .ignoresSafeArea()
+            }
             .scrollEdgeEffectStyle(.soft, for: .all)
             .scrollDismissesKeyboard(.interactively)
-            .onScrollGeometryChange(for: Bool.self) { geometry in
-                geometry.contentOffset.y + geometry.contentInsets.top > 40
-            } action: { _, scrolled in
-                if isScrolled != scrolled {
-                    withAnimation(.easeOut(duration: 0.14)) {
-                        isScrolled = scrolled
-                    }
-                }
-            }
-            .overlay(alignment: .top) {
-                Color(uiColor: .systemGroupedBackground)
-                    .ignoresSafeArea(edges: .top)
-                    .frame(height: 0)
-                    .opacity(isScrolled ? 1 : 0)
-                    .allowsHitTesting(false)
-            }
             .overlay { emptyStateOverlay }
             .navigationTitle("搜索")
             .searchable(text: $search.query, placement: .navigationBarDrawer(displayMode: .always), prompt: "地址或地点")

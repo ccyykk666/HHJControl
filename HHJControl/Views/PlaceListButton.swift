@@ -1,4 +1,56 @@
 import SwiftUI
+import UIKit
+
+struct SoftHeaderBackdrop: View {
+    var body: some View {
+        ZStack {
+            VariableBlurBackdropView()
+            LinearGradient(
+                stops: [
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.68), location: 0),
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0.58), location: 0.62),
+                    .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
+                ],
+                startPoint: .top,
+                endPoint: .bottom
+            )
+        }
+        .allowsHitTesting(false)
+    }
+}
+
+private struct VariableBlurBackdropView: UIViewRepresentable {
+    func makeUIView(context: Context) -> VariableBlurContainerView {
+        VariableBlurContainerView()
+    }
+
+    func updateUIView(_ uiView: VariableBlurContainerView, context: Context) {
+        uiView.setNeedsLayout()
+    }
+}
+
+private final class VariableBlurContainerView: UIView {
+    private let backdrop = MotusMapBlurLayer()
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isUserInteractionEnabled = false
+        backgroundColor = .clear
+        if let backdrop { layer.addSublayer(backdrop) }
+    }
+
+    required init?(coder: NSCoder) { nil }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        guard let backdrop else { return }
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        backdrop.contentsScale = traitCollection.displayScale
+        backdrop.frame = bounds
+        CATransaction.commit()
+    }
+}
 
 struct PlaceListButton: View {
     let title: String

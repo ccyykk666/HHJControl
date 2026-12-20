@@ -7,7 +7,6 @@ struct FavoritesView: View {
     @EnvironmentObject private var store: AppDataStore
     @State private var segment: Segment = .favorites
     @State private var editingPlace: SavedPlace?
-    @State private var isScrolled = false
 
     var body: some View {
         NavigationStack {
@@ -44,42 +43,19 @@ struct FavoritesView: View {
                     .pickerStyle(.segmented)
                     .padding(.horizontal, 20)
                     .padding(.top, 4)
-                    .padding(.bottom, 16)
-                    .background(
-                        LinearGradient(
-                            stops: [
-                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0),
-                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.72),
-                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
-                            ],
-                            startPoint: .top,
-                            endPoint: .bottom
-                        )
-                    )
+                    .padding(.bottom, 18)
+                    .background(SoftHeaderBackdrop())
                     .textCase(nil)
                     .listRowInsets(EdgeInsets())
                 }
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .background(Color(uiColor: .systemGroupedBackground))
-            .scrollEdgeEffectStyle(.soft, for: .all)
-            .onScrollGeometryChange(for: Bool.self) { geometry in
-                geometry.contentOffset.y + geometry.contentInsets.top > 40
-            } action: { _, scrolled in
-                if isScrolled != scrolled {
-                    withAnimation(.easeOut(duration: 0.14)) {
-                        isScrolled = scrolled
-                    }
-                }
-            }
-            .overlay(alignment: .top) {
+            .background {
                 Color(uiColor: .systemGroupedBackground)
-                    .ignoresSafeArea(edges: .top)
-                    .frame(height: 0)
-                    .opacity(isScrolled ? 1 : 0)
-                    .allowsHitTesting(false)
+                    .ignoresSafeArea()
             }
+            .scrollEdgeEffectStyle(.soft, for: .all)
             .overlay {
                 if segment == .favorites && store.favorites.isEmpty {
                     ContentUnavailableView("暂无收藏", systemImage: "star")
