@@ -137,8 +137,8 @@ struct AdvancedView: View {
         NavigationStack {
             Form {
                 Section("当前选点") {
-                    LabeledContent("纬度", value: String(format: "%.2f", model.selection.wgs84Latitude))
-                    LabeledContent("经度", value: String(format: "%.2f", model.selection.wgs84Longitude))
+                    LabeledContent("纬度", value: CoordinateLabel.latitude(model.selection.wgs84Latitude))
+                    LabeledContent("经度", value: CoordinateLabel.longitude(model.selection.wgs84Longitude))
                     LabeledContent("海拔", value: String(format: "%.1f", model.selection.altitude))
                     Button("手动设置") { showEditor = true }
                 }

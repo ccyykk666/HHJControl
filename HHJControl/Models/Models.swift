@@ -87,3 +87,18 @@ struct CommunicationLog: Identifiable, Equatable, Sendable {
     var level: Level
     var message: String
 }
+
+enum CoordinateLabel {
+    static func latitude(_ value: Double) -> String {
+        label(value, positive: "北纬", negative: "南纬")
+    }
+
+    static func longitude(_ value: Double) -> String {
+        label(value, positive: "东经", negative: "西经")
+    }
+
+    private static func label(_ value: Double, positive: String, negative: String) -> String {
+        let direction = value == 0 ? "" : (value > 0 ? positive : negative)
+        return direction + String(format: "%.2f°", abs(value))
+    }
+}

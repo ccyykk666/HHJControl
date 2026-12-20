@@ -1,3 +1,4 @@
+import CoreLocation
 import SwiftUI
 
 struct FavoritesView: View {
@@ -25,7 +26,12 @@ struct FavoritesView: View {
             else {
                 List {
                     ForEach(store.favorites) { place in
-                        PlaceListButton(title: place.name, subtitle: coordinates(place.selection), showsChevron: true) {
+                        PlaceListButton(
+                            title: place.name,
+                            subtitle: coordinates(place.selection),
+                            status: distance(to: place.selection),
+                            showsChevron: true
+                        ) {
                             model.load(place.selection)
                         }
                         .swipeActions(edge: .leading) {
@@ -58,7 +64,17 @@ struct FavoritesView: View {
     }
 
     private func coordinates(_ selection: LocationSelection) -> String {
-        String(format: "%.2f, %.2f · %.1f m", selection.wgs84Latitude, selection.wgs84Longitude, selection.altitude)
+        let latitude = CoordinateLabel.latitude(selection.wgs84Latitude)
+        let longitude = CoordinateLabel.longitude(selection.wgs84Longitude)
+        return "\(latitude)  \(longitude)\n" + String(format: "海拔 %.1f 米", selection.altitude)
+    }
+
+    private func distance(to selection: LocationSelection) -> String? {
+        guard let origin = model.latestLocation else { return nil }
+        let target = CLLocation(latitude: selection.wgs84Latitude, longitude: selection.wgs84Longitude)
+        let meters = origin.distance(from: target)
+        if meters < 999.5 { return String(format: "%.0f 米", meters) }
+        return String(format: meters < 100_000 ? "%.1f 公里" : "%.0f 公里", meters / 1000)
     }
 }
 

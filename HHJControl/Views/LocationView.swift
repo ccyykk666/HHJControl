@@ -166,34 +166,30 @@ private struct MapTopBlurView: UIViewRepresentable {
 }
 
 private final class TopBlurContainerView: UIView {
-    private let blurView = UIVisualEffectView(effect: UIBlurEffect(style: .systemUltraThinMaterial))
-    private let fadeMask = CAGradientLayer()
+    private let backdrop = MotusMapBlurLayer()
 
     override init(frame: CGRect) {
         super.init(frame: frame)
         isUserInteractionEnabled = false
-        backgroundColor = .clear
-        blurView.isUserInteractionEnabled = false
-        addSubview(blurView)
-
-        fadeMask.colors = [
-            UIColor.black.cgColor,
-            UIColor.black.withAlphaComponent(0.8).cgColor,
-            UIColor.clear.cgColor
-        ]
-        fadeMask.locations = [0, 0.6, 1]
-        blurView.layer.mask = fadeMask
+        if let backdrop { layer.addSublayer(backdrop) }
     }
 
-    required init?(coder: NSCoder) {
-        fatalError("init(coder:) has not been implemented")
+    required init?(coder: NSCoder) { nil }
+
+    override func safeAreaInsetsDidChange() {
+        super.safeAreaInsetsDidChange()
+        setNeedsLayout()
     }
 
     override func layoutSubviews() {
         super.layoutSubviews()
-        let statusBarHeight = window?.safeAreaInsets.top ?? safeAreaInsets.top
-        blurView.frame = CGRect(x: 0, y: 0, width: bounds.width, height: statusBarHeight + 20)
-        fadeMask.frame = blurView.bounds
-        blurView.layer.mask = fadeMask
+        guard let backdrop else { return }
+        let top = window?.safeAreaInsets.top ?? safeAreaInsets.top
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        backdrop.isHidden = top <= 0
+        backdrop.contentsScale = traitCollection.displayScale
+        backdrop.frame = CGRect(x: 0, y: 0, width: bounds.width, height: top + 32)
+        CATransaction.commit()
     }
 }

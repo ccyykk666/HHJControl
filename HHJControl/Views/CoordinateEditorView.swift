@@ -19,7 +19,7 @@ struct CoordinateEditorView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section("地图坐标") {
+                Section {
                     coordinateField(
                         title: "纬度",
                         text: $latitude,
@@ -27,7 +27,7 @@ struct CoordinateEditorView: View {
                         range: -90...90,
                         step: 0.01,
                         field: .latitude,
-                        format: "%.2f"
+                        display: CoordinateLabel.latitude
                     )
                     coordinateField(
                         title: "经度",
@@ -36,7 +36,7 @@ struct CoordinateEditorView: View {
                         range: -180...180,
                         step: 0.01,
                         field: .longitude,
-                        format: "%.2f"
+                        display: CoordinateLabel.longitude
                     )
                     coordinateField(
                         title: "海拔",
@@ -45,9 +45,13 @@ struct CoordinateEditorView: View {
                         range: -500...9000,
                         step: 1,
                         field: .altitude,
-                        format: "%.1f"
+                        display: { String(format: "%.1f", $0) }
                     )
                     if let error { Text(error).foregroundStyle(.red) }
+                } header: {
+                    Text("地图坐标")
+                } footer: {
+                    Text("输入负数表示南纬或西经，正数表示北纬或东经。")
                 }
             }
             .navigationTitle("经纬度与海拔")
@@ -74,7 +78,7 @@ struct CoordinateEditorView: View {
         range: ClosedRange<Double>,
         step: Double,
         field: Field,
-        format: String
+        display: @escaping (Double) -> String
     ) -> some View {
         HStack {
             Text(title)
@@ -89,7 +93,7 @@ struct CoordinateEditorView: View {
                 Button {
                     editingField = field
                 } label: {
-                    Text(String(format: format, value.wrappedValue))
+                    Text(display(value.wrappedValue))
                         .contentTransition(.numericText(value: value.wrappedValue))
                         .frame(minWidth: 92, alignment: .trailing)
                         .foregroundStyle(.primary)

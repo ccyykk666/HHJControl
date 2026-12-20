@@ -16,6 +16,7 @@ final class AppModel: ObservableObject {
             address: "拖动地图或搜索地点"
         )
     }()
+    @Published private(set) var latestLocation: CLLocation?
     @Published var administrativeArea = "正在获取区域…"
     @Published var mapRequestID = UUID()
     @Published var notice: String?
@@ -144,6 +145,7 @@ final class AppModel: ObservableObject {
             guard let self, self.selection.id == initialSelectionID else { return }
             switch result {
             case .success(let location):
+                self.rememberLocation(location)
                 self.selectWGS84(
                     location.coordinate,
                     altitude: location.altitude.isFinite ? location.altitude : self.selection.altitude,
@@ -155,8 +157,15 @@ final class AppModel: ObservableObject {
         }
     }
 
+    private func rememberLocation(_ location: CLLocation) {
+        guard location.horizontalAccuracy >= 0,
+              location.timestamp > (latestLocation?.timestamp ?? .distantPast) else { return }
+        latestLocation = location
+    }
+
     func observeMapUserLocation(_ location: CLLocation) {
         guard location.horizontalAccuracy >= 0 else { return }
+        rememberLocation(location)
         let reference: MapCoordinateReference = CoordinateConverter.usesGCJ02(location.coordinate) ? .gcj02 : .wgs84
         guard reference != mapCoordinateReference else { return }
 
