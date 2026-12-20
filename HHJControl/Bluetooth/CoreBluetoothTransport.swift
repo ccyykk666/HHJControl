@@ -112,8 +112,10 @@ extension CoreBluetoothTransport: @preconcurrency CBCentralManagerDelegate {
     }
 
     func centralManager(_ central: CBCentralManager, didDiscover peripheral: CBPeripheral, advertisementData: [String: Any], rssi RSSI: NSNumber) {
-        guard let name = peripheral.name,
-              name == "AAAAA" || name.contains("br29") else { return }
+        let advertisedName = advertisementData[CBAdvertisementDataLocalNameKey] as? String
+        guard let name = [advertisedName, peripheral.name].compactMap({ $0 }).first(where: {
+            $0 == "AAAAA" || $0.contains("br29")
+        }) else { return }
         peripherals[peripheral.identifier] = peripheral
         eventHandler?(.discovered(.init(id: peripheral.identifier, name: name, rssi: RSSI.intValue, isConnected: peripheral.state == .connected)))
     }

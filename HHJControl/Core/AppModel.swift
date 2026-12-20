@@ -19,6 +19,7 @@ final class AppModel: ObservableObject {
     @Published private(set) var latestLocation: CLLocation?
     @Published var administrativeArea = "正在获取区域…"
     @Published var mapRequestID = UUID()
+    @Published var isSettlingMapSelection = false
     @Published var notice: String?
     @Published private(set) var mapCoordinateReference: MapCoordinateReference = .gcj02
     @Published private(set) var searchRegion = MKCoordinateRegion(

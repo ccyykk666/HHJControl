@@ -51,7 +51,7 @@ enum HHJPacketEncoder {
         let eastWest = selection.wgs84Longitude >= 0 ? "E" : "W"
         let altitude = String(format: "%.1f", selection.altitude)
 
-        let gga = "$GPGGA,\(time),\(latitude),\(northSouth),\(longitude),\(eastWest),1,,09,0.6,\(altitude),M,-27.0,M,,"
+        let gga = "$GPGGA,\(time),\(latitude),\(northSouth),\(longitude),\(eastWest),1,09,0.6,\(altitude),M,-27.0,M,,"
         let rmc = "$GPRMC,\(time),A,\(latitude),\(northSouth),\(longitude),\(eastWest),0.0,26.1,\(day),0.0,E,A"
         return Data((gga + rmc).utf8)
     }

@@ -24,6 +24,8 @@ struct LocationView: View {
                     model.updateSearchRegion(region)
                 } onUserLocationUpdate: { location in
                     model.observeMapUserLocation(location)
+                } onSettlingChange: { settling in
+                    model.isSettlingMapSelection = settling
                 }
                 .ignoresSafeArea()
 
@@ -113,7 +115,7 @@ struct LocationView: View {
                                 .font(.headline)
                         }
                         .buttonStyle(.glassProminent).controlSize(.large)
-                        .disabled(!bluetooth.canSendLocation || !model.selection.isValid)
+                        .disabled(!bluetooth.canSendLocation || !model.selection.isValid || model.isSettlingMapSelection)
                     }
                     .padding(18)
                     .glassEffect(

@@ -7,6 +7,7 @@ struct HHJMapView: UIViewRepresentable {
     var onSelect: (CLLocationCoordinate2D, LocationSelection.Source, Duration) -> Void
     var onRegionChange: (MKCoordinateRegion) -> Void
     var onUserLocationUpdate: (CLLocation) -> Void
+    var onSettlingChange: (Bool) -> Void = { _ in }
 
     func makeCoordinator() -> Coordinator { Coordinator(parent: self) }
 
@@ -66,15 +67,24 @@ struct HHJMapView: UIViewRepresentable {
             true
         }
 
+        private func setSettling(_ settling: Bool) {
+            guard userMoved != settling else { return }
+            userMoved = settling
+            Task { @MainActor [weak self] in
+                guard let self else { return }
+                self.parent.onSettlingChange(self.userMoved)
+            }
+        }
+
         func cancelSelection() {
-            userMoved = false
+            setSettling(false)
             regionSelectionTask?.cancel()
         }
 
         @objc func moved(_ gesture: UIGestureRecognizer) {
             if gesture.state == .began || gesture.state == .changed {
                 regionSelectionTask?.cancel()
-                userMoved = true
+                setSettling(true)
             } else if gesture.state == .ended, let map = gesture.view as? MKMapView {
                 scheduleSelection(map)
             }
@@ -96,7 +106,7 @@ struct HHJMapView: UIViewRepresentable {
             regionSelectionTask = Task { @MainActor [weak self] in
                 try? await Task.sleep(for: .milliseconds(1_200))
                 guard !Task.isCancelled, let self else { return }
-                self.userMoved = false
+                self.setSettling(false)
                 self.parent.onSelect(coordinate, .map, .zero)
             }
         }

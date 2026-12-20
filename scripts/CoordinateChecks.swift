@@ -44,6 +44,7 @@ struct CoordinateChecks {
         let data = try HHJPacketEncoder.locationPayload(selection: LocationSelection(mapCoordinate: point), date: instant)
         let sentence = String(decoding: data, as: UTF8.self)
         precondition(sentence.contains("$GPGGA,230405.0,") && sentence.contains("$GPRMC,230405.0,A,"))
+        precondition(sentence.contains(",1,09,0.6,") && !sentence.contains(",1,,09,"))
         precondition(sentence.contains(",310126,"))
         try runStreamChecks()
         print("Coordinate, UTC and BLE stream checks passed")

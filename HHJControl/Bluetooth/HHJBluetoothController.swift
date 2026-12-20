@@ -41,6 +41,9 @@ final class HHJBluetoothController: ObservableObject {
     private let authenticationTimeout: Duration
     private let reconnectDelay: (Int) -> Duration
     private let reconnectTimeout: Duration
+    private let minimumWriteInterval: TimeInterval
+    private let backgroundHandoffTimeout: Duration
+    private let now: () -> Date
     private let authenticationTimeoutScheduler: (Duration, @escaping AuthenticationTimeoutAction) -> Void
     private let reconnectScheduler: (Duration, @escaping ReconnectAction) -> Void
     private var activeIdentifier: UUID?
@@ -57,6 +60,15 @@ final class HHJBluetoothController: ObservableObject {
     private var authWriteReady = false
     private var authNotifyReady = false
     private var locationStreamingTask: Task<Void, Never>?
+    private var pacedSubmitTask: Task<Void, Never>?
+    private var backgroundHandoffTask: Task<Void, Never>?
+    private var backgroundDisconnectedIdentifier: UUID?
+    private var backgroundHandoffPending = false
+    private var backgroundDisconnectSent = false
+    private var backgroundHandoffCompletion: (() -> Void)?
+    private var lastLocationWriteDate: Date?
+    private var writesForCurrentTarget = 0
+    private var didWriteLocationOnCurrentConnection = false
 
     init(
         transport: BluetoothTransport,
@@ -64,6 +76,9 @@ final class HHJBluetoothController: ObservableObject {
         authenticationTimeout: Duration = .seconds(8),
         reconnectDelay: @escaping (Int) -> Duration = { .seconds($0) },
         reconnectTimeout: Duration = .seconds(60),
+        minimumWriteInterval: TimeInterval = 0.5,
+        backgroundHandoffTimeout: Duration = .milliseconds(1_200),
+        now: @escaping () -> Date = { Date() },
         authenticationTimeoutScheduler: ((Duration, @escaping AuthenticationTimeoutAction) -> Void)? = nil,
         reconnectScheduler: ((Duration, @escaping ReconnectAction) -> Void)? = nil
     ) {
@@ -72,6 +87,9 @@ final class HHJBluetoothController: ObservableObject {
         self.authenticationTimeout = authenticationTimeout
         self.reconnectDelay = reconnectDelay
         self.reconnectTimeout = reconnectTimeout
+        self.minimumWriteInterval = minimumWriteInterval
+        self.backgroundHandoffTimeout = backgroundHandoffTimeout
+        self.now = now
         self.authenticationTimeoutScheduler = authenticationTimeoutScheduler ?? { duration, action in
             Task { @MainActor in
                 try? await Task.sleep(for: duration)
@@ -98,6 +116,7 @@ final class HHJBluetoothController: ObservableObject {
             state = .bluetoothUnavailable(availabilityMessage)
             return
         }
+        cancelBackgroundHandoff(clearDisconnectedIdentifier: true)
         resetSession(keepingIdentifier: false)
         clearReconnectTimeout()
         reconnectAttempt = 0
@@ -115,6 +134,7 @@ final class HHJBluetoothController: ObservableObject {
 
     func connect(to identifier: UUID) {
         transport.stopScanning()
+        cancelBackgroundHandoff(clearDisconnectedIdentifier: true)
         resetSession(keepingIdentifier: false)
         clearReconnectTimeout()
         reconnectAttempt = 0
@@ -128,6 +148,7 @@ final class HHJBluetoothController: ObservableObject {
 
     func disconnect() {
         manualDisconnect = true
+        cancelBackgroundHandoff(clearDisconnectedIdentifier: true)
         stopLocationStreaming()
         authenticationToken = UUID()
         clearReconnectTimeout()
@@ -177,10 +198,16 @@ final class HHJBluetoothController: ObservableObject {
 
     func startLocationStreaming(_ selection: LocationSelection) throws {
         guard canSendLocation, let identifier = activeIdentifier else { throw ControllerError.notReady }
+        _ = try HHJPacketEncoder.locationPayload(selection: selection, date: now())
         stopLocationStreaming()
         streamingTarget = selection
         streamDevice = identifier
         delivery = .waiting
+        let remainingDelay = remainingWriteCooldown()
+        if remainingDelay > 0 {
+            schedulePacedFirstSubmit(delay: remainingDelay)
+            return
+        }
         do {
             try submitCurrentTarget()
         } catch {
@@ -191,15 +218,33 @@ final class HHJBluetoothController: ObservableObject {
         startTimer()
     }
 
-    private func submitCurrentTarget() throws {
+    private func remainingWriteCooldown() -> TimeInterval {
+        guard minimumWriteInterval > 0, let lastLocationWriteDate else { return 0 }
+        return max(0, minimumWriteInterval - now().timeIntervalSince(lastLocationWriteDate))
+    }
+
+    private func schedulePacedFirstSubmit(delay: TimeInterval) {
+        pacedSubmitTask?.cancel()
+        let token = requestID
+        pacedSubmitTask = Task { @MainActor [weak self] in
+            let milliseconds = max(1, Int((delay * 1_000).rounded(.up)))
+            try? await Task.sleep(for: .milliseconds(milliseconds))
+            guard !Task.isCancelled, let self, self.requestID == token, self.foreground else { return }
+            self.pacedSubmitTask = nil
+            self.sendTick()
+            self.startTimer()
+        }
+    }
+
+    private func submitCurrentTarget(preferResponse: Bool = false) throws {
         guard canSendLocation, let identifier = activeIdentifier, identifier == streamDevice,
               let selection = streamingTarget else { throw ControllerError.notReady }
-        let payload = try HHJPacketEncoder.locationPayload(selection: selection, date: Date())
+        let payload = try HHJPacketEncoder.locationPayload(selection: selection, date: now())
         let awaitingRetry = awaitingSubmission
         awaitingSubmission = true
-        // Ask for one ATT response per target/resume. Periodic updates keep
-        // the established unacknowledged mode and never queue extra requests.
-        if supportsWriteResponse && pendingResponseID == nil && delivery == .waiting && !awaitingRetry {
+        // Ask for one ATT response per target/resume or background confirmation.
+        // Periodic updates keep the established unacknowledged mode.
+        if supportsWriteResponse && pendingResponseID == nil && (preferResponse || (delivery == .waiting && !awaitingRetry)) {
             pendingResponseID = requestID
             writeReceipt = "等待蓝牙回执"
             do {
@@ -224,6 +269,9 @@ final class HHJBluetoothController: ObservableObject {
     private func didSubmitLocation() {
         guard awaitingSubmission, streamingTarget != nil else { return }
         awaitingSubmission = false
+        lastLocationWriteDate = now()
+        didWriteLocationOnCurrentConnection = true
+        writesForCurrentTarget += 1
         guard delivery == .waiting || delivery == .retrying else { return }
         log(.info, "定位数据已提交至蓝牙 32E1")
         delivery = .submitted
@@ -254,6 +302,8 @@ final class HHJBluetoothController: ObservableObject {
     private func pauseStreaming() {
         locationStreamingTask?.cancel()
         locationStreamingTask = nil
+        pacedSubmitTask?.cancel()
+        pacedSubmitTask = nil
         requestID = UUID()
         if supportsWriteResponse { writeReceipt = pendingResponseID == nil ? "支持，尚未发送" : "本次未请求回执" }
         awaitingSubmission = false
@@ -263,27 +313,46 @@ final class HHJBluetoothController: ObservableObject {
     private func resumeStreaming() {
         guard canSendLocation, streamingTarget != nil, activeIdentifier == streamDevice else { return }
         pauseStreaming()
+        writesForCurrentTarget = 0
         delivery = .waiting
+        let remainingDelay = remainingWriteCooldown()
+        if remainingDelay > 0 {
+            schedulePacedFirstSubmit(delay: remainingDelay)
+            return
+        }
         sendTick()
         startTimer()
     }
 
     private func stopLocationStreaming() {
         pauseStreaming()
+        writesForCurrentTarget = 0
         streamingTarget = nil
         streamDevice = nil
         delivery = .idle
     }
 
-    func setForeground(_ value: Bool) {
+    func setForeground(_ value: Bool, onBackgroundHandoffComplete: (() -> Void)? = nil) {
         let returning = value && !foreground
         foreground = value
         if !value {
-            // Keep Bluetooth running while iOS grants execution time.
-            sendTick()
+            beginBackgroundHandoff(completion: onBackgroundHandoffComplete)
             return
         }
+        onBackgroundHandoffComplete?()
+        let handoffIdentifier = backgroundDisconnectedIdentifier
+        cancelBackgroundHandoff(clearDisconnectedIdentifier: true)
         if returning {
+            if let handoffIdentifier, !manualDisconnect {
+                if activeIdentifier == nil {
+                    reconnectImmediately(handoffIdentifier, reason: "回到前台；正在重新连接设备")
+                    return
+                }
+                if activeIdentifier == handoffIdentifier && canSendLocation {
+                    resumeStreaming()
+                    return
+                }
+            }
             resumeStreaming()
             if case .reconnecting = state, let identifier = activeIdentifier {
                 // A suspended timer may already be past its original deadline.
@@ -299,6 +368,133 @@ final class HHJBluetoothController: ObservableObject {
             startReconnectTimeout(identifier)
             scheduleReconnect(identifier)
         }
+    }
+
+    func completeBackgroundHandoffNow() {
+        guard backgroundHandoffPending, let identifier = backgroundDisconnectedIdentifier else {
+            finishBackgroundHandoff()
+            return
+        }
+        performBackgroundDisconnect(identifier: identifier)
+    }
+
+    private func beginBackgroundHandoff(completion: (() -> Void)?) {
+        locationStreamingTask?.cancel()
+        locationStreamingTask = nil
+        pacedSubmitTask?.cancel()
+        pacedSubmitTask = nil
+
+        // The dongle stops autonomous USB iAP2 GPS output once 32E1 is written
+        // over BLE, and resumes autonomous replay immediately upon BLE disconnect.
+        // Hand off cleanly before iOS suspends the app.
+        guard let identifier = activeIdentifier,
+              (didWriteLocationOnCurrentConnection || streamingTarget != nil) else {
+            completion?()
+            return
+        }
+
+        cancelBackgroundHandoff(clearDisconnectedIdentifier: false)
+        backgroundHandoffPending = true
+        backgroundDisconnectSent = false
+        backgroundDisconnectedIdentifier = identifier
+        backgroundHandoffCompletion = completion
+
+        guard canSendLocation, streamingTarget != nil, streamDevice == identifier else {
+            performBackgroundDisconnect(identifier: identifier)
+            return
+        }
+
+        if writesForCurrentTarget >= 2 && pendingResponseID == nil {
+            performBackgroundDisconnect(identifier: identifier)
+            return
+        }
+
+        let timeout = backgroundHandoffTimeout
+        backgroundHandoffTask = Task { @MainActor [weak self] in
+            while let self, !Task.isCancelled, !self.foreground,
+                  self.backgroundHandoffPending, self.activeIdentifier == identifier,
+                  self.canSendLocation, self.streamingTarget != nil, self.writesForCurrentTarget < 2 {
+                let cooldown = self.remainingWriteCooldown()
+                if cooldown > 0 {
+                    let ms = max(1, Int((cooldown * 1_000).rounded(.up)))
+                    try? await Task.sleep(for: .milliseconds(ms))
+                }
+                guard !Task.isCancelled, !self.foreground,
+                      self.backgroundHandoffPending, self.activeIdentifier == identifier else { return }
+                let previousWrites = self.writesForCurrentTarget
+                try? self.submitCurrentTarget(preferResponse: true)
+                if self.writesForCurrentTarget == previousWrites {
+                    // Backpressure prevented immediate submission; wait for readyForWrite or timeout.
+                    break
+                }
+            }
+            guard !Task.isCancelled, let self, !self.foreground, self.backgroundHandoffPending else { return }
+            if self.pendingResponseID == nil && self.writesForCurrentTarget >= 2 {
+                // Brief pause so CoreBluetooth flushes an unacknowledged packet before cancel.
+                try? await Task.sleep(for: .milliseconds(150))
+                guard !Task.isCancelled, !self.foreground, self.backgroundHandoffPending else { return }
+                self.performBackgroundDisconnect(identifier: identifier)
+                return
+            }
+            try? await Task.sleep(for: timeout)
+            guard !Task.isCancelled, !self.foreground, self.backgroundHandoffPending else { return }
+            self.performBackgroundDisconnect(identifier: identifier)
+        }
+    }
+
+    private func performBackgroundDisconnect(identifier: UUID) {
+        guard backgroundHandoffPending, !backgroundDisconnectSent,
+              backgroundDisconnectedIdentifier == identifier else { return }
+        backgroundDisconnectSent = true
+        backgroundHandoffTask?.cancel()
+        backgroundHandoffTask = nil
+        authenticationToken = UUID()
+        clearReconnectTimeout()
+        pauseStreaming()
+        log(.info, "已切入后台；断开蓝牙交由尾插自主持续播报定位")
+        transport.disconnect(identifier: identifier)
+        // Wait briefly for didDisconnectPeripheral; finish background task if it does not arrive.
+        let timeout = backgroundHandoffTimeout
+        backgroundHandoffTask = Task { @MainActor [weak self] in
+            try? await Task.sleep(for: timeout)
+            guard !Task.isCancelled, let self, self.backgroundHandoffPending else { return }
+            if self.activeIdentifier == identifier {
+                self.resetSession(keepingIdentifier: false, keepingStream: true)
+                self.state = .idle
+            }
+            self.finishBackgroundHandoff()
+        }
+    }
+
+    private func cancelBackgroundHandoff(clearDisconnectedIdentifier: Bool) {
+        backgroundHandoffTask?.cancel()
+        backgroundHandoffTask = nil
+        backgroundHandoffPending = false
+        backgroundDisconnectSent = false
+        if clearDisconnectedIdentifier { backgroundDisconnectedIdentifier = nil }
+        let completion = backgroundHandoffCompletion
+        backgroundHandoffCompletion = nil
+        completion?()
+    }
+
+    private func finishBackgroundHandoff() {
+        backgroundHandoffTask?.cancel()
+        backgroundHandoffTask = nil
+        backgroundHandoffPending = false
+        backgroundDisconnectSent = false
+        let completion = backgroundHandoffCompletion
+        backgroundHandoffCompletion = nil
+        completion?()
+    }
+
+    private func reconnectImmediately(_ identifier: UUID, reason: String) {
+        clearReconnectTimeout()
+        reconnectAttempt = 0
+        activeIdentifier = identifier
+        startReconnectTimeout(identifier)
+        state = .connecting
+        log(.info, reason)
+        transport.connect(identifier: identifier)
     }
 
     private func handle(_ event: BluetoothTransportEvent) {
@@ -324,6 +520,12 @@ final class HHJBluetoothController: ObservableObject {
             guard identifier == activeIdentifier else { return }
             authenticated = false
             locationCharacteristicFound = false
+            if backgroundDisconnectedIdentifier == identifier && !foreground {
+                resetSession(keepingIdentifier: false, keepingStream: true)
+                state = .idle
+                finishBackgroundHandoff()
+                return
+            }
             log(.warning, "连接断开\(message.map { "：\($0)" } ?? "")")
             if manualDisconnect { resetSession(keepingIdentifier: false); state = .idle } else { reconnectOrFail(identifier) }
         case .services(let identifier, let services, let error):
@@ -390,6 +592,9 @@ final class HHJBluetoothController: ObservableObject {
         case .readyForWrite(let identifier):
             guard identifier == activeIdentifier, awaitingSubmission else { return }
             sendTick()
+            if backgroundHandoffPending && !foreground && writesForCurrentTarget >= 2 && pendingResponseID == nil {
+                performBackgroundDisconnect(identifier: identifier)
+            }
         case .writeSubmitted(let identifier, let characteristic):
             guard identifier == activeIdentifier, normalize(characteristic) == normalize(HHJProtocolConstants.locationWrite) else { return }
             didSubmitLocation()
@@ -402,10 +607,13 @@ final class HHJBluetoothController: ObservableObject {
                     writeReceipt = "写入报错，已改用无响应写入"
                     supportsWriteResponse = false
                     log(.warning, "32E1 写入回执报错：\(error)，改用无响应写入")
-                    sendTick()
+                    if foreground { sendTick() }
                 } else {
                     if responseID == requestID { writeReceipt = "蓝牙写入已确认" }
                     log(.info, "32E1 蓝牙写入已确认")
+                }
+                if backgroundHandoffPending && !foreground && writesForCurrentTarget >= 2 {
+                    performBackgroundDisconnect(identifier: identifier)
                 }
                 return
             }
@@ -504,11 +712,14 @@ final class HHJBluetoothController: ObservableObject {
         }
     }
 
-    private func resetSession(keepingIdentifier: Bool) {
-        if keepingIdentifier { pauseStreaming() } else { stopLocationStreaming() }
+    private func resetSession(keepingIdentifier: Bool, keepingStream: Bool = false) {
+        if keepingIdentifier || keepingStream { pauseStreaming() } else { stopLocationStreaming() }
         authenticationToken = UUID()
         supportsWriteResponse = false
         pendingResponseID = nil
+        lastLocationWriteDate = nil
+        writesForCurrentTarget = 0
+        didWriteLocationOnCurrentConnection = false
         writeReceipt = "尚未检测"
         channelDetails = ""
         servicesFound.removeAll()
