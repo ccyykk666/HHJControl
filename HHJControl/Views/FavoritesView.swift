@@ -11,23 +11,58 @@ struct FavoritesView: View {
     var body: some View {
         NavigationStack {
             List {
-                if segment == .favorites {
-                    ForEach(store.favorites) { place in
-                        placeRow(place.name, selection: place.selection)
+                Section {
+                    if segment == .favorites {
+                        ForEach(Array(store.favorites.enumerated()), id: \.element.id) { index, place in
+                            groupedRow(
+                                place.name,
+                                selection: place.selection,
+                                index: index,
+                                total: store.favorites.count
+                            )
                             .swipeActions(edge: .leading) {
                                 Button("编辑") { editingPlace = place }.tint(.blue)
                             }
+                        }
+                        .onDelete(perform: store.removeFavorite)
+                    } else {
+                        ForEach(Array(store.records.enumerated()), id: \.element.id) { index, record in
+                            groupedRow(
+                                record.selection.address,
+                                selection: record.selection,
+                                index: index,
+                                total: store.records.count
+                            )
+                        }
+                        .onDelete(perform: store.removeRecord)
                     }
-                    .onDelete(perform: store.removeFavorite)
-                } else {
-                    ForEach(store.records) { record in
-                        placeRow(record.selection.address, selection: record.selection)
+                } header: {
+                    Picker("内容", selection: $segment) {
+                        ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
                     }
-                    .onDelete(perform: store.removeRecord)
+                    .pickerStyle(.segmented)
+                    .padding(.horizontal, 20)
+                    .padding(.top, 6)
+                    .padding(.bottom, 16)
+                    .background(
+                        LinearGradient(
+                            stops: [
+                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 0),
+                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.16),
+                                .init(color: Color(uiColor: .systemGroupedBackground), location: 0.70),
+                                .init(color: Color(uiColor: .systemGroupedBackground).opacity(0), location: 1)
+                            ],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    )
+                    .textCase(nil)
+                    .listRowInsets(EdgeInsets())
                 }
             }
-            .listStyle(.insetGrouped)
-            .contentMargins(.top, 10, for: .scrollContent)
+            .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .background(Color(uiColor: .systemGroupedBackground))
             .scrollEdgeEffectStyle(.soft, for: .all)
             .overlay {
                 if segment == .favorites && store.favorites.isEmpty {
@@ -38,18 +73,37 @@ struct FavoritesView: View {
                         .allowsHitTesting(false)
                 }
             }
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .principal) {
-                    Picker("内容", selection: $segment) {
-                        ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
-                    }
-                    .pickerStyle(.segmented)
-                    .frame(width: 180)
-                }
-            }
+            .navigationTitle("地点")
             .sheet(item: $editingPlace) { place in FavoriteEditor(place: place) }
         }
+    }
+
+    private func groupedRow(_ title: String, selection: LocationSelection, index: Int, total: Int) -> some View {
+        let isFirst = index == 0
+        let isLast = index == total - 1
+        let radius: CGFloat = 26
+        let shape = UnevenRoundedRectangle(
+            topLeadingRadius: isFirst ? radius : 0,
+            bottomLeadingRadius: isLast ? radius : 0,
+            bottomTrailingRadius: isLast ? radius : 0,
+            topTrailingRadius: isFirst ? radius : 0,
+            style: .continuous
+        )
+
+        return VStack(spacing: 0) {
+            placeRow(title, selection: selection)
+                .padding(.horizontal, 16)
+                .padding(.vertical, 8)
+            if !isLast {
+                Divider()
+                    .padding(.leading, 16)
+            }
+        }
+        .background(Color(uiColor: .secondarySystemGroupedBackground), in: shape)
+        .padding(.horizontal, 20)
+        .listRowInsets(EdgeInsets())
+        .listRowSeparator(.hidden)
+        .listRowBackground(Color.clear)
     }
 
     private func placeRow(_ title: String, selection: LocationSelection) -> some View {
