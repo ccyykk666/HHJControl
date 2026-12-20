@@ -143,8 +143,6 @@ struct AdvancedView: View {
                     Button("手动设置") { showEditor = true }
                 }
 
-                LocationSourceSection()
-
                 Section("设备") {
                     LabeledContent("连接状态", value: bluetooth.canSendLocation ? "已连接" : bluetooth.state.title)
                     if bluetooth.canSendLocation {

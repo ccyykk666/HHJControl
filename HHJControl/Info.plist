@@ -15,7 +15,7 @@
   <key>MinimumOSVersion</key><string>26.0</string>
   <key>GEOAPIFY_API_KEY</key><string>$(GEOAPIFY_API_KEY)</string>
   <key>NSBluetoothAlwaysUsageDescription</key><string>用于连接兼容设备并发送您选择的定位数据。</string>
-  <key>NSLocationWhenInUseUsageDescription</key><string>用于在地图上显示当前位置、选择目标位置，并在高级页面显示系统报告的定位来源。</string>
+  <key>NSLocationWhenInUseUsageDescription</key><string>用于在地图上显示当前位置和选择目标位置。</string>
   <key>UIBackgroundModes</key>
   <array>
     <string>bluetooth-central</string>
