@@ -5,10 +5,10 @@ import Foundation
 struct CoordinateChecks {
     @MainActor
     static func main() throws {
-        precondition(CoordinateLabel.latitude(24.418975) == "北纬24.42°")
-        precondition(CoordinateLabel.longitude(111.503385) == "东经111.50°")
-        precondition(CoordinateLabel.latitude(-33.8688) == "南纬33.87°")
-        precondition(CoordinateLabel.longitude(-0.1278) == "西经0.13°")
+        precondition(CoordinateLabel.latitude(24.418975) == "24.42°N")
+        precondition(CoordinateLabel.longitude(111.503385) == "111.50°E")
+        precondition(CoordinateLabel.latitude(-33.8688) == "33.87°S")
+        precondition(CoordinateLabel.longitude(-0.1278) == "0.13°W")
         precondition(CoordinateLabel.longitude(-0.0) == "0.00°")
         let overseas = [(37.5665, 126.9780), (13.7563, 100.5018), (1.3521, 103.8198),
                         (21.0285, 105.8542), (34.6937, 135.5023), (22.3193, 114.1694),

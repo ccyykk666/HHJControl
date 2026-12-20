@@ -51,7 +51,7 @@ struct CoordinateEditorView: View {
                 } header: {
                     Text("地图坐标")
                 } footer: {
-                    Text("输入负数表示南纬或西经，正数表示北纬或东经。")
+                    Text("纬度正为 N、负为 S，经度正为 E、负为 W。")
                 }
             }
             .navigationTitle("经纬度与海拔")
