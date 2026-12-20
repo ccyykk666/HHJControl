@@ -57,7 +57,6 @@ struct FavoritesView: View {
         return PlaceListButton(
             title: title,
             subtitle: latitude + "  " + longitude,
-            altitudeText: String(format: "海拔 %.1f 米", selection.altitude),
             distanceText: distance(to: selection),
             showsChevron: true
         ) {
