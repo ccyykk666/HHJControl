@@ -132,6 +132,7 @@ struct AdvancedView: View {
     @EnvironmentObject private var model: AppModel
     @EnvironmentObject private var bluetooth: HHJBluetoothController
     @State private var showEditor = false
+    @State private var returnToMap = false
 
     var body: some View {
         NavigationStack {
@@ -177,14 +178,19 @@ struct AdvancedView: View {
                 }
             }
             .navigationTitle("高级")
-            .sheet(isPresented: $showEditor) {
+            .sheet(isPresented: $showEditor, onDismiss: {
+                if returnToMap {
+                    returnToMap = false
+                    model.selectedTab = .location
+                }
+            }) {
                 CoordinateEditorView(
                     selection: $model.selection,
                     mapCoordinateReference: model.mapCoordinateReference
                 ) {
                     model.refreshSelectionDetails()
                     model.mapRequestID = UUID()
-                    model.selectedTab = .location
+                    returnToMap = true
                 }
             }
         }
