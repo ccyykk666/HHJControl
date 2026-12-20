@@ -189,7 +189,7 @@ private final class TopBlurContainerView: UIView {
         CATransaction.setDisableActions(true)
         backdrop.isHidden = top <= 0
         backdrop.contentsScale = traitCollection.displayScale
-        backdrop.frame = CGRect(x: 0, y: 0, width: bounds.width, height: top + 32)
+        backdrop.frame = CGRect(x: 0, y: 0, width: bounds.width, height: top)
         CATransaction.commit()
     }
 }

@@ -16,7 +16,7 @@ CALayer *MotusMapBlurLayer(void) {
         NSObject *filter = [factory filterWithType:@"variableBlur"];
         if (!filter) return nil;
         CIFilter *gradient = [CIFilter filterWithName:@"CILinearGradient"];
-        [gradient setValue:[CIVector vectorWithX:0 Y:160] forKey:@"inputPoint0"];
+        [gradient setValue:[CIVector vectorWithX:0 Y:192] forKey:@"inputPoint0"];
         [gradient setValue:[CIVector vectorWithX:0 Y:0] forKey:@"inputPoint1"];
         [gradient setValue:[CIColor colorWithRed:0 green:0 blue:0 alpha:1] forKey:@"inputColor0"];
         [gradient setValue:[CIColor colorWithRed:0 green:0 blue:0 alpha:0] forKey:@"inputColor1"];
@@ -26,7 +26,7 @@ CALayer *MotusMapBlurLayer(void) {
                                                                   fromRect:CGRectMake(0, 0, 8, 256)];
         if (!mask) return nil;
         [filter setValue:CFBridgingRelease(mask) forKey:@"inputMaskImage"];
-        [filter setValue:@14 forKey:@"inputRadius"];
+        [filter setValue:@10 forKey:@"inputRadius"];
         [filter setValue:@YES forKey:@"inputNormalizeEdges"];
         CALayer *layer = [backdrop layer];
         layer.filters = @[filter];
