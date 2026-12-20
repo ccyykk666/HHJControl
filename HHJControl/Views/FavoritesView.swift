@@ -29,16 +29,6 @@ struct FavoritesView: View {
             .listStyle(.insetGrouped)
             .contentMargins(.top, 10, for: .scrollContent)
             .scrollEdgeEffectStyle(.soft, for: .all)
-            .safeAreaBar(edge: .top) {
-                Picker("内容", selection: $segment) {
-                    ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
-                }
-                .pickerStyle(.segmented)
-                .glassEffect(.regular.interactive(), in: .capsule)
-                .padding(.horizontal, 20)
-                .padding(.top, 6)
-                .padding(.bottom, 10)
-            }
             .overlay {
                 if segment == .favorites && store.favorites.isEmpty {
                     ContentUnavailableView("暂无收藏", systemImage: "star")
@@ -48,8 +38,16 @@ struct FavoritesView: View {
                         .allowsHitTesting(false)
                 }
             }
-            .navigationTitle("地点")
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Picker("内容", selection: $segment) {
+                        ForEach(Segment.allCases) { Text($0.rawValue).tag($0) }
+                    }
+                    .pickerStyle(.segmented)
+                    .frame(width: 180)
+                }
+            }
             .sheet(item: $editingPlace) { place in FavoriteEditor(place: place) }
         }
     }
