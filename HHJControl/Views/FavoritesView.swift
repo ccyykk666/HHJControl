@@ -58,7 +58,7 @@ struct FavoritesView: View {
     }
 
     private func coordinates(_ selection: LocationSelection) -> String {
-        String(format: "%.6f, %.6f · %.1f m", selection.wgs84Latitude, selection.wgs84Longitude, selection.altitude)
+        String(format: "%.2f, %.2f · %.1f m", selection.wgs84Latitude, selection.wgs84Longitude, selection.altitude)
     }
 }
 

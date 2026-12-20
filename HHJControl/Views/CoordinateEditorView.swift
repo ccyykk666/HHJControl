@@ -25,18 +25,18 @@ struct CoordinateEditorView: View {
                         text: $latitude,
                         value: latitudeValue,
                         range: -90...90,
-                        step: 1,
+                        step: 0.01,
                         field: .latitude,
-                        format: "%.6f"
+                        format: "%.2f"
                     )
                     coordinateField(
                         title: "经度",
                         text: $longitude,
                         value: longitudeValue,
                         range: -180...180,
-                        step: 1,
+                        step: 0.01,
                         field: .longitude,
-                        format: "%.6f"
+                        format: "%.2f"
                     )
                     coordinateField(
                         title: "海拔",
@@ -60,8 +60,8 @@ struct CoordinateEditorView: View {
                 }
             }
             .onAppear {
-                latitude = String(format: "%.6f", selection.wgs84Latitude)
-                longitude = String(format: "%.6f", selection.wgs84Longitude)
+                latitude = String(format: "%.2f", selection.wgs84Latitude)
+                longitude = String(format: "%.2f", selection.wgs84Longitude)
                 altitude = String(format: "%.1f", selection.altitude)
             }
         }
@@ -114,14 +114,14 @@ struct CoordinateEditorView: View {
     private var latitudeValue: Binding<Double> {
         Binding(
             get: { Double(latitude) ?? selection.wgs84Latitude },
-            set: { latitude = String(format: "%.6f", $0) }
+            set: { latitude = String(format: "%.2f", $0) }
         )
     }
 
     private var longitudeValue: Binding<Double> {
         Binding(
             get: { Double(longitude) ?? selection.wgs84Longitude },
-            set: { longitude = String(format: "%.6f", $0) }
+            set: { longitude = String(format: "%.2f", $0) }
         )
     }
 
@@ -132,8 +132,18 @@ struct CoordinateEditorView: View {
         )
     }
 
+    // Keep the exact map coordinate when only the other field or altitude changed.
+    private func coordinate(_ text: String, original: Double) -> Double? {
+        if text == String(format: "%.2f", original) { return original }
+        return Double(text)
+    }
+
     private func save() {
-        guard let lat = Double(latitude), (-90...90).contains(lat), let lon = Double(longitude), (-180...180).contains(lon) else { error = "请输入有效经纬度"; return }
+        guard let lat = coordinate(latitude, original: selection.wgs84Latitude), (-90...90).contains(lat),
+              let lon = coordinate(longitude, original: selection.wgs84Longitude), (-180...180).contains(lon) else {
+            error = "请输入有效经纬度"
+            return
+        }
         guard let alt = Double(altitude), (-500...9000).contains(alt) else { error = "海拔必须在 -500 到 9000 米之间"; return }
         let wgs84 = CLLocationCoordinate2D(latitude: lat, longitude: lon)
         selection = LocationSelection(
