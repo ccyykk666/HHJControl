@@ -21,11 +21,10 @@ struct DeviceView: View {
                 }
             }
             .padding(.horizontal, 20)
-            .padding(.top, 16)
-            .padding(.bottom, 12)
+            .padding(.vertical, 14)
 
-            VStack(alignment: .leading, spacing: 16) {
-                HStack(spacing: 10) {
+            VStack(alignment: .leading, spacing: 0) {
+                HStack {
                     Label(
                         bluetooth.canSendLocation ? "设备已连接" : bluetooth.state.title,
                         systemImage: bluetooth.canSendLocation ? "checkmark.seal.fill" : "antenna.radiowaves.left.and.right"
@@ -42,86 +41,60 @@ struct DeviceView: View {
                         }
                     }
                 }
-                .padding(.horizontal, 16)
-                .padding(.vertical, 14)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .background(
-                    Color.primary.opacity(0.05),
-                    in: RoundedRectangle(cornerRadius: 20, style: .continuous)
-                )
 
                 if !bluetooth.canSendLocation {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("附近设备")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                            .padding(.horizontal, 4)
+                    Text("设备列表")
+                        .font(.headline)
+                        .padding(.top, 24)
 
-                        if bluetooth.devices.isEmpty {
-                            HStack(spacing: 10) {
-                                if bluetooth.state == .scanning {
-                                    ProgressView()
-                                        .controlSize(.small)
-                                }
-                                Text(emptyDeviceMessage)
-                                    .foregroundStyle(.secondary)
-                                Spacer()
-                                if bluetooth.state != .scanning {
-                                    Button("重新扫描") { bluetooth.startScanning() }
-                                }
+                    if bluetooth.devices.isEmpty {
+                        HStack {
+                            if bluetooth.state == .scanning {
+                                ProgressView()
                             }
-                            .padding(.horizontal, 16)
-                            .padding(.vertical, 14)
-                            .background(
-                                Color.primary.opacity(0.05),
-                                in: RoundedRectangle(cornerRadius: 20, style: .continuous)
-                            )
-                        } else {
-                            ScrollView {
-                                LazyVStack(spacing: 0) {
-                                    ForEach(bluetooth.devices) { device in
-                                        let isConnectingRow = connectingDeviceID == device.id && isConnectingState
-                                        Button {
-                                            connectingDeviceID = device.id
-                                            bluetooth.connect(to: device.id)
-                                        } label: {
-                                            HStack(spacing: 12) {
-                                                Text(device.name)
-                                                    .font(.body)
-                                                    .foregroundStyle(.primary)
-                                                Spacer()
-                                                if isConnectingRow {
-                                                    ProgressView()
-                                                        .controlSize(.small)
-                                                } else {
-                                                    SignalStrengthIcon(rssi: device.rssi)
-                                                }
-                                            }
-                                            .padding(.horizontal, 16)
-                                            .padding(.vertical, 13)
-                                            .contentShape(Rectangle())
-                                        }
-                                        .buttonStyle(.plain)
-                                        if device.id != bluetooth.devices.last?.id {
-                                            Divider()
-                                                .padding(.leading, 16)
-                                        }
-                                    }
-                                }
+                            Text(emptyDeviceMessage)
+                                .foregroundStyle(.secondary)
+                            Spacer()
+                            if bluetooth.state != .scanning {
+                                Button("重新扫描") { bluetooth.startScanning() }
                             }
-                            .scrollEdgeEffectStyle(.soft, for: .all)
-                            .frame(maxHeight: 280)
-                            .background(
-                                Color.primary.opacity(0.05),
-                                in: RoundedRectangle(cornerRadius: 20, style: .continuous)
-                            )
                         }
+                        .padding(.top, 16)
+                    } else {
+                        ScrollView {
+                            LazyVStack(spacing: 0) {
+                                ForEach(bluetooth.devices) { device in
+                                    let isConnectingRow = connectingDeviceID == device.id && isConnectingState
+                                    Button {
+                                        connectingDeviceID = device.id
+                                        bluetooth.connect(to: device.id)
+                                    } label: {
+                                        HStack {
+                                            Text(device.name).foregroundStyle(.primary)
+                                            Spacer()
+                                            if isConnectingRow {
+                                                ProgressView()
+                                                    .controlSize(.small)
+                                            } else {
+                                                SignalStrengthIcon(rssi: device.rssi)
+                                            }
+                                        }
+                                        .padding(.vertical, 11)
+                                        .contentShape(Rectangle())
+                                    }
+                                    .buttonStyle(.plain)
+                                    if device.id != bluetooth.devices.last?.id { Divider() }
+                                }
+                            }
+                        }
+                        .scrollEdgeEffectStyle(.soft, for: .all)
+                        .frame(maxHeight: 280)
+                        .padding(.top, 12)
                     }
                 }
             }
-            .padding(.horizontal, 20)
-            .padding(.top, 4)
-            .padding(.bottom, 20)
+            .padding(20)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .presentationDetents([.height(presentationHeight)])
@@ -159,10 +132,10 @@ struct DeviceView: View {
     }
 
     private var presentationHeight: CGFloat {
-        guard !bluetooth.canSendLocation else { return 180 }
+        guard !bluetooth.canSendLocation else { return 220 }
 
         let visibleRows = max(1, min(bluetooth.devices.count, 6))
-        return min(580, 215 + CGFloat(visibleRows) * 48)
+        return min(600, 190 + CGFloat(visibleRows) * 45)
     }
 
     private var emptyDeviceMessage: String {
